@@ -1,0 +1,396 @@
+{
+ "id": "week-2026-11-29",
+ "title": "Weekly pack · 29 Nov 2026",
+ "date": "2026-11-29",
+ "kind": "weekly",
+ "questions": [
+  {
+   "id": "w261129_01",
+   "t": "science",
+   "lv": 2,
+   "q": "Which is the largest moon of Saturn?",
+   "o": [
+    "Ganymede",
+    "Titan",
+    "Europa",
+    "Phobos"
+   ],
+   "a": 1,
+   "ex": [
+    "Ganymede is Jupiter's moon and the biggest moon in the whole Solar System.",
+    "Correct! Titan is Saturn's largest moon and the second largest moon in the Solar System. It has a thick atmosphere.",
+    "Europa is a moon of Jupiter with an icy shell over an ocean.",
+    "Phobos is a tiny moon of Mars."
+   ],
+   "tip": "Saturn wears a big Titan crown; Jupiter keeps the Giant Ganymede.",
+   "img": "Titan (moon)",
+   "rep": 1
+  },
+  {
+   "id": "w261129_02",
+   "t": "polity",
+   "lv": 2,
+   "q": "Under which Article is the law declared by the Supreme Court binding on all courts in India?",
+   "o": [
+    "Article 32",
+    "Article 136",
+    "Article 141",
+    "Article 143"
+   ],
+   "a": 2,
+   "ex": [
+    "Article 32 lets a person go straight to the Supreme Court to protect Fundamental Rights.",
+    "Article 136 is Special Leave to Appeal, the Supreme Court can hear an appeal from any court.",
+    "Correct! Article 141 says the law declared by the Supreme Court binds all courts in India.",
+    "Article 143 lets the President ask the Supreme Court for advice."
+   ],
+   "tip": "141: one Supreme Court, for one India.",
+   "img": null,
+   "rep": 1
+  },
+  {
+   "id": "w261129_03",
+   "t": "economy",
+   "lv": 2,
+   "q": "Which Five Year Plan is known as the Mahalanobis Plan?",
+   "o": [
+    "First Plan",
+    "Second Plan",
+    "Third Plan",
+    "Fifth Plan"
+   ],
+   "a": 1,
+   "ex": [
+    "The First Plan (1951 to 1956) focused on agriculture and was based on the Harrod Domar model.",
+    "Correct! The Second Plan (1956 to 1961) used P.C. Mahalanobis's model and focused on heavy industry.",
+    "The Third Plan (1961 to 1966) aimed at a self reliant economy and is also called the Gadgil Yojana.",
+    "The Fifth Plan (1974 to 1979) gave the slogan Garibi Hatao."
+   ],
+   "tip": "Second plan, steel plants: M for Mahalanobis, M for Machines.",
+   "img": null,
+   "rep": 1
+  },
+  {
+   "id": "w261129_04",
+   "t": "geography",
+   "lv": 2,
+   "q": "Kuno National Park, where cheetahs were brought back to India in 2022, is in which state?",
+   "o": [
+    "Rajasthan",
+    "Gujarat",
+    "Madhya Pradesh",
+    "Maharashtra"
+   ],
+   "a": 2,
+   "ex": [
+    "Rajasthan has Ranthambore and Sariska tiger reserves.",
+    "Gujarat's Gir forest is the only home of the wild Asiatic lion.",
+    "Correct! Kuno is in Madhya Pradesh. Cheetahs from Namibia were released there on 17 September 2022.",
+    "Maharashtra has Tadoba, its oldest and largest tiger reserve."
+   ],
+   "tip": "Kuno, Cheetah, Centre of India: MP sits in the middle.",
+   "img": "Kuno National Park",
+   "rep": 1
+  },
+  {
+   "id": "w261129_05",
+   "t": "polity",
+   "lv": 2,
+   "q": "In a Zonal Council, the Chief Ministers of member states act as:",
+   "o": [
+    "Chairman",
+    "Vice Chairman, by rotation",
+    "Secretary",
+    "Permanent members without any post"
+   ],
+   "a": 1,
+   "ex": [
+    "The Chairman of every Zonal Council is the Union Home Minister.",
+    "Correct! The Chief Ministers of the states in the zone become Vice Chairman one by one, by rotation.",
+    "Not correct; the CM does not hold the Secretary post.",
+    "Not correct; the CMs do take the Vice Chairman post in turn. Zonal Councils were made by the States Reorganisation Act, 1956."
+   ],
+   "tip": "Home Minister is the head of the home; CMs take turns as the second chair.",
+   "img": null,
+   "rep": 1
+  },
+  {
+   "id": "w261129_06",
+   "t": "polity",
+   "lv": 2,
+   "q": "Under Article 22, an arrested person must be produced before the nearest magistrate within:",
+   "o": [
+    "12 hours",
+    "24 hours",
+    "48 hours",
+    "72 hours"
+   ],
+   "a": 1,
+   "ex": [
+    "12 hours is not the limit given in the Constitution.",
+    "Correct! Article 22 says within 24 hours, not counting travel time. It covers both punitive and preventive detention safeguards.",
+    "48 hours is wrong, the limit is shorter.",
+    "72 hours is wrong, the limit is one day."
+   ],
+   "tip": "Twenty Two needs Twenty Four.",
+   "img": null,
+   "rep": 1
+  },
+  {
+   "id": "w261129_07",
+   "t": "culture",
+   "lv": 2,
+   "q": "Yaoshang, a five day festival held at Holi time, is mainly celebrated in which state?",
+   "o": [
+    "Assam",
+    "Manipur",
+    "Nagaland",
+    "Tripura"
+   ],
+   "a": 1,
+   "ex": [
+    "Assam's famous festival is Bihu.",
+    "Correct! Yaoshang is celebrated by the Meitei people of Manipur at the full moon of Lamta, with the Thabal Chongba dance.",
+    "Nagaland is famous for the Hornbill Festival in December.",
+    "Tripura is known for Kharchi Puja."
+   ],
+   "tip": "Yao Shang, Manipur's Holi song.",
+   "img": null,
+   "rep": 1
+  },
+  {
+   "id": "w261129_08",
+   "t": "geography",
+   "lv": 2,
+   "q": "Barren Island, India's only active volcano, is part of which island group?",
+   "o": [
+    "Lakshadweep",
+    "Andaman Islands",
+    "Nicobar Islands",
+    "Minicoy"
+   ],
+   "a": 1,
+   "ex": [
+    "Lakshadweep islands are coral islands with no volcano.",
+    "Correct! Barren Island lies in the Andaman Sea, east of the main Andaman Islands.",
+    "The Nicobar Islands are further south, separated by the Ten Degree Channel.",
+    "Minicoy is the southern most island of Lakshadweep, separated by the Nine Degree Channel."
+   ],
+   "tip": "Barren but burning, in the Andaman sea.",
+   "img": "Barren Island (Andaman Islands)",
+   "rep": 1
+  },
+  {
+   "id": "w261129_09",
+   "t": "culture",
+   "lv": 2,
+   "q": "Kelucharan Mohapatra is a famous name in which classical dance?",
+   "o": [
+    "Kathakali",
+    "Odissi",
+    "Kuchipudi",
+    "Manipuri"
+   ],
+   "a": 1,
+   "ex": [
+    "Kathakali is Kerala's dance drama with green Pacha faces; Kalamandalam is its famous school.",
+    "Correct! Kelucharan Mohapatra revived and taught Odissi, the classical dance of Odisha.",
+    "Kuchipudi comes from a village of the same name in Andhra Pradesh.",
+    "Manipuri dance is from Manipur and is known for the Raas Leela."
+   ],
+   "tip": "Kelu from Odisha does Odissi.",
+   "img": "Odissi",
+   "rep": 1
+  },
+  {
+   "id": "w261129_10",
+   "t": "geography",
+   "lv": 2,
+   "q": "Chabahar Port, developed with India's help to reach Afghanistan and Central Asia without passing through Pakistan, is in:",
+   "o": [
+    "Pakistan",
+    "Iran",
+    "Oman",
+    "UAE"
+   ],
+   "a": 1,
+   "ex": [
+    "Gwadar is the port in Pakistan, built with Chinese help, close to Chabahar.",
+    "Correct! Chabahar is in south east Iran on the Gulf of Oman.",
+    "Oman's Duqm port gives India naval access, but Chabahar is not in Oman.",
+    "Jebel Ali is the big port of the UAE."
+   ],
+   "tip": "Chabahar, chai with Iran.",
+   "img": "Chabahar",
+   "rep": 1
+  },
+  {
+   "id": "w261129_11",
+   "t": "economy",
+   "lv": 2,
+   "q": "Price elasticity of demand is measured as:",
+   "o": [
+    "Change in price divided by change in income",
+    "Percentage change in quantity demanded divided by percentage change in price",
+    "Percentage change in supply divided by percentage change in price",
+    "Total revenue divided by quantity"
+   ],
+   "a": 1,
+   "ex": [
+    "Change with income is linked to income elasticity, and this formula is upside down.",
+    "Correct! It shows how strongly the quantity people buy reacts to a change in price.",
+    "This is price elasticity of supply, not demand.",
+    "Total revenue divided by quantity gives the average revenue, which equals price."
+   ],
+   "tip": "Demand on top, price below: Quantity over Price.",
+   "img": null,
+   "rep": 1
+  },
+  {
+   "id": "w261129_12",
+   "t": "misc",
+   "lv": 2,
+   "q": "Ekuverin is a joint military exercise between India and:",
+   "o": [
+    "Sri Lanka",
+    "Maldives",
+    "Nepal",
+    "Bangladesh"
+   ],
+   "a": 1,
+   "ex": [
+    "India and Sri Lanka hold the army exercise Mitra Shakti.",
+    "Correct! Ekuverin means friends in Dhivehi, the language of the Maldives.",
+    "India and Nepal hold Surya Kiran.",
+    "India and Bangladesh hold Sampriti."
+   ],
+   "tip": "Ekuverin, ek friend across the sea in Maldives.",
+   "img": null,
+   "rep": 1
+  },
+  {
+   "id": "w261129_13",
+   "t": "history",
+   "lv": 2,
+   "q": "Which Satavahana king defeated the Shaka ruler Nahapana and restored the power of his dynasty?",
+   "o": [
+    "Simuka",
+    "Gautamiputra Satakarni",
+    "Kharavela",
+    "Rudradaman"
+   ],
+   "a": 1,
+   "ex": [
+    "Simuka founded the Satavahana dynasty.",
+    "Correct! Gautamiputra Satakarni defeated Nahapana. His mother Gautami Balashri recorded his deeds in the Nasik inscription.",
+    "Kharavela was a king of Kalinga known from the Hathigumpha inscription.",
+    "Rudradaman was a Shaka ruler famous for the Junagadh inscription in Sanskrit."
+   ],
+   "tip": "Gautamiputra, named after his mother Gautami.",
+   "img": "Paithan",
+   "rep": 1
+  },
+  {
+   "id": "w261129_14",
+   "t": "history",
+   "lv": 2,
+   "q": "The Alai Darwaza near the Qutb Minar was built by:",
+   "o": [
+    "Iltutmish",
+    "Balban",
+    "Alauddin Khalji",
+    "Firoz Shah Tughlaq"
+   ],
+   "a": 2,
+   "ex": [
+    "Iltutmish completed the Qutb Minar.",
+    "Balban followed the theory of blood and iron.",
+    "Correct! Alauddin Khalji built Alai Darwaza in 1311. It has the first true arches in India.",
+    "Firoz Shah Tughlaq repaired the Qutb Minar after lightning damaged it."
+   ],
+   "tip": "Alai Darwaza, Alauddin's door.",
+   "img": "Alai Darwaza",
+   "rep": 1
+  },
+  {
+   "id": "w261129_15",
+   "t": "history",
+   "lv": 2,
+   "q": "Who started building the Qutb Minar?",
+   "o": [
+    "Qutbuddin Aibak",
+    "Iltutmish",
+    "Razia Sultan",
+    "Alauddin Khalji"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Qutbuddin Aibak, founder of the Slave dynasty, started it around 1199.",
+    "Iltutmish, his son in law, completed the next storeys.",
+    "Razia was the first woman ruler of Delhi, but did not build the Minar.",
+    "Alauddin Khalji planned a bigger Alai Minar that was never finished."
+   ],
+   "tip": "Qutb starts the Qutb Minar.",
+   "img": "Qutb Minar",
+   "rep": 1
+  }
+ ],
+ "series": [
+  {
+   "id": "timebus",
+   "chapters": [
+    {
+     "id": "tb4",
+     "level": 2,
+     "title": "Kings, Mothers and Gates",
+     "photo": "Alai Darwaza",
+     "pages": [
+      "Kaalam the Time Bus groaned and flew far back to around 125 CE. It landed near Pratishthana, today called Paithan, on the Godavari river. A king rode past with his army. That is Gautamiputra Satakarni, the Satavahana king, whispered Meera. He beat the Shaka ruler Nahapana and won back his lands. Kannan asked why his name begins with Gautami? The king honours his mother, Gautami Balashri, Meera said.",
+      "Kaalam rumbled again and showed them a cave near Nasik. On its wall, words were carved in stone. This is the Nasik inscription, said Meera. His mother had it carved to tell the world about her brave son. Kannan traced the letters with his finger. A queen writing about her son on a mountain, he said. That is better than a birthday card. The horn honked loudly, and the bus jumped forward a thousand years.",
+      "Now they stood in Mehrauli, Delhi, in front of a tall red tower. Qutbuddin Aibak, founder of the Slave dynasty, started the Qutb Minar around 1199. His son in law Iltutmish added more storeys. Later, after lightning hit it, Firoz Shah Tughlaq repaired the top. Kannan counted the floors and lost count twice. Meera laughed. It has five storeys, she said, and it is a UNESCO World Heritage Site.",
+      "Next to the tower was a beautiful gate of red stone and white marble. Alauddin Khalji built this Alai Darwaza in 1311, said Meera. Look at the arch. It is one of the first true arches in India. Kannan clapped. Kings, mothers and gates, what a day. Suddenly Kaalam's lights blinked red. A loud beep filled the air. The map screen showed a single word, south. Where is it taking us now?"
+     ],
+     "card": {
+      "title": "Deccan and Delhi",
+      "facts": [
+       "Gautamiputra Satakarni, Satavahana king, beat Shaka ruler Nahapana",
+       "Nasik inscription by his mother Gautami Balashri",
+       "Qutb Minar started by Qutbuddin Aibak, completed by Iltutmish",
+       "Alai Darwaza 1311, Alauddin Khalji, first true arches"
+      ]
+     },
+     "qs": [
+      "w261129_13",
+      "w261129_15",
+      "w261129_14"
+     ]
+    }
+   ]
+  }
+ ],
+ "lines": [
+  "Titan is the largest moon of Saturn.",
+  "Article 141 makes Supreme Court law binding on all courts.",
+  "The Second Five Year Plan followed the Mahalanobis model.",
+  "Cheetahs were brought to Kuno National Park in 2022.",
+  "Barren Island in the Andamans is India's only active volcano.",
+  "Kelucharan Mohapatra is a great name in Odissi.",
+  "Chabahar Port in Iran links India to Central Asia.",
+  "Alauddin Khalji built the Alai Darwaza in 1311."
+ ],
+ "words": [
+  "titan",
+  "volcano",
+  "elasticity",
+  "satavahana",
+  "inscription",
+  "darwaza",
+  "cheetah",
+  "council",
+  "detention",
+  "festival"
+ ],
+ "repeats": {
+  "x_ge05": 1
+ }
+}
