@@ -1,0 +1,246 @@
+{
+ "id": "daily-2026-11-30",
+ "title": "Daily 10 · 30 Nov 2026",
+ "date": "2026-11-30",
+ "kind": "daily",
+ "questions": [
+  {
+   "id": "d261130_01",
+   "t": "polity",
+   "lv": 1,
+   "q": "Which Article of the Constitution abolishes untouchability?",
+   "o": [
+    "Article 14",
+    "Article 15",
+    "Article 17",
+    "Article 23"
+   ],
+   "a": 2,
+   "ex": [
+    "Article 14 is equality before law for everyone.",
+    "Article 15 stops discrimination on grounds of religion, race, caste, sex or place of birth.",
+    "Correct! Article 17 abolishes untouchability and makes its practice an offence.",
+    "Article 23 bans human trafficking and forced labour (begar)."
+   ],
+   "tip": "17 = \"untouch-SEVENTEEN\": the 17th article opened all doors.",
+   "img": null,
+   "rep": 3
+  },
+  {
+   "id": "d261130_02",
+   "t": "kerala",
+   "lv": 1,
+   "q": "Which river of Kerala is known as \"Dakshina Bhagirathi\" (the Ganga of the South)?",
+   "o": [
+    "Periyar",
+    "Bharathapuzha",
+    "Pamba",
+    "Chaliyar"
+   ],
+   "a": 2,
+   "ex": [
+    "Periyar is the longest river and is called the \"lifeline of Kerala\".",
+    "Bharathapuzha (Nila) is the second longest, linked with Malayalam culture.",
+    "Correct! The Pamba, which flows past Sabarimala, is called Dakshina Bhagirathi.",
+    "Chaliyar flows through Malappuram and Kozhikode, known for Nilambur teak."
+   ],
+   "tip": "Pamba is holy like the Ganga: P for Pilgrims (Sabarimala).",
+   "img": "Pamba River",
+   "rep": 2
+  },
+  {
+   "id": "d261130_03",
+   "t": "kerala",
+   "lv": 1,
+   "q": "The Indian Naval Academy at Ezhimala is in which district?",
+   "o": [
+    "Kasaragod",
+    "Kannur",
+    "Kozhikode",
+    "Thrissur"
+   ],
+   "a": 1,
+   "ex": [
+    "Kasaragod is the northernmost district, known for Bekal Fort.",
+    "Correct! Ezhimala is in Kannur district, home to Asia's largest naval academy.",
+    "Kozhikode is where Vasco da Gama landed (Kappad, 1498).",
+    "Thrissur is the cultural capital, famous for Thrissur Pooram."
+   ],
+   "tip": "Ezhimala in Kannur: both have a double letter (mm-nn).",
+   "img": "Indian Naval Academy",
+   "rep": 1
+  },
+  {
+   "id": "d261130_04",
+   "t": "science",
+   "lv": 1,
+   "q": "Which instrument is used to measure atmospheric pressure?",
+   "o": [
+    "Hygrometer",
+    "Barometer",
+    "Anemometer",
+    "Altimeter"
+   ],
+   "a": 1,
+   "ex": [
+    "A hygrometer measures humidity (water vapour in the air).",
+    "Correct! A barometer measures air pressure; a sudden fall warns of storms.",
+    "An anemometer measures wind speed.",
+    "An altimeter measures height above sea level (used in aircraft)."
+   ],
+   "tip": "Baro = weight (Greek): the weight of the air.",
+   "img": "Barometer",
+   "rep": 3
+  },
+  {
+   "id": "d261130_05",
+   "t": "science",
+   "lv": 1,
+   "q": "Which gas is commonly called \"laughing gas\"?",
+   "o": [
+    "Nitrous oxide",
+    "Nitric oxide",
+    "Carbon monoxide",
+    "Sulphur dioxide"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Nitrous oxide (N2O) makes people feel giggly; dentists use it as a mild anaesthetic.",
+    "Nitric oxide (NO) is a different gas, important in the body and in air pollution.",
+    "Carbon monoxide is a poisonous gas from incomplete burning.",
+    "Sulphur dioxide causes acid rain and has a choking smell."
+   ],
+   "tip": "N2O: \"Nitrous = Nice-and-funny\".",
+   "img": null,
+   "rep": 3
+  },
+  {
+   "id": "d261130_06",
+   "t": "kerala",
+   "lv": 1,
+   "q": "Which was the first city in India to achieve full literacy (1989)?",
+   "o": [
+    "Ernakulam",
+    "Kottayam",
+    "Thiruvananthapuram",
+    "Kochi"
+   ],
+   "a": 1,
+   "ex": [
+    "Ernakulam was the first fully literate district (1990).",
+    "Correct! Kottayam became the first fully literate town in India in 1989.",
+    "Thiruvananthapuram is the capital; it was not the first.",
+    "Kochi is the commercial capital; it was not the first."
+   ],
+   "tip": "Kottayam = City first (1989), Ernakulam = District next (1990).",
+   "img": "Kottayam",
+   "rep": 3
+  },
+  {
+   "id": "d261130_07",
+   "t": "history",
+   "lv": 1,
+   "q": "Who built the Buland Darwaza at Fatehpur Sikri?",
+   "o": [
+    "Babur",
+    "Akbar",
+    "Jahangir",
+    "Shah Jahan"
+   ],
+   "a": 1,
+   "ex": [
+    "Babur founded the Mughal Empire but did not build Fatehpur Sikri.",
+    "Correct! Akbar built it to celebrate his victory in Gujarat; it is one of the tallest gateways in the world.",
+    "Jahangir is known for his \"chain of justice\".",
+    "Shah Jahan built the Taj Mahal and the Red Fort in Delhi."
+   ],
+   "tip": "Buland = high; Akbar = great. A great king built a high gate.",
+   "img": "Buland Darwaza",
+   "rep": 2
+  },
+  {
+   "id": "d261130_08",
+   "t": "geography",
+   "lv": 1,
+   "q": "The Tropic of Cancer does NOT pass through which state?",
+   "o": [
+    "Gujarat",
+    "Odisha",
+    "Tripura",
+    "Mizoram"
+   ],
+   "a": 1,
+   "ex": [
+    "Gujarat is crossed by the Tropic of Cancer (it is the first state from the west).",
+    "Correct! Odisha lies just south of the Tropic of Cancer.",
+    "Tripura is crossed by the Tropic of Cancer.",
+    "Mizoram is crossed by the Tropic of Cancer (the last state in the east)."
+   ],
+   "tip": "8 states: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram. No Odisha!",
+   "img": "Tropic of Cancer",
+   "rep": 4
+  },
+  {
+   "id": "d261130_09",
+   "t": "polity",
+   "lv": 1,
+   "q": "To whom does the Speaker of the Lok Sabha give a resignation letter?",
+   "o": [
+    "President",
+    "Prime Minister",
+    "Deputy Speaker",
+    "Vice President"
+   ],
+   "a": 2,
+   "ex": [
+    "The President receives the resignations of the Vice President and the Prime Minister, but not the Speaker's.",
+    "The Prime Minister resigns to the President.",
+    "Correct! Under Article 94, the Speaker writes to the Deputy Speaker.",
+    "The Vice President chairs the Rajya Sabha; the Lok Sabha Speaker does not resign to him."
+   ],
+   "tip": "Speaker and Deputy Speaker are a pair: they hand letters to each other.",
+   "img": null,
+   "rep": 3
+  },
+  {
+   "id": "d261130_10",
+   "t": "kerala",
+   "lv": 1,
+   "q": "Who was the first Chief Minister of Kerala (1957)?",
+   "o": [
+    "Pattom Thanu Pillai",
+    "E. M. S. Namboodiripad",
+    "R. Sankar",
+    "C. Achutha Menon"
+   ],
+   "a": 1,
+   "ex": [
+    "Pattom Thanu Pillai became Chief Minister in 1960.",
+    "Correct! E. M. S. Namboodiripad led the first ministry in 1957, one of the first elected communist governments in the world.",
+    "R. Sankar became Chief Minister in 1962.",
+    "C. Achutha Menon was Chief Minister in the 1970s."
+   ],
+   "tip": "EMS = Elected Ministry Started (1957).",
+   "img": null,
+   "rep": 4
+  }
+ ],
+ "lines": [
+  "Article seventeen abolishes untouchability.",
+  "The Pamba is called Dakshina Bhagirathi.",
+  "The Indian Naval Academy is at Ezhimala in Kannur.",
+  "A barometer measures air pressure.",
+  "Kottayam was the first fully literate city in India.",
+  "Akbar built the Buland Darwaza at Fatehpur Sikri.",
+  "The Tropic of Cancer does not pass through Odisha."
+ ],
+ "words": [
+  "pamba",
+  "ezhimala",
+  "kannur",
+  "barometer",
+  "kottayam",
+  "akbar",
+  "odisha"
+ ]
+}
