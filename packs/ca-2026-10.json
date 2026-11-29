@@ -1,0 +1,464 @@
+{
+ "id": "ca-2026-10",
+ "title": "Current Affairs · October 2026",
+ "date": "2026-11-01",
+ "kind": "current",
+ "topics": {
+  "currentaffairs": {
+   "name": "Current Affairs",
+   "icon": "📰"
+  }
+ },
+ "questions": [
+  {
+   "id": "ca2610_01",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "The Nobel Prize in Medicine 2026 was given for which work?",
+   "o": [
+    "CRISPR gene editing",
+    "mRNA vaccines",
+    "Optogenetics, controlling nerve cells with light",
+    "Discovery of microRNA"
+   ],
+   "a": 2,
+   "ex": [
+    "CRISPR gene editing won the Nobel Prize in Chemistry in 2020.",
+    "mRNA vaccine work won the Medicine prize in 2023.",
+    "Correct! Deisseroth, Hegemann and Nagel won for light-gated ion channels, the base of optogenetics.",
+    "microRNA won the Medicine prize in 2024."
+   ],
+   "tip": "Opto means eye or light. Light switches nerves on.",
+   "img": "Optogenetics",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_02",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "Francis Halzen won the Nobel Prize in Physics 2026 for work at which neutrino observatory?",
+   "o": [
+    "Super-Kamiokande",
+    "IceCube",
+    "LIGO",
+    "Large Hadron Collider"
+   ],
+   "a": 1,
+   "ex": [
+    "Super-Kamiokande is in Japan. Its neutrino work helped win the 2015 Physics prize.",
+    "Correct! IceCube in Antarctica found high-energy neutrinos coming from space.",
+    "LIGO in the USA detected gravitational waves. It led to the 2017 prize.",
+    "The LHC at CERN found the Higgs boson, linked to the 2013 prize."
+   ],
+   "tip": "Ice Cube sits in the ice of Antarctica.",
+   "img": "IceCube Neutrino Observatory",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_03",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "The Nobel Prize in Chemistry 2026 was about which idea?",
+   "o": [
+    "Handedness (chirality) of molecules in asymmetric synthesis",
+    "Metal-organic frameworks",
+    "Protein structure prediction",
+    "Quantum dots"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Henri Kagan (France) and Kenso Soai (Japan) explained how molecular handedness can start and grow.",
+    "Metal-organic frameworks won the Chemistry prize in 2025.",
+    "Protein structure prediction won the Chemistry prize in 2024.",
+    "Quantum dots won the Chemistry prize in 2023."
+   ],
+   "tip": "Left hand, right hand. Molecules have hands too.",
+   "img": "Chirality (chemistry)",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_04",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "Anne Carson, who won the Nobel Prize in Literature 2026, is from which country?",
+   "o": [
+    "Hungary",
+    "South Korea",
+    "Canada",
+    "Norway"
+   ],
+   "a": 2,
+   "ex": [
+    "Hungary's Laszlo Krasznahorkai won the Literature prize in 2025.",
+    "South Korea's Han Kang won in 2024.",
+    "Correct! Anne Carson is a Canadian poet born in Toronto. Alice Munro was the earlier Canadian winner in 2013.",
+    "Norway's Jon Fosse won in 2023."
+   ],
+   "tip": "Carson, Canada. Two C words.",
+   "img": "Toronto",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_05",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "The Nobel Peace Prize 2026 was given to Navi Pillay. Which country is she from?",
+   "o": [
+    "Venezuela",
+    "South Africa",
+    "Japan",
+    "Iran"
+   ],
+   "a": 1,
+   "ex": [
+    "Venezuela's Maria Corina Machado won the Peace prize in 2025.",
+    "Correct! Navi Pillay of South Africa was UN High Commissioner for Human Rights from 2008 to 2014.",
+    "Japan's Nihon Hidankyo won the Peace prize in 2024.",
+    "Iran's Narges Mohammadi won in 2023."
+   ],
+   "tip": "Pillay, a Tamil name, from South Africa's Indian community, a judge for human rights.",
+   "img": "Oslo City Hall",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_06",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "The Nobel Prize in Economics 2026 went to Robert Hall and Michael Woodford for what?",
+   "o": [
+    "Innovation-driven growth",
+    "Institutions and prosperity",
+    "Women in the labour market",
+    "Microeconomic foundations of macroeconomic stabilisation"
+   ],
+   "a": 3,
+   "ex": [
+    "Innovation-driven growth won the Economics prize in 2025 (Mokyr, Aghion, Howitt).",
+    "Institutions and prosperity won in 2024 (Acemoglu, Johnson, Robinson).",
+    "Women in the labour market won in 2023 (Claudia Goldin).",
+    "Correct! Hall and Woodford showed how small decisions shape steps to keep the economy stable."
+   ],
+   "tip": "Hall and Woodford keep the economy on a steady road.",
+   "img": "Columbia University",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_07",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "What was India's rank in the Global Hunger Index 2026?",
+   "o": [
+    "100",
+    "105",
+    "111",
+    "102"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! India was 100th of 122 countries, in the Serious category.",
+    "105 was India's rank in GHI 2024.",
+    "111 was India's rank in GHI 2023.",
+    "102 was India's rank in GHI 2025."
+   ],
+   "tip": "A round 100 in 2026.",
+   "img": null,
+   "rep": 0
+  },
+  {
+   "id": "ca2610_08",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "In October 2026, India's Ramsar site count reached how many?",
+   "o": [
+    "89",
+    "103",
+    "75",
+    "94"
+   ],
+   "a": 1,
+   "ex": [
+    "89 is wrong. The Ramsar Convention was signed at Ramsar, Iran, in 1971.",
+    "Correct! With Sukhna Wetland and Sauj Jheel, India's Ramsar total became 103.",
+    "75 Ramsar sites was the count India reached in 2022, its 75th year of independence.",
+    "94 is wrong. World Wetlands Day is observed on 2 February."
+   ],
+   "tip": "One hundred and three, one more crossing of 100.",
+   "img": "Sukhna Lake",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_09",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "Which wetland in Chandigarh became a Ramsar site in October 2026?",
+   "o": [
+    "Chilika Lake",
+    "Vembanad-Kol",
+    "Sukhna Wetland",
+    "Sasthamkotta Lake"
+   ],
+   "a": 2,
+   "ex": [
+    "Chilika Lake in Odisha was among India's first Ramsar sites in 1981.",
+    "Vembanad-Kol is Kerala's largest Ramsar site, added in 2002.",
+    "Correct! Sukhna in Chandigarh was added with Sauj Jheel in Uttar Pradesh.",
+    "Sasthamkotta is Kerala's largest freshwater lake."
+   ],
+   "tip": "Sukhna sits below the Shivalik hills of Chandigarh.",
+   "img": "Sukhna Lake",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_10",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "Which rocket launched ISRO's navigation satellite NVS-03 on 30 October 2026?",
+   "o": [
+    "PSLV",
+    "LVM3",
+    "SSLV",
+    "GSLV"
+   ],
+   "a": 3,
+   "ex": [
+    "PSLV launched Chandrayaan-1 and Aditya-L1.",
+    "LVM3 launched Chandrayaan-3.",
+    "SSLV is ISRO's small satellite launch vehicle.",
+    "Correct! GSLV-F18 launched NVS-03, the third second-generation NavIC satellite, from Sriharikota."
+   ],
+   "tip": "G for GSLV, G for guiding the way with NavIC.",
+   "img": "Satish Dhawan Space Centre",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_11",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "NVS-03 belongs to which Indian satellite system?",
+   "o": [
+    "GAGAN",
+    "NavIC",
+    "INSAT",
+    "Cartosat"
+   ],
+   "a": 1,
+   "ex": [
+    "GAGAN is a system that improves GPS accuracy for aircraft.",
+    "Correct! NavIC is India's own navigation system. NVS-03 carries an Indian-made atomic clock.",
+    "INSAT is a series for communication and weather.",
+    "Cartosat satellites take map pictures of the Earth."
+   ],
+   "tip": "NavIC means Navigation with Indian Constellation.",
+   "img": "Satish Dhawan Space Centre",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_12",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "Which Union Territory was declared 100 percent literate under ULLAS in October 2026?",
+   "o": [
+    "Lakshadweep",
+    "Puducherry",
+    "Ladakh",
+    "Andaman and Nicobar Islands"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Lakshadweep was declared fully literate at Kavaratti. It comes under the Kerala High Court.",
+    "Puducherry is a UT whose capital is also called Puducherry.",
+    "Ladakh was the first to be declared fully literate under ULLAS, in 2024.",
+    "Andaman and Nicobar's capital is Sri Vijaya Puram."
+   ],
+   "tip": "Lakshadweep, Kerala's island neighbour, now reads fully.",
+   "img": "Kavaratti",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_13",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "In October 2026 the Cabinet renamed which scheme as Pradhan Mantri Samajik Sahayata Yojana?",
+   "o": [
+    "PMGKAY",
+    "MGNREGS",
+    "National Social Assistance Programme",
+    "Atal Pension Yojana"
+   ],
+   "a": 2,
+   "ex": [
+    "PMGKAY gives free foodgrains.",
+    "MGNREGS gives 100 days of rural work under a 2005 Act.",
+    "Correct! NSAP, which gives pensions to old, widowed and disabled poor people, was renamed and continued.",
+    "Atal Pension Yojana is a pension scheme for unorganised workers started in 2015."
+   ],
+   "tip": "Social Assistance becomes Samajik Sahayata. Same meaning in Hindi.",
+   "img": null,
+   "rep": 0
+  },
+  {
+   "id": "ca2610_14",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "Air Marshal Inderpal Singh Walia, the new Vice Chief of Air Staff from 1 November 2026, earlier headed which command?",
+   "o": [
+    "Western Air Command",
+    "Eastern Air Command",
+    "Southern Air Command",
+    "Central Air Command"
+   ],
+   "a": 1,
+   "ex": [
+    "Western Air Command has its headquarters in New Delhi.",
+    "Correct! He was chief of Eastern Air Command, headquartered at Shillong.",
+    "Southern Air Command has its headquarters in Thiruvananthapuram.",
+    "Central Air Command has its headquarters in Prayagraj."
+   ],
+   "tip": "East to Shillong, then to the top.",
+   "img": "Indian Air Force",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_15",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "Where were the 2026 Asian Games held?",
+   "o": [
+    "Hangzhou, China",
+    "Jakarta, Indonesia",
+    "Incheon, South Korea",
+    "Aichi-Nagoya, Japan"
+   ],
+   "a": 3,
+   "ex": [
+    "Hangzhou hosted the 2022 Asian Games, where India won a record 107 medals.",
+    "Jakarta and Palembang hosted in 2018.",
+    "Incheon hosted in 2014.",
+    "Correct! The 2026 Games were in Aichi and Nagoya, Japan, from 19 September to 4 October."
+   ],
+   "tip": "Nagoya, Japan, 2026.",
+   "img": "Nagoya",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_16",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "How many medals did India win at the 2026 Asian Games?",
+   "o": [
+    "107",
+    "85",
+    "70",
+    "57"
+   ],
+   "a": 1,
+   "ex": [
+    "107 was India's record haul at Hangzhou 2022.",
+    "Correct! India won 85 medals, 21 gold, and finished 4th.",
+    "70 medals came at Jakarta 2018.",
+    "57 medals came at Incheon 2014."
+   ],
+   "tip": "85 in 2026. Eight and five.",
+   "img": "Nagoya",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_17",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "India's women's hockey team won Asian Games gold in 2026 after 44 years by beating which team in the final?",
+   "o": [
+    "Japan",
+    "South Korea",
+    "China",
+    "Malaysia"
+   ],
+   "a": 2,
+   "ex": [
+    "Japan won the Asian Games women's hockey gold in 2018.",
+    "South Korea won the gold in 2014.",
+    "Correct! India beat China 1 to 0. The last gold was in 1982 at New Delhi. The win also gave a place at LA 2028.",
+    "Malaysia's capital is Kuala Lumpur."
+   ],
+   "tip": "Beat China, 1 nil, gold after 44 years.",
+   "img": "Field hockey",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_18",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "How many medals did India win at the 2026 Asian Para Games in Japan, a record?",
+   "o": [
+    "111",
+    "72",
+    "114",
+    "33"
+   ],
+   "a": 2,
+   "ex": [
+    "111 medals was India's haul at Hangzhou 2022.",
+    "72 medals came at Jakarta 2018.",
+    "Correct! India won 114 medals with 30 gold. Sheetal Devi won archery gold.",
+    "33 medals came at Incheon 2014."
+   ],
+   "tip": "114, three more than 111.",
+   "img": "Para archery",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_19",
+   "t": "currentaffairs",
+   "lv": 2,
+   "q": "Manisha Bhanwala became the first Indian woman senior world wrestling champion in 2026. Where were the World Championships held?",
+   "o": [
+    "Astana",
+    "Belgrade",
+    "Tirana",
+    "Zagreb"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! The 2026 Worlds were in Astana, Kazakhstan. She won the 59 kg freestyle gold.",
+    "Belgrade, Serbia, hosted the 2023 Worlds.",
+    "Tirana, Albania, hosted the 2024 Worlds.",
+    "Zagreb, Croatia, hosted the 2025 Worlds."
+   ],
+   "tip": "A for Astana, A for a first gold.",
+   "img": "Astana",
+   "rep": 0
+  },
+  {
+   "id": "ca2610_20",
+   "t": "currentaffairs",
+   "lv": 1,
+   "q": "The 50th Vayalar Award (2026) was given to R. Rajasree for which novel?",
+   "o": [
+    "Meesha",
+    "Athreyakam",
+    "Kattoorkadavu",
+    "Thapomayiyude Achan"
+   ],
+   "a": 1,
+   "ex": [
+    "Meesha by S. Hareesh won the 46th Vayalar Award.",
+    "Correct! Athreyakam won the 50th Vayalar Award, given at Nishagandhi, Thiruvananthapuram.",
+    "Kattoorkadavu by Ashokan Charuvil won in 2024.",
+    "Thapomayiyude Achan by E. Santhosh Kumar won in 2025."
+   ],
+   "tip": "Golden 50th for Athreyakam.",
+   "img": "Thiruvananthapuram",
+   "rep": 0
+  }
+ ],
+ "lines": [
+  "India ranked 100th in the Global Hunger Index 2026.",
+  "India now has 103 Ramsar sites, including Sukhna Wetland in Chandigarh.",
+  "ISRO launched NVS 03 on GSLV F18 from Sriharikota.",
+  "Lakshadweep became a fully literate Union Territory under ULLAS.",
+  "India won 85 medals at the 2026 Asian Games in Japan.",
+  "India's women's hockey team won Asian Games gold after 44 years.",
+  "Anne Carson of Canada won the Nobel Prize in Literature in 2026.",
+  "R. Rajasree won the 50th Vayalar Award for Athreyakam."
+ ]
+}

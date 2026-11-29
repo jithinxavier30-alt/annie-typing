@@ -21,6 +21,13 @@
    "date": "2026-11-29",
    "file": "week-2026-11-29.json",
    "kind": "weekly"
+  },
+  {
+   "id": "ca-2026-10",
+   "title": "Current Affairs · October 2026",
+   "date": "2026-11-01",
+   "file": "ca-2026-10.json",
+   "kind": "current"
   }
  ]
 }
