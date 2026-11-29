@@ -1,0 +1,245 @@
+{
+ "id": "daily-2026-11-29",
+ "title": "Daily 10 · 29 Nov 2026",
+ "date": "2026-11-29",
+ "kind": "daily",
+ "questions": [
+  {
+   "id": "d261129_01",
+   "t": "kerala",
+   "lv": 1,
+   "q": "Which was the first Tiger Reserve of Kerala (1978)?",
+   "o": [
+    "Parambikulam",
+    "Periyar",
+    "Wayanad",
+    "Eravikulam"
+   ],
+   "a": 1,
+   "ex": [
+    "Parambikulam became Kerala's second Tiger Reserve in 2010, in Palakkad district.",
+    "Correct! Periyar in Idukki became a Tiger Reserve in 1978 under Project Tiger.",
+    "Wayanad is a wildlife sanctuary that touches Karnataka and Tamil Nadu forests.",
+    "Eravikulam National Park in Munnar protects the Nilgiri tahr."
+   ],
+   "tip": "P for Periyar, P for Pioneer: the first tiger home of Kerala.",
+   "img": "Periyar National Park",
+   "rep": 3
+  },
+  {
+   "id": "d261129_02",
+   "t": "kerala",
+   "lv": 1,
+   "q": "Which is the smallest district of Kerala by area?",
+   "o": [
+    "Wayanad",
+    "Alappuzha",
+    "Pathanamthitta",
+    "Kasaragod"
+   ],
+   "a": 1,
+   "ex": [
+    "Wayanad is the only Kerala district on a plateau and has the fewest people.",
+    "Correct! Alappuzha is the smallest district by area; it is called the Venice of the East.",
+    "Pathanamthitta is home to Sabarimala and was formed in 1982.",
+    "Kasaragod is the northernmost district, called the land of seven languages."
+   ],
+   "tip": "Alappuzha is a small boat on big backwaters.",
+   "img": "Alappuzha",
+   "rep": 3
+  },
+  {
+   "id": "d261129_03",
+   "t": "kerala",
+   "lv": 1,
+   "q": "The Vaikom Satyagraha, for the right to walk on roads near the Vaikom temple, began in which year?",
+   "o": [
+    "1924",
+    "1931",
+    "1936",
+    "1947"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! It began on 30 March 1924 and went on till November 1925.",
+    "1931 is the year the Guruvayur Satyagraha began, led by K. Kelappan.",
+    "1936 is the year of the Temple Entry Proclamation of Travancore.",
+    "1947 is when India became free; the Paliyam Satyagraha also began that year."
+   ],
+   "tip": "Vaikom 24: the road was opened after a 600 day long fight, starting 1924.",
+   "img": "Vaikom Mahadeva Temple",
+   "rep": 4
+  },
+  {
+   "id": "d261129_04",
+   "t": "polity",
+   "lv": 1,
+   "q": "What is the minimum age to become a member of the Rajya Sabha?",
+   "o": [
+    "21 years",
+    "25 years",
+    "30 years",
+    "35 years"
+   ],
+   "a": 2,
+   "ex": [
+    "21 years is the minimum age for a member of a village panchayat.",
+    "25 years is the minimum age for a Lok Sabha member (Article 84).",
+    "Correct! A Rajya Sabha member must be at least 30 years old (Article 84).",
+    "35 years is the minimum age to become President or Vice President."
+   ],
+   "tip": "Lok 25, Rajya 30, President 35: climb five steps each time.",
+   "img": null,
+   "rep": 4
+  },
+  {
+   "id": "d261129_05",
+   "t": "polity",
+   "lv": 1,
+   "q": "Which writ is issued to free a person who is held in custody illegally?",
+   "o": [
+    "Mandamus",
+    "Habeas Corpus",
+    "Certiorari",
+    "Quo Warranto"
+   ],
+   "a": 1,
+   "ex": [
+    "Mandamus means we command; it orders an official to do a public duty.",
+    "Correct! Habeas Corpus means to have the body; the court asks for the detained person to be produced.",
+    "Certiorari lets a higher court cancel the order of a lower court.",
+    "Quo Warranto asks by what authority a person holds a public office."
+   ],
+   "tip": "Habeas Corpus = Have the Body: bring the person to court.",
+   "img": null,
+   "rep": 4
+  },
+  {
+   "id": "d261129_06",
+   "t": "science",
+   "lv": 1,
+   "q": "Which acid is present in vinegar?",
+   "o": [
+    "Citric acid",
+    "Acetic acid",
+    "Lactic acid",
+    "Tartaric acid"
+   ],
+   "a": 1,
+   "ex": [
+    "Citric acid is found in lemons and oranges.",
+    "Correct! Vinegar is a weak solution of acetic acid.",
+    "Lactic acid is found in curd and sour milk.",
+    "Tartaric acid is found in tamarind and grapes."
+   ],
+   "tip": "Vinegar is acetic: A for Achar, pickles are made with vinegar.",
+   "img": "Vinegar",
+   "rep": 3
+  },
+  {
+   "id": "d261129_07",
+   "t": "science",
+   "lv": 1,
+   "q": "Which is the largest gland in the human body?",
+   "o": [
+    "Pancreas",
+    "Liver",
+    "Thyroid",
+    "Pituitary"
+   ],
+   "a": 1,
+   "ex": [
+    "The pancreas makes insulin and digestive juices.",
+    "Correct! The liver is the largest gland; it makes bile.",
+    "The thyroid is in the neck and makes thyroxine; it needs iodine.",
+    "The pituitary is a small gland in the brain, called the master gland."
+   ],
+   "tip": "Liver is the Large one: L for Large, L for Liver.",
+   "img": "Liver",
+   "rep": 3
+  },
+  {
+   "id": "d261129_08",
+   "t": "history",
+   "lv": 1,
+   "q": "Who founded the Arya Samaj in 1875?",
+   "o": [
+    "Raja Ram Mohan Roy",
+    "Swami Dayananda Saraswati",
+    "Swami Vivekananda",
+    "Atmaram Pandurang"
+   ],
+   "a": 1,
+   "ex": [
+    "Raja Ram Mohan Roy founded the Brahmo Samaj in 1828.",
+    "Correct! Swami Dayananda Saraswati founded the Arya Samaj in Bombay in 1875 and gave the call Go back to the Vedas.",
+    "Swami Vivekananda founded the Ramakrishna Mission in 1897.",
+    "Atmaram Pandurang founded the Prarthana Samaj in Bombay in 1867."
+   ],
+   "tip": "Arya and Dayananda both have many A's, and both point back to the Vedas.",
+   "img": null,
+   "rep": 4
+  },
+  {
+   "id": "d261129_09",
+   "t": "geography",
+   "lv": 1,
+   "q": "Which is the largest freshwater lake in India?",
+   "o": [
+    "Chilika Lake",
+    "Wular Lake",
+    "Loktak Lake",
+    "Dal Lake"
+   ],
+   "a": 1,
+   "ex": [
+    "Chilika in Odisha is the largest brackish water lagoon in India.",
+    "Correct! Wular Lake in Jammu and Kashmir, fed by the Jhelum, is the largest freshwater lake.",
+    "Loktak in Manipur is famous for floating islands called phumdis.",
+    "Dal Lake in Srinagar is famous for houseboats and shikaras."
+   ],
+   "tip": "Wular is Wide: the widest sweet water lake.",
+   "img": "Wular Lake",
+   "rep": 4
+  },
+  {
+   "id": "d261129_10",
+   "t": "economy",
+   "lv": 1,
+   "q": "NITI Aayog, which replaced the Planning Commission, came into being in which year?",
+   "o": [
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "a": 1,
+   "ex": [
+    "In 2014 the plan to end the Planning Commission was announced on Independence Day.",
+    "Correct! NITI Aayog was set up on 1 January 2015; the Prime Minister is its chairperson.",
+    "In November 2016 the old 500 and 1000 rupee notes were demonetised.",
+    "On 1 July 2017 GST came into force in India."
+   ],
+   "tip": "NITI was born on New Year's Day 2015.",
+   "img": null,
+   "rep": 3
+  }
+ ],
+ "lines": [
+  "Periyar became the first Tiger Reserve of Kerala in 1978.",
+  "Alappuzha is the smallest district of Kerala.",
+  "A Rajya Sabha member must be at least 30 years old.",
+  "Vinegar contains acetic acid.",
+  "Wular is the largest freshwater lake in India."
+ ],
+ "words": [
+  "periyar",
+  "alappuzha",
+  "vaikom",
+  "habeas",
+  "acetic",
+  "liver",
+  "wular",
+  "niti"
+ ]
+}
