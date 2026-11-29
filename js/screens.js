@@ -114,8 +114,15 @@ SCR.home=()=>{
   const gkCard=`<div class="card"><h3>🧠 GK today</h3><div class="gkrow"><button class="gkbtn" onclick="startDaily()"><b>🔟 Daily 10</b><small>${d10done}/${d10.ids.length} done</small></button>
     <button class="gkbtn" onclick="startReview()"><b>🔁 Review</b><small>${due} waiting</small></button>${ch?`<button class="gkbtn" onclick="openChapter('${ch.id}')"><b>📖 Story</b><small>${esc(ch.title)}</small></button>`:''}</div>
     <div class="muted" style="margin-top:8px">Exam readiness: <b>${ready}%</b></div><div class="bar"><i style="width:${ready}%"></i></div></div>`;
-  if(ph)return`${missed}<div class="card hero" style="margin-bottom:14px">${avatarSVG(D.profile.avatar,mood,84).replace('class="av"','class="av bounce"')}<div style="flex:1"><h2>${greeting()}, ${esc(herName())}!</h2><div class="bubble">${msg}</div></div></div>
-    ${planHTML()}${gkCard}<div class="grid g2" style="margin-top:14px"><div class="card stat">${ringSVG(S.todaySec/(goal*60),todayMin+'/'+goal,'minutes')}<div><b>Today</b><div class="muted">${S.todaySec>=goal*60?'Goal done ✅':'Keep going!'}</div></div></div>${challengesHTML()}</div>`;
+  if(ph){const p=makePlan();const allDone=p.done.every(Boolean);
+    return`${missed}<div class="phero">${avatarSVG(D.profile.avatar,mood,56)}<div><b>${greeting()}, ${esc(herName())}!</b><small>${todayMin}/${goal} min today · 🧠 ${ready}% ready</small></div></div>
+    <div class="pbig"><button class="primary" onclick="startDaily()"><span>🔟</span>Daily 10<small>${d10done}/${d10.ids.length}</small></button>
+     <button onclick="startReview()"><span>🔁</span>Review<small>${due} waiting</small></button>
+     ${ch?`<button onclick="openChapter('${ch.id}')"><span>📖</span>Story<small>${esc(ch.title)}</small></button>`:''}
+     <button onclick="startMock()"><span>📝</span>Mock test<small>PSC marking</small></button></div>
+    <div class="card plan compact"><div class="planhead"><b>🗓️ Today's plan</b><span class="chip">${p.done.filter(Boolean).length}/${p.steps.length}</span></div>
+     ${p.steps.map((s,i)=>`<div class="pstep${p.done[i]?' done':''}" onclick="${p.done[i]?'':s.act}"><span class="pcheck">${p.done[i]?'✅':i+1}</span><div class="pbody"><b>${esc(s.label)}</b></div>${p.done[i]?'':'<span>➜</span>'}</div>`).join('')}
+     ${allDone&&!p.gift?`<button class="green giftbtn" style="width:100%" onclick="openGift()">🎁 Open your gift!</button>`:''}</div>`}
   return`${missed}${quest}
   ${away>=3?`<div class="card" style="margin-bottom:16px;border-left:6px solid var(--accent2)"><div class="hero"><div style="font-size:40px">💪</div><div style="flex:1"><h3>It has been ${away} days</h3><p class="muted" style="margin:0">Start with a 2-minute warm-up so your fingers remember the way.</p></div><button class="green big" onclick="startWarmup()">Quick warm-up</button></div></div>`:''}
   <div class="grid homegrid"><div><div class="card" style="margin-bottom:16px"><div class="hero">${avatarSVG(D.profile.avatar,mood,110).replace('class="av"','class="av bounce"')}

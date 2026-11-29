@@ -58,12 +58,10 @@ SCR.quiz=()=>{const q=QMAP[QZ.ids[QZ.i]];const n=QZ.ids.length;const a=QZ.ans[q.
   <div class="card qcard"><div class="qmeta">${T.icon} ${esc(T.name)}${q.rep?` · <span class="rep">🔁 asked ${q.rep}× in exams</span>`:''}</div>
    ${photoHTML(q.img)}<h2 class="qtext">${esc(q.q)}</h2>
    <div class="opts">${q.o.map((o,i)=>{let cls='';if(shown){if(i===q.a)cls='right';else if(i===a)cls='wrong';else cls='dim'}
-     return`<button class="opt ${cls}" ${shown?'disabled':''} onclick="quizAnswer(${i})"><span class="ol">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`}).join('')}</div>
-   ${shown?`<div class="explain"><h3>${a===q.a?'✅ Correct!':'💡 Here is the answer'}</h3>
-     ${q.o.map((o,i)=>`<div class="exrow ${i===q.a?'ok':''}"><b>${i===q.a?'✅':'❌'} ${'ABCD'[i]}. ${esc(o)}</b><span>${esc((q.ex||[])[i]||'')}</span></div>`).join('')}
-     ${q.tip?`<div class="trick">🧠 Memory trick: ${esc(q.tip)}</div>`:''}
-     <div class="mbtns"><button class="primary big" onclick="quizNext()">${QZ.i+1<n?'Next ➜':'Finish 🎉'}</button></div></div>`:''}
-  </div><p class="muted" style="text-align:center">Tip: press 1-4 to answer, Enter for next.</p></div>`};
+     return`<button class="opt ${cls}" ${shown?'disabled':''} onclick="quizAnswer(${i})"><span class="ol">${shown?(i===q.a?'✅':'❌'):'ABCD'[i]}</span><span><span class="otxt">${esc(o)}</span>${shown?`<small class="oex">${esc((q.ex||[])[i]||'')}</small>`:''}</span></button>`}).join('')}</div>
+   ${shown?`<div class="explain"><b>${a===q.a?'🎉 Correct!':'💡 The answer is '+'ABCD'[q.a]+'.'}</b> <span class="muted">Each option above teaches you a fact.</span>
+     ${q.tip?`<div class="trick">🧠 ${esc(q.tip)}</div>`:''}</div>`:''}
+  </div>${shown?`<div class="qnext"><button class="primary big" onclick="quizNext()">${QZ.i+1<n?'Next ➜':'Finish 🎉'}</button></div>`:''}${isPhone()?'':'<p class="muted" style="text-align:center">Tip: press 1-4 to answer, Enter for next.</p>'}</div>`};
 SCR.quizAfter=()=>loadPhotos();
 function quizAnswer(i){const q=QMAP[QZ.ids[QZ.i]];if(QZ.ans[q.id]!==undefined)return;QZ.ans[q.id]=i;const ok=i===q.a;srsAnswer(q.id,ok);
   if(QZ.mode==='daily'){const d=dailySet();d.ans[q.id]=ok?1:0}ok?SND.ok():SND.err();save(true);render();
@@ -88,11 +86,13 @@ function chapterOpen(s,c){const idx=s.chapters.indexOf(c);if(idx<=0)return true;
 function nextChapter(){for(const lv of [1,2,3])for(const s of GKX.series)for(const c of s.chapters)if((c.level||1)===lv&&chapterOpen(s,c)&&!(D.stories[c.id]&&D.stories[c.id].done))return c;return null}
 function openChapter(id){go('chapter',{id})}
 SCR.chapter=a=>{const c=findChapter(a.id);if(!c)return'<p>Chapter not found.</p>';const st=D.stories[c.id]||{};const ph=isPhone();
-  return`<div class="story"><p><button onclick="go('gk',{tab:'stories'})">◀ Stories</button></p>
+  return`<div class="story">${ph?'':`<p><button onclick="go('gk',{tab:'stories'})">◀ Stories</button></p>`}
   <div class="card"><div class="qmeta">${c.series.icon} ${esc(c.series.title)} · Level ${c.level||1}</div><h1>${esc(c.title)}</h1>${photoHTML(c.photo,'wide')}
-  ${c.pages.map((p,i)=>`<p class="spage">${esc(p)}</p>`).join('')}
+  ${ph?`<p class="spage">${esc(c.pages[a.p||0])}</p><div class="pager">${c.pages.map((_,i)=>`<i class="${i===(a.p||0)?'on':''}"></i>`).join('')}</div>
+     ${(a.p||0)<c.pages.length-1?`<div class="mbtns"><button ${(a.p||0)===0?'disabled':''} onclick="go('chapter',{id:'${c.id}',p:${(a.p||0)-1}})">◀</button><button class="primary big" onclick="go('chapter',{id:'${c.id}',p:${(a.p||0)+1}})">Next page ➜</button></div>`:''}`
+   :c.pages.map((p,i)=>`<p class="spage">${esc(p)}</p>`).join('')}
   <div class="mbtns">${ph?'':`<button class="primary big" onclick="startStoryPage('${c.id}',${Math.min(st.pages||0,c.pages.length-1)})">⌨️ ${st.pages?'Continue typing':'Type this chapter'} (${Math.min(st.pages||0,c.pages.length)}/${c.pages.length} pages)</button>`}
-   <button class="${ph?'primary big':'green big'}" onclick="startChapterQuiz('${c.id}')">🧠 Chapter quiz</button></div>
+   ${!ph||(a.p||0)>=c.pages.length-1?`<button class="${ph?'primary big':'green big'}" onclick="startChapterQuiz('${c.id}')">🧠 Chapter quiz</button>`:''}</div>
   ${st.done?`<p style="text-align:center">✅ Done · best quiz ${st.quiz||0}/${c.qs.length} · <a href="#" onclick="showCard('${c.id}');return false">see fact card</a></p>`:''}</div></div>`};
 SCR.chapterAfter=()=>loadPhotos();
 function startStoryPage(id,p){const c=findChapter(id);const text=typeable(c.pages[p],numbersOK());
