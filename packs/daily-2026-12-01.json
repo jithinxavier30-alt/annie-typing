@@ -1,0 +1,245 @@
+{
+ "id": "daily-2026-12-01",
+ "title": "Daily 10 · 1 Dec 2026",
+ "date": "2026-12-01",
+ "kind": "daily",
+ "questions": [
+  {
+   "id": "d261201_01",
+   "t": "kerala",
+   "lv": 1,
+   "q": "The Attingal Revolt of 1721, often called the first organised revolt against the British in India, was against the English factory at:",
+   "o": [
+    "Anjengo",
+    "Thalassery",
+    "Kochi",
+    "Kollam"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Local people attacked the English East India Company men near the Anjengo (Anchuthengu) fort in 1721.",
+    "Thalassery had an English factory in North Malabar, linked later with the Pazhassi revolts.",
+    "Kochi was first a Portuguese base, then Dutch; it was not the place of the 1721 revolt.",
+    "Kollam (Quilon) had Portuguese and Dutch trade; the Kundara Proclamation of Velu Thampi (1809) was near here."
+   ],
+   "tip": "A for Attingal, A for Anjengo, both in 1721.",
+   "img": "Anchuthengu Fort",
+   "rep": 3
+  },
+  {
+   "id": "d261201_02",
+   "t": "kerala",
+   "lv": 1,
+   "q": "The Mattancherry Palace in Kochi, popularly called the Dutch Palace, was actually built by the:",
+   "o": [
+    "Dutch",
+    "Portuguese",
+    "British",
+    "French"
+   ],
+   "a": 1,
+   "ex": [
+    "The Dutch only repaired and extended it around 1663, so it got the name Dutch Palace.",
+    "Correct! The Portuguese built it around 1555 and gifted it to the Raja of Kochi.",
+    "The British came later; they did not build this palace.",
+    "The French had their base at Mahe in Kerala, not in Kochi."
+   ],
+   "tip": "Dutch Palace has a Portuguese heart: the name lies, the builder was Portuguese.",
+   "img": "Mattancherry Palace",
+   "rep": 3
+  },
+  {
+   "id": "d261201_03",
+   "t": "kerala",
+   "lv": 1,
+   "q": "Which region of Kerala, called the Rice Bowl of Kerala, has farming below sea level and is a FAO GIAHS site?",
+   "o": [
+    "Palakkad",
+    "Wayanad",
+    "Kuttanad",
+    "Ponnani"
+   ],
+   "a": 2,
+   "ex": [
+    "Palakkad is also a big rice area and is called the granary of Kerala, but it is not below sea level.",
+    "Wayanad is a hilly plateau, known for coffee, pepper and Edakkal Caves.",
+    "Correct! Kuttanad farms paddy below sea level and was declared a GIAHS by FAO in 2013.",
+    "Ponnani is a coastal town in Malappuram at the mouth of the Bharathapuzha."
+   ],
+   "tip": "Kuttanad goes down under the sea level, like a bowl full of rice.",
+   "img": "Kuttanad",
+   "rep": 3
+  },
+  {
+   "id": "d261201_04",
+   "t": "polity",
+   "lv": 1,
+   "q": "Which Article of the Constitution deals with the Finance Commission?",
+   "o": [
+    "Article 265",
+    "Article 280",
+    "Article 300A",
+    "Article 312"
+   ],
+   "a": 1,
+   "ex": [
+    "Article 265 says no tax can be collected without the authority of law.",
+    "Correct! Article 280 sets up the Finance Commission every five years to share taxes between Centre and states.",
+    "Article 300A makes the right to property a legal right after it left Fundamental Rights.",
+    "Article 312 is about All India Services like IAS and IPS."
+   ],
+   "tip": "Article 280: Finance Commission shares money, every 5 years.",
+   "img": null,
+   "rep": 3
+  },
+  {
+   "id": "d261201_05",
+   "t": "polity",
+   "lv": 1,
+   "q": "How many languages are now listed in the Eighth Schedule of the Constitution?",
+   "o": [
+    "14",
+    "18",
+    "22",
+    "24"
+   ],
+   "a": 2,
+   "ex": [
+    "14 languages were in the original Constitution in 1950.",
+    "18 was the count after the 71st Amendment (1992) added Konkani, Manipuri and Nepali.",
+    "Correct! The 92nd Amendment (2003) added Bodo, Dogri, Maithili and Santali, making 22.",
+    "24 is not correct; no amendment has taken the list to 24."
+   ],
+   "tip": "Eighth Schedule, 22 languages: 8 + 14 original = 22.",
+   "img": null,
+   "rep": 3
+  },
+  {
+   "id": "d261201_06",
+   "t": "science",
+   "lv": 1,
+   "q": "What is the structural and functional unit of the kidney?",
+   "o": [
+    "Neuron",
+    "Nephron",
+    "Alveolus",
+    "Villus"
+   ],
+   "a": 1,
+   "ex": [
+    "A neuron is the unit of the nervous system.",
+    "Correct! Each kidney has about one million nephrons that filter the blood and make urine.",
+    "Alveoli are tiny air sacs in the lungs where gases are exchanged.",
+    "Villi are finger like parts in the small intestine that absorb food."
+   ],
+   "tip": "NEPHron for kidNEY: both have N and E.",
+   "img": "Nephron",
+   "rep": 3
+  },
+  {
+   "id": "d261201_07",
+   "t": "science",
+   "lv": 1,
+   "q": "The ozone layer that protects us from ultraviolet rays is found mainly in the:",
+   "o": [
+    "Troposphere",
+    "Stratosphere",
+    "Mesosphere",
+    "Thermosphere"
+   ],
+   "a": 1,
+   "ex": [
+    "The troposphere is the lowest layer, where all our weather happens.",
+    "Correct! Most ozone is in the stratosphere, which blocks harmful UV rays from the Sun.",
+    "The mesosphere is the coldest layer, where most meteors burn up.",
+    "The thermosphere holds the ionosphere, which reflects radio waves."
+   ],
+   "tip": "Ozone is a Shield in the Stratosphere: S for S.",
+   "img": "Ozone layer",
+   "rep": 3
+  },
+  {
+   "id": "d261201_08",
+   "t": "history",
+   "lv": 1,
+   "q": "The Permanent Settlement of 1793 in Bengal was introduced by:",
+   "o": [
+    "Lord Wellesley",
+    "Warren Hastings",
+    "Lord Cornwallis",
+    "Lord Dalhousie"
+   ],
+   "a": 2,
+   "ex": [
+    "Lord Wellesley is known for the Subsidiary Alliance system.",
+    "Warren Hastings was the first Governor General of Bengal; he tried a five year land revenue farming system.",
+    "Correct! Lord Cornwallis made the zamindars owners of land with a fixed revenue forever.",
+    "Lord Dalhousie is known for the Doctrine of Lapse and the first railway in 1853."
+   ],
+   "tip": "Cornwallis fixed the Corn (land) revenue for ever: Permanent.",
+   "img": null,
+   "rep": 3
+  },
+  {
+   "id": "d261201_09",
+   "t": "geography",
+   "lv": 1,
+   "q": "Indira Point, the southernmost point of India, is on which island?",
+   "o": [
+    "Little Andaman",
+    "Car Nicobar",
+    "Great Nicobar",
+    "Middle Andaman"
+   ],
+   "a": 2,
+   "ex": [
+    "Little Andaman is the southern island of the Andaman group, north of the Ten Degree Channel.",
+    "Car Nicobar is the northernmost island of the Nicobar group.",
+    "Correct! Indira Point is at the southern tip of Great Nicobar Island.",
+    "Middle Andaman lies between North and South Andaman."
+   ],
+   "tip": "Great Nicobar is great and last: the full stop of India.",
+   "img": "Indira Point",
+   "rep": 3
+  },
+  {
+   "id": "d261201_10",
+   "t": "economy",
+   "lv": 1,
+   "q": "The Reserve Bank of India started working on 1 April 1935 on the advice of which commission?",
+   "o": [
+    "Hilton Young Commission",
+    "Simon Commission",
+    "Hunter Commission",
+    "Lee Commission"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! The Hilton Young Commission (1926) advised a central bank; the RBI Act came in 1934.",
+    "The Simon Commission (1927) came to review the working of the 1919 reforms and was boycotted.",
+    "The Hunter Commission inquired into the Jallianwala Bagh massacre of 1919.",
+    "The Lee Commission (1923) dealt with the Indian civil services."
+   ],
+   "tip": "Hilton Young made the young RBI: a bank for a young India.",
+   "img": "Reserve Bank of India",
+   "rep": 3
+  }
+ ],
+ "lines": [
+  "The Attingal Revolt of 1721 was against the English at Anjengo.",
+  "The Portuguese built the Mattancherry Palace, later called the Dutch Palace.",
+  "Kuttanad grows rice below sea level and is called the rice bowl of Kerala.",
+  "Article 280 deals with the Finance Commission.",
+  "Lord Cornwallis brought the Permanent Settlement to Bengal in 1793."
+ ],
+ "words": [
+  "anjengo",
+  "mattancherry",
+  "kuttanad",
+  "nephron",
+  "stratosphere",
+  "cornwallis",
+  "nicobar",
+  "reserve"
+ ]
+}

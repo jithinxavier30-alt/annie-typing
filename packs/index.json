@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "packs": [
+  {
+   "id": "daily-2026-12-01",
+   "title": "Daily 10 · 1 Dec 2026",
+   "date": "2026-12-01",
+   "file": "daily-2026-12-01.json",
+   "kind": "daily"
+  },
   {
    "id": "daily-2026-11-29",
    "title": "Daily 10 · 29 Nov 2026",
