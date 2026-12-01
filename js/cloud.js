@@ -25,7 +25,7 @@ async function cloudPull(){if(!CLOUD.user)return;CLOUD.pulling=true;
     if(snap.exists){const inc=JSON.parse(snap.data().json||'{}');const hadPin=!!D.profile.pinHash;mergeAll(inc);save(true);
       if(!hadPin&&D.profile.pinHash){toast('☁️ Your progress is here! Enter your PIN.');go('login')}else if(CUR.screen&&CUR.screen!=='type'&&CUR.screen!=='game'&&CUR.screen!=='quiz'&&CUR.screen!=='mock')render()}
     else if(CUR.screen==='setup'&&!D.profile.pinHash){toast('No saved progress found for this account yet. Let\'s set up!')}
-    CLOUD.pulling=false;if(D.profile.pinHash)await cloudPush()}
+    CLOUD.pulling=false;if(D.profile.pinHash){await cloudPush();checkWritingFeedback()}}
   catch(e){CLOUD.pulling=false;CLOUD.status='error';console.warn(e)}updateSyncChip()}
 function cloudExport(){const o=JSON.parse(JSON.stringify(D));delete o.settings;delete o.remindedOn;return o}
 async function cloudPush(){if(!CLOUD.user||!D.profile.pinHash||CLOUD.pulling)return;CLOUD.pushing=true;updateSyncChip();
@@ -62,7 +62,7 @@ function mergeAll(inc){if(!inc||!Array.isArray(inc.sessions))return;inc=upgrade(
     if(newer){['name','short','avatar','buddyName'].forEach(k=>{if(ip[k])D.profile[k]=ip[k]})}}
   if(inc.plan&&D.plan&&inc.plan.day===D.plan.day&&inc.plan.steps.length===D.plan.steps.length){D.plan.done=D.plan.done.map((d,i)=>d||inc.plan.done[i]);D.plan.gift=D.plan.gift||inc.plan.gift}
   else if(inc.plan&&(!D.plan||inc.plan.day>D.plan.day))D.plan=inc.plan;
-  for(const[k,v] of Object.entries(inc.writing||{})){const l=D.writing[k];if(!l||(v.ts||0)>(l.ts||0))D.writing[k]=v}
+  for(const[k,v] of Object.entries(inc.writing||{})){const l=D.writing[k];if(!l||(v.ts||0)>(l.ts||0))D.writing[k]=v;else if(v.fb&&(!l.fb||(v.fb.ts||0)>(l.fb.ts||0))){l.fb=v.fb;l.fbSeen=v.fbSeen}else if(v.fbSeen&&l.fb&&v.fb&&v.fb.ts===l.fb.ts)l.fbSeen=true}
   const rank={new:0,planned:1,done:2};(inc.ideas||[]).forEach(x=>{const l=D.ideas.find(y=>y.id===x.id);if(!l)D.ideas.push(x);else if((rank[x.status]||0)>(rank[l.status]||0))l.status=x.status});
   AVATARS.forEach(a=>{if(a.unlock&&avatarUnlocked(a)&&!D.seenAvatars.includes(a.id))D.seenAvatars.push(a.id)})}
 

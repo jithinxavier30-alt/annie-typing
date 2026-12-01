@@ -43,7 +43,7 @@ Maths & Reasoning topics: ma_arith, ma_reason. (New topics may be added in a pac
   `"writing":{"date":"YYYY-MM-DD (Saturday)","title":"…","mins":60,"precis":{"passage":"250-320 words","target":<one-third of the word count>,"title":"…","model":"model précis near target","points":["4-6 main points"]},
   "comp":{"passage":"280-350 words on a legal or social-justice topic","questions":[10 × {"q":"…","points":["key point of a good 1-3 sentence answer"]}]},"essays":[3 × {"topic":"…","points":["3-5 idea points"]}]}`.
   Write every passage yourself (never copy a newspaper or book). Essay topics: one on courts/law, one current or social issue, one personal ("My experience of …").
-  The app opens it on its date; photos go to Firestore `writingPhotos` and the supporter view.
+  The app opens it on its date; photos go to Firestore `writingPhotos` and the supporter view. The supporter can paste marked feedback (Firestore `writingFeedback/{submission id}`), which she sees under Learn > Writing.
 - Past papers live in `packs/paper-hc-<year>.json` with a `paper` block {title, year, mins, neg, order, note}.
 
 ## Content rules (important)

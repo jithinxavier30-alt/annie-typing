@@ -23,5 +23,14 @@ service cloud.firestore {
                   || (request.auth.token.email_verified == true && resource.data.supporterEmail == request.auth.token.email));
       allow update, delete: if request.auth != null && resource.data.owner == request.auth.uid;
     }
+    match /writingFeedback/{sub} {
+      allow create, update: if request.auth != null
+                  && request.auth.token.email_verified == true
+                  && get(/databases/$(database)/documents/writingPhotos/$(sub + '_0')).data.supporterEmail == request.auth.token.email
+                  && request.resource.data.supporterEmail == request.auth.token.email
+                  && request.resource.data.owner == get(/databases/$(database)/documents/writingPhotos/$(sub + '_0')).data.owner;
+      allow read: if request.auth != null && (resource.data.owner == request.auth.uid
+                  || (request.auth.token.email_verified == true && resource.data.supporterEmail == request.auth.token.email));
+    }
   }
 }

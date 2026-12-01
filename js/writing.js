@@ -25,7 +25,8 @@ SCR.writing=()=>{const t=currentTask();const nx=nextTask();const hist=Object.ent
    <div class="grid g2">${Object.entries(WMODES).map(([k,m])=>`<button class="tile" onclick="startWriting('${t.id}','${k}')"><span>${m.icon}</span><b>${m.name}</b><small>${m.mins} minutes${k==='full'?' · like the exam':''}</small></button>`).join('')}</div>
    <p class="muted" style="font-size:13px">Busy day? Do one part now and the rest later. The full test counts as this week's practice.</p></div>
   ${nx?`<p class="muted">Next task opens ${prettyDay(nx.date)}.</p>`:''}
-  <h2>My past practice</h2>${hist.length?hist.map(([id,x])=>`<div class="card" style="margin:8px 0"><div class="setrow"><span>${prettyDay(dayKey(x.ts))} · ${esc(x.title||'')} · ${esc(WMODES[x.mode]?WMODES[x.mode].name:'')}</span><b>${x.score}/${x.max}</b></div>${x.photos?`<small class="muted">📷 ${x.photos} photo${x.photos>1?'s':''} saved${x.shared?' and shared':''}</small>`:''}</div>`).join(''):'<p class="muted">Nothing yet. Your scores will show here week by week.</p>'}`};
+  <h2>My past practice</h2>${hist.length?hist.map(([id,x])=>`<div class="card" style="margin:8px 0"><div class="setrow"><span>${prettyDay(dayKey(x.ts))} · ${esc(x.title||'')} · ${esc(WMODES[x.mode]?WMODES[x.mode].name:'')}</span><b>${x.score}/${x.max}</b></div>${x.photos?`<small class="muted">📷 ${x.photos} photo${x.photos>1?'s':''} saved${x.shared?' and shared':''}</small>`:''}
+   ${x.fb?`<div class="mbtns" style="justify-content:flex-start"><button class="green" onclick="showFeedback('${id}')">💬 Feedback from ${esc(x.fb.from||'your supporter')}${x.fb.marks!=null&&x.fb.marks!==''?` · ${x.fb.marks}/${x.max}`:''}${x.fbSeen?'':' 🆕'}</button></div>`:''}</div>`).join(''):'<p class="muted">Nothing yet. Your scores will show here week by week.</p>'}`};
 
 /* ---------- the timed test ---------- */
 function startWriting(id,mode){const task=writingTasks().find(t=>t.id===id);if(!task)return;const m=WMODES[mode];
@@ -94,13 +95,36 @@ async function saveWriting(){const sc=wScore();const t=WR.task;const sid=uid();c
 /* ---------- supporter: her writing photos ---------- */
 async function loadSupWriting(){try{const q=await CLOUD.db.collection('writingPhotos').where('supporterEmail','==',(CLOUD.user.email||'').toLowerCase()).get();
   const g={};q.forEach(d=>{const x=d.data();(g[x.sub]=g[x.sub]||{meta:x,pics:[]}).pics.push(x)});
-  window._supW=Object.values(g).sort((a,b)=>b.meta.ts-a.meta.ts).slice(0,12);window._supW.forEach(s=>s.pics.sort((a,b)=>a.idx-b.idx))}catch(e){console.warn(e);window._supW=[]}
+  window._supW=Object.values(g).sort((a,b)=>b.meta.ts-a.meta.ts).slice(0,12);window._supW.forEach(s=>s.pics.sort((a,b)=>a.idx-b.idx));await loadSupFeedback()}catch(e){console.warn(e);window._supW=[]}
   const el=$('#supWriting');if(el)el.innerHTML=supWritingHTML()}
 function supWritingHTML(){const a=window._supW;if(!a)return'<p class="muted">Loading…</p>';if(!a.length)return'<p class="muted">No writing photos shared yet.</p>';
   return a.map((s,k)=>`<div class="card" style="margin:10px 0"><div class="setrow"><span>${prettyDay(s.meta.date)} · ${esc(s.meta.title)} · ${esc((WMODES[s.meta.mode]||{}).name||'')}</span><b>Self-check ${s.meta.score}/${s.meta.max}</b></div>
     <div class="wthumbs">${s.pics.map((p,i)=>`<div><a href="${p.data}" target="_blank" rel="noopener"><img src="${p.data}" alt="page ${i+1}"></a><a class="dl" href="${p.data}" download="writing_${s.meta.date}_page${i+1}.jpg">⬇ Download</a></div>`).join('')}</div>
-    <button onclick="copyWritingTask(${k})">📋 Copy the task for Claude</button></div>`).join('')}
+    <button onclick="copyWritingTask(${k})">📋 Copy the task for Claude</button>
+    <div class="wfbbox"><b>✍️ Feedback for her</b>${s.fb?` <span class="chip">✅ sent${s.fb.marks!=null?` · ${s.fb.marks}/${s.meta.max}`:''}</span>`:''}
+     <textarea id="fbT${k}" rows="6" placeholder="Paste Claude's feedback here, or write your own">${esc(s.fb?s.fb.text:'')}</textarea>
+     <div class="setrow"><span>Marks out of ${s.meta.max} (optional)</span><input id="fbM${k}" type="number" min="0" max="${s.meta.max}" value="${s.fb&&s.fb.marks!=null?s.fb.marks:''}" style="width:90px"></div>
+     <button class="primary" onclick="sendFeedback(${k})">${s.fb?'Update feedback':'Send to her'} 💜</button></div></div>`).join('')}
 function copyWritingTask(k){const s=window._supW[k];const t=writingTasks().find(x=>x.id===s.meta.task);
-  let txt=`Please mark this handwritten High Court Assistant descriptive practice (photos attached). Give marks out of ${s.meta.max} and simple, kind suggestions.\nShe did: ${(WMODES[s.meta.mode]||{}).name||s.meta.mode}.\n`;
+  let txt=`Please mark this handwritten Kerala High Court Assistant descriptive practice (photos attached). Marks out of ${s.meta.max}.\nShe did: ${(WMODES[s.meta.mode]||{}).name||s.meta.mode}. Her self-check score: ${s.meta.score}/${s.meta.max}.\nReply in simple, kind English as plain text (no tables), in this format so I can paste it into her app:\nMARKS: Précis x/10, Comprehension x/20, Essays x/30, Total x/${s.meta.max} (only the parts she did)\nDONE WELL: 2 points\nTO IMPROVE: 2 or 3 points, each with one example from her paper\nBETTER VERSION: a corrected version of her précis (or of one weak answer)\n`;
   if(t){txt+=`\nPRÉCIS PASSAGE (write in about ${t.precis.target} words):\n${t.precis.passage}\n\nCOMPREHENSION PASSAGE:\n${t.comp.passage}\nQuestions (max 3 sentences each):\n${t.comp.questions.map((q,i)=>(i+1)+'. '+q.q).join('\n')}\n\nESSAY TOPICS (any two, 150 words each):\n${t.essays.map((e,i)=>(i+1)+'. '+e.topic).join('\n')}`}
   navigator.clipboard.writeText(txt).then(()=>toast('Copied! Paste it into Claude with the photos.')).catch(()=>toast('Could not copy.'))}
+
+/* ---------- checked feedback: supporter writes it, she reads it ---------- */
+async function checkWritingFeedback(){if(!CLOUD.user)return;try{const q=await CLOUD.db.collection('writingFeedback').where('owner','==',CLOUD.user.uid).get();let nw=0;
+  q.forEach(d=>{const f=d.data();const r=D.writing[d.id];if(!r)return;if(!r.fb||(f.ts||0)>(r.fb.ts||0)){r.fb={text:f.text||'',marks:f.marks,from:f.from||'',ts:f.ts||0};r.fbSeen=false;nw++}});
+  if(nw){save();toast(`✅ Your writing has been checked! See Learn ➜ ✍️ Writing.`,6000);if(CUR.screen==='writing'||(CUR.screen==='gk'&&CUR.arg.tab==='write'))render()}}catch(e){console.warn(e)}}
+function taskHTML(t){if(!t)return'';return`<details><summary>Show the task (passages and questions)</summary>${partHTML('precis',t)}${partHTML('comp',t)}${partHTML('essays',t)}</details>`}
+function showFeedback(id){const r=D.writing[id];if(!r||!r.fb)return;r.fbSeen=true;save(true);const t=writingTasks().find(x=>x.id===r.task);
+  showModal(`<div class="result" style="text-align:left"><h2 style="text-align:center">💬 Feedback on your writing</h2>
+   <p style="text-align:center">${esc(r.title||'')} · ${prettyDay(dayKey(r.ts))}</p>
+   <div class="resgrid" style="grid-template-columns:1fr 1fr"><div><b>${r.fb.marks!=null&&r.fb.marks!==''?r.fb.marks:'–'}/${r.max}</b>checked marks</div><div><b>${r.score}/${r.max}</b>your self-check</div></div>
+   <div class="wfb">${esc(r.fb.text)}</div>${taskHTML(t)}
+   <div class="mbtns"><button class="primary" onclick="closeModal();render()">Thank you 💜</button></div></div>`)}
+async function sendFeedback(k){const s=window._supW[k];const text=($('#fbT'+k).value||'').trim();const mv=$('#fbM'+k).value.trim();
+  if(!text){toast('Paste or type the feedback first.');return}const marks=mv===''?null:Math.max(0,Math.min(s.meta.max,Number(mv)));
+  try{await CLOUD.db.collection('writingFeedback').doc(s.meta.sub).set({owner:s.meta.owner,supporterEmail:(CLOUD.user.email||'').toLowerCase(),sub:s.meta.sub,text,marks,from:(CLOUD.user.displayName||'').split(' ')[0]||'Jithin',ts:nowMs()});
+    s.fb={text,marks};toast('✅ Sent! She will see it the next time she opens the app.');const el=$('#supWriting');if(el)el.innerHTML=supWritingHTML()}
+  catch(e){console.warn(e);toast('Could not send. Did you publish the latest Firebase rules?',6000)}}
+async function loadSupFeedback(){try{const q=await CLOUD.db.collection('writingFeedback').where('supporterEmail','==',(CLOUD.user.email||'').toLowerCase()).get();const m={};q.forEach(d=>m[d.id]=d.data());
+  (window._supW||[]).forEach(s=>{if(m[s.meta.sub])s.fb=m[s.meta.sub]})}catch(e){console.warn(e)}}
