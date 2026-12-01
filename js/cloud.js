@@ -62,6 +62,7 @@ function mergeAll(inc){if(!inc||!Array.isArray(inc.sessions))return;inc=upgrade(
     if(newer){['name','short','avatar','buddyName'].forEach(k=>{if(ip[k])D.profile[k]=ip[k]})}}
   if(inc.plan&&D.plan&&inc.plan.day===D.plan.day&&inc.plan.steps.length===D.plan.steps.length){D.plan.done=D.plan.done.map((d,i)=>d||inc.plan.done[i]);D.plan.gift=D.plan.gift||inc.plan.gift}
   else if(inc.plan&&(!D.plan||inc.plan.day>D.plan.day))D.plan=inc.plan;
+  for(const[k,v] of Object.entries(inc.writing||{})){const l=D.writing[k];if(!l||(v.ts||0)>(l.ts||0))D.writing[k]=v}
   const rank={new:0,planned:1,done:2};(inc.ideas||[]).forEach(x=>{const l=D.ideas.find(y=>y.id===x.id);if(!l)D.ideas.push(x);else if((rank[x.status]||0)>(rank[l.status]||0))l.status=x.status});
   AVATARS.forEach(a=>{if(a.unlock&&avatarUnlocked(a)&&!D.seenAvatars.includes(a.id))D.seenAvatars.push(a.id)})}
 
@@ -108,11 +109,13 @@ SCR.supporter=()=>{
   if(!SUP){loadSupporter();return`<div class="card login"><h2>Loading…</h2></div>`}
   if(SUP.none)return`<div class="card login"><div style="font-size:50px">💜</div><h2>Nothing shared right now</h2><p class="muted">She has chosen not to share right now, or she hasn't added your email (${esc(CLOUD.user.email)}) yet. That's okay. You're there when she needs you. 💜</p>
     <p><button onclick="SUP=null;render()">Check again</button> <button onclick="cloudSignOut()">Sign out</button></p><p><a href="#" onclick="leaveSupporter();return false">◀ Back to the app</a></p></div>
-    <div class="card" style="margin-top:16px;max-width:900px;width:100%"><h2>💡 Ideas from her</h2><div id="supIdeas">${supIdeasHTML()}</div></div>`;
+    <div class="card" style="margin-top:16px;max-width:900px;width:100%"><h2>💡 Ideas from her</h2><div id="supIdeas">${supIdeasHTML()}</div></div>
+    <div class="card" style="margin-top:16px;max-width:900px;width:100%"><h2>✍️ Writing practice photos</h2><div id="supWriting">${supWritingHTML()}</div></div>`;
   return supporterHTML(SUP)};
 async function loadSupporter(){try{const email=(CLOUD.user.email||'').toLowerCase();
   const q=await CLOUD.db.collection('shares').where('supporterEmail','==',email).where('on','==',true).limit(1).get();
   if(q.empty)SUP={none:true};else{const d=q.docs[0].data();SUP={name:d.name||'Her',updated:d.updated,s:JSON.parse(d.sum||'{}')}}}catch(e){console.warn(e);SUP={none:true}}render()}
+function supRefresh(){SUP=null;window._supIdeas=null;window._supW=null;render()}
 function leaveSupporter(){SUPPORTER=false;location.hash='';go(D.profile.pinHash?'login':'setup')}
 function supporterTips(s){const tips=[];const tk=todayKey();const last=s.lastActive?dayKey(s.lastActive):null;const gap=last?daysBetween(last,tk):99;
   if(gap>=3)tips.push(`She hasn't practised in ${gap} days. A kind word, or a cup of tea while she practises, can help 🙂`);
@@ -126,7 +129,7 @@ function supporterTips(s){const tips=[];const tk=todayKey();const last=s.lastAct
 function supporterHTML(o){const s=o.s;const tk=todayKey();
   let cal='';for(let i=55;i>=0;i--){const d=addDays(tk,-i);const v=(s.days||{})[d]||0;const m=Math.round(v/60);cal+=`<i title="${prettyDay(d)}: ${m} min" style="background:${v>=(s.goalMin||15)*60?'#2FB36E':v>0?'#FFD36A':'var(--soft)'}"></i>`}
   const weeks=[];for(let w=7;w>=0;w--){let t=0;for(let i=0;i<7;i++){t+=(s.days||{})[addDays(tk,-(w*7+i))]||0}weeks.push(Math.round(t/60))}
-  return`<div class="supwrap"><h1>💜 How ${esc(o.name)} is doing</h1><p class="muted">Updated ${new Date(o.updated).toLocaleString('en-IN')} · <a href="#" onclick="SUP=null;render();return false">refresh</a> · <a href="#" onclick="cloudSignOut();return false">sign out</a></p>
+  return`<div class="supwrap"><h1>💜 How ${esc(o.name)} is doing</h1><p class="muted">Updated ${new Date(o.updated).toLocaleString('en-IN')} · <a href="#" onclick="supRefresh();return false">refresh</a> · <a href="#" onclick="cloudSignOut();return false">sign out</a></p>
   <div class="card" style="border-left:6px solid var(--accent2)"><h2>💡 How you can help</h2>${supporterTips(s).map(t=>`<p>• ${esc(t)}</p>`).join('')}</div>
   <div class="grid g4" style="margin:16px 0">${[['🔥',s.streak+' days','Streak (best '+s.bestStreak+')'],['⌨️',s.recentWpm+' WPM','Typing speed (best '+s.bestWpm+')'],['🧠',(s.ready||0)+'%','GK exam readiness'],['✅',s.quizAcc==null?'–':s.quizAcc+'%','Quiz accuracy (30 days)']].map(([i,v,t])=>`<div class="card"><div style="font-size:24px">${i}</div><div style="font-size:24px;font-weight:700">${v}</div><div class="muted">${t}</div></div>`).join('')}</div>
   <div class="grid g2"><div class="card"><h3>📅 Study days (last 8 weeks)</h3><div class="heat">${cal}</div><p class="muted" style="font-size:12px">Green = daily goal met · Yellow = some practice</p>
@@ -134,8 +137,9 @@ function supporterHTML(o){const s=o.s;const tk=todayKey();
    <div class="card"><h3>⌨️ Typing speed</h3><canvas class="chart" id="supT"></canvas><p class="muted">Now on: ${esc(s.lesson)} · ${s.passed} lessons passed</p></div></div>
   <div class="grid g2" style="margin-top:16px"><div class="card"><h3>🧠 Topic readiness</h3><div class="topicbars">${Object.values(s.topics||{}).map(t=>`<div><span>${t.icon} ${esc(t.name)}</span><div class="bar"><i style="width:${t.pct}%"></i></div><small>${t.pct}%</small></div>`).join('')}</div></div>
    <div class="card"><h3>📝 Mock tests</h3>${(s.mocks||[]).length?(s.mocks||[]).slice().reverse().map(m=>`<div class="setrow"><span>${prettyDay(m[0])}</span><b>${m[1]} / ${m[2]}</b></div>`).join(''):'<p class="muted">No mock tests yet.</p>'}</div></div>
-  <div class="card" style="margin-top:16px"><h2>💡 Ideas from her</h2><p class="muted">Mark each idea Planned or Done; she sees the status in her app. Use "Copy for Claude" to ask for it to be built.</p><div id="supIdeas">${supIdeasHTML()}</div></div></div>`}
-SCR.supporterAfter=()=>{if(CLOUD.user&&SUP&&!window._supIdeas)loadSupIdeas();if(!SUP||!SUP.s)return;const s=SUP.s;const tk=todayKey();const weeks=[],labels=[];for(let w=7;w>=0;w--){let t=0;for(let i=0;i<7;i++)t+=(s.days||{})[addDays(tk,-(w*7+i))]||0;weeks.push(Math.round(t/60));labels.push(w?'-'+w+'w':'now')}
+  <div class="card" style="margin-top:16px"><h2>💡 Ideas from her</h2><p class="muted">Mark each idea Planned or Done; she sees the status in her app. Use "Copy for Claude" to ask for it to be built.</p><div id="supIdeas">${supIdeasHTML()}</div></div>
+  <div class="card" style="margin-top:16px"><h2>✍️ Writing practice</h2><p class="muted">Her handwritten answers for the High Court written test, with her own self-check score. Download the photos, press "Copy the task for Claude", and paste both into a chat with Claude to get them marked.</p><div id="supWriting">${supWritingHTML()}</div></div></div>`}
+SCR.supporterAfter=()=>{if(CLOUD.user&&SUP&&!window._supIdeas)loadSupIdeas();if(CLOUD.user&&SUP&&!window._supW)loadSupWriting();if(!SUP||!SUP.s)return;const s=SUP.s;const tk=todayKey();const weeks=[],labels=[];for(let w=7;w>=0;w--){let t=0;for(let i=0;i<7;i++)t+=(s.days||{})[addDays(tk,-(w*7+i))]||0;weeks.push(Math.round(t/60));labels.push(w?'-'+w+'w':'now')}
   drawChart($('#supW'),weeks,(s.goalMin||15)*7,'bar',labels);const typ=s.typ||[];drawChart($('#supT'),typ.map(x=>x[1]),40,'line',typ.map(x=>prettyDay(x[0])))};
 
 /* ---------- "Ask for help" suggestions (her side, she decides) ---------- */

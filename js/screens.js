@@ -115,8 +115,9 @@ SCR.home=()=>{
   const gkCard=`<div class="card"><h3>${hcMode()?'⚖️ High Court prep today':'🧠 GK today'}</h3><div class="gkrow"><button class="gkbtn" onclick="startDaily()"><b>${RI?'🎯':'🔟'} ${dLab}</b><small>${dSub}</small></button>
     <button class="gkbtn" onclick="startReview()"><b>🔁 Review</b><small>${due} waiting</small></button>${ch?`<button class="gkbtn" onclick="openChapter('${ch.id}')"><b>📖 Story</b><small>${esc(ch.title)}</small></button>`:''}</div>
     ${hcMode()?`<div style="margin-top:8px">${readyBarsHTML()}</div>`:`<div class="muted" style="margin-top:8px">Exam readiness: <b>${ready}%</b></div><div class="bar"><i style="width:${ready}%"></i></div>`}</div>`;
+  const wban=hcMode()&&isWeekend()&&writingOpenToday()?`<div class="card wban" onclick="go('writing')"><span>✍️</span><div><b>This week's writing practice is open</b><small>Précis, comprehension and essays · on paper · do it today or tomorrow</small></div><span>➜</span></div>`:'';
   if(ph){const p=makePlan();const allDone=p.done.every(Boolean);
-    return`${missed}<div class="phero">${avatarSVG(D.profile.avatar,mood,56)}<div><b>${greeting()}, ${esc(herName())}!</b><small>${todayMin}/${goal} min today · 🧠 ${ready}% ready</small></div></div>
+    return`${missed}${wban}<div class="phero">${avatarSVG(D.profile.avatar,mood,56)}<div><b>${greeting()}, ${esc(herName())}!</b><small>${todayMin}/${goal} min today · 🧠 ${ready}% ready</small></div></div>
     <div class="pbig"><button class="primary" onclick="startDaily()"><span>${RI?'🎯':'🔟'}</span>${dLab}<small>${dSub}</small></button>
      <button onclick="startReview()"><span>🔁</span>Review<small>${due} waiting</small></button>
      ${ch?`<button onclick="openChapter('${ch.id}')"><span>📖</span>Story<small>${esc(ch.title)}</small></button>`:''}
@@ -124,7 +125,7 @@ SCR.home=()=>{
     <div class="card plan compact"><div class="planhead"><b>🗓️ Today's plan</b><span class="chip">${p.done.filter(Boolean).length}/${p.steps.length}</span></div>
      ${p.steps.map((s,i)=>`<div class="pstep${p.done[i]?' done':''}" onclick="${p.done[i]?'':s.act}"><span class="pcheck">${p.done[i]?'✅':i+1}</span><div class="pbody"><b>${esc(s.label)}</b></div>${p.done[i]?'':'<span>➜</span>'}</div>`).join('')}
      ${allDone&&!p.gift?`<button class="green giftbtn" style="width:100%" onclick="openGift()">🎁 Open your gift!</button>`:''}</div>`}
-  return`${missed}${quest}
+  return`${missed}${wban}${quest}
   ${away>=3?`<div class="card" style="margin-bottom:16px;border-left:6px solid var(--accent2)"><div class="hero"><div style="font-size:40px">💪</div><div style="flex:1"><h3>It has been ${away} days</h3><p class="muted" style="margin:0">Start with a 2-minute warm-up so your fingers remember the way.</p></div><button class="green big" onclick="startWarmup()">Quick warm-up</button></div></div>`:''}
   <div class="grid homegrid"><div><div class="card" style="margin-bottom:16px"><div class="hero">${avatarSVG(D.profile.avatar,mood,110).replace('class="av"','class="av bounce"')}
     <div style="flex:1;min-width:240px"><h1>${greeting()}, ${esc(herName())}!</h1><div class="bubble">${msg}</div></div>
@@ -180,7 +181,7 @@ SCR.games=()=>{const b=D.bests;return`<h1>🎮 Games</h1><p class="muted">Games 
 function topicCards(sec){const ts=Object.entries(GKX.topics).filter(([t])=>topicSec(t)===sec);
   return`<div class="grid g3">${ts.map(([t,T])=>{const r=topicReady(t);return`<div class="card"><div style="font-size:32px">${T.icon}</div><h3>${esc(T.name)}</h3>${r?`<div class="bar"><i style="width:${r.pct}%"></i></div><p class="muted">${r.pct}% ready · ${r.learned}/${r.total} learned</p><button class="primary" onclick="startTopicQuiz('${t}')">Quiz (10)</button>`:'<p class="muted">New questions arriving soon.</p>'}</div>`}).join('')}</div>`}
 SCR.gk=a=>{const hc=hcMode();const tab=a.tab||'today';
-  const tabs=hc?[['today','🎯 Today'],['en','🔤 English'],['topics','🌏 GK'],['ma','➗ Maths'],['mock','📝 Mock & papers'],['stories','📖 Stories'],['cards','🃏 Cards']]:[['today','🔟 Today'],['stories','📖 Stories'],['topics','🗂️ Topics'],['cards','🃏 Fact cards'],['mock','📝 Mock test']];
+  const tabs=hc?[['today','🎯 Today'],['en','🔤 English'],['topics','🌏 GK'],['ma','➗ Maths'],['mock','📝 Mock & papers'],['write','✍️ Writing'],['stories','📖 Stories'],['cards','🃏 Cards']]:[['today','🔟 Today'],['stories','📖 Stories'],['topics','🗂️ Topics'],['cards','🃏 Fact cards'],['mock','📝 Mock test']];
   let body='';
   if(tab==='today'){const d=dailySet();const done=Object.keys(d.ans).length;const right=Object.values(d.ans).filter(Boolean).length;const due=dueCount();
     if(hc){const ri=roundInfo(d);
@@ -193,6 +194,7 @@ SCR.gk=a=>{const hc=hcMode();const tab=a.tab||'today';
     else body=`<div class="grid g3"><div class="card bigact"><div style="font-size:44px">🔟</div><h2>Daily 10</h2><p class="muted">10 exam questions, every option explained.</p><p>${done}/${d.ids.length} done${done?` · ${right} correct`:''}</p><button class="primary big" onclick="startDaily()">${done>=d.ids.length?'Done ✅':done?'Continue':'Start'}</button></div>
     <div class="card bigact"><div style="font-size:44px">🔁</div><h2>Review</h2><p class="muted">Questions you missed come back after 1, 3 and 7 days until they stick.</p><p>${due} waiting</p><button class="primary big" onclick="startReview()">Review</button></div>
     <div class="card bigact"><div style="font-size:44px">📊</div><h2>Exam readiness</h2><div style="font-size:40px;font-weight:800">${overallReady()}%</div><p class="muted">${GKX.questions.length} questions in your library</p><button onclick="checkPacks(true)">📦 Check for new content</button></div></div>`}
+  if(tab==='write')body=SCR.writing().replace('<h1>✍️ Writing practice</h1>','');
   if(tab==='en')body=`<p class="muted">English is 50 of the 100 marks. Every topic here comes from what the High Court, SSC and Kerala PSC papers actually ask. Tags show where a question type comes from: <span class="srctag">HC</span> <span class="srctag">SSC</span> <span class="srctag">PSC</span></p>${topicCards('en')}`;
   if(tab==='ma')body=`<p class="muted">Only 10 marks, so keep it light: the basics, and skip what you are unsure of in the exam (−¼ for a wrong answer).</p>${topicCards('ma')}`;
   if(tab==='stories')body=GKX.series.map(s=>`<div class="card stage"><div class="stagehead"><span class="icon">${s.icon}</span><div><h2 style="margin:0">${esc(s.title)}</h2><small class="muted">${esc(s.blurb||'')}</small></div></div>

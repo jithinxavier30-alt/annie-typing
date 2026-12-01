@@ -39,6 +39,11 @@ Maths & Reasoning topics: ma_arith, ma_reason. (New topics may be added in a pac
 - GK mix: courts & judges (Kerala HC facts, landmark cases, judges' books), new laws (BNS/BNSS/BSA, DPDP, recent Acts), Constitution, Kerala history & renaissance, cyber & IT, current affairs (last 6-12 months), science, geography, history.
 - Maths: averages, percentages, profit and loss, SI/CI, time and work, pipes, ratio, number system/remainders, series, coding-decoding, blood relations, directions, seating, syllogisms.
 - Time-bound facts (a record, an office-holder, "as of 2024") must say the date in the question; past-paper questions whose answer has changed get `"paperOnly": true`.
+- Writing practice (v3.2): one pack per week, `packs/write-<Saturday date>.json`, kind "writing", no questions, with
+  `"writing":{"date":"YYYY-MM-DD (Saturday)","title":"…","mins":60,"precis":{"passage":"250-320 words","target":<one-third of the word count>,"title":"…","model":"model précis near target","points":["4-6 main points"]},
+  "comp":{"passage":"280-350 words on a legal or social-justice topic","questions":[10 × {"q":"…","points":["key point of a good 1-3 sentence answer"]}]},"essays":[3 × {"topic":"…","points":["3-5 idea points"]}]}`.
+  Write every passage yourself (never copy a newspaper or book). Essay topics: one on courts/law, one current or social issue, one personal ("My experience of …").
+  The app opens it on its date; photos go to Firestore `writingPhotos` and the supporter view.
 - Past papers live in `packs/paper-hc-<year>.json` with a `paper` block {title, year, mins, neg, order, note}.
 
 ## Content rules (important)

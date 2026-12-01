@@ -1,0 +1,118 @@
+{
+ "id": "write-2026-12-05",
+ "title": "Writing practice · 5 Dec 2026",
+ "date": "2026-12-05",
+ "kind": "writing",
+ "writing": {
+  "date": "2026-12-05",
+  "title": "Water, speedy trials and AI in courts",
+  "mins": 60,
+  "precis": {
+   "passage": "Water has always been free to those who live beside a river, but clean water is becoming one of the costliest things in the world. Across India, cities that once drew drinking water from nearby lakes and wells now bring it from reservoirs a hundred kilometres away. Bengaluru, Chennai and many smaller towns have seen their wells run dry in hot summers, and tanker trucks have become a familiar sight in crowded streets. The problem is not only that there is less water. It is also that the water we have is being wasted and spoilt.\nA large share of the water used in India goes to farming, and much of it is lost because fields are flooded rather than watered drop by drop. In cities, old pipes leak, and in some places nearly a third of the treated water never reaches a home. At the same time, untreated sewage and factory waste flow into rivers, so that even where water is plentiful, it is not safe to drink.\nKerala shows that rain alone does not solve the problem. The state receives heavy monsoon rain, yet many parts face shortage in March and April, because the rain runs quickly to the sea down steep slopes and paved land lets little of it soak into the ground.\nThe answers are well known and not very costly. Rainwater can be collected from rooftops and led into wells. Farmers can use drip and sprinkler systems. Cities can repair leaking pipes and treat sewage before it reaches rivers. Above all, people must learn to see water as a shared and limited treasure, not as something that will always flow from the tap.",
+   "target": 100,
+   "title": "Saving Our Water",
+   "model": "Clean water is becoming scarce and costly in India. Cities now bring water from far away, and wells dry up in summer. Much water is wasted: farms flood their fields, city pipes leak, and sewage and factory waste pollute rivers. Even rainy Kerala faces summer shortage because rainwater runs off to the sea instead of soaking into the ground. Simple, low-cost answers exist: collecting rainwater, drip irrigation, repairing pipes and treating sewage. Most of all, people must value water as a limited, shared resource.",
+   "points": [
+    "Clean water is getting scarce and costly in India",
+    "Water is wasted (farm flooding, leaking pipes) and polluted (sewage, factory waste)",
+    "Even Kerala faces shortage because rain runs off",
+    "Low-cost solutions: rainwater harvesting, drip irrigation, repairs, sewage treatment",
+    "People must value water as limited and shared"
+   ]
+  },
+  "comp": {
+   "passage": "The right to a speedy trial is not written in so many words in the Constitution of India, but the Supreme Court has held that it is a part of Article 21, which protects life and personal liberty. A person who is accused of a crime and kept in jail while the case goes on for years suffers a punishment even before any court has found him guilty. The courts have often said that justice delayed is justice denied.\nUndertrial prisoners are people who are in jail while their trial is still going on. In many Indian prisons they form a large majority of the inmates. Many of them are poor and cannot pay for bail or hire a good lawyer. Some stay in jail longer than the punishment they would have received if they had been found guilty. To deal with this, the law now says that a first-time undertrial who has spent half of the maximum punishment for the offence in jail should be released on bail.\nDelay has many causes. There are not enough judges for the number of cases, and many posts stay vacant for long. Witnesses do not turn up, files move slowly between offices, and lawyers often ask for adjournments. Police investigations may take months, and forensic reports can take even longer.\nSeveral steps have been taken to reduce delay. Lok Adalats settle many cases by agreement, without a long trial. Fast-track courts hear certain serious crimes quickly. The e-Courts project has put case information online, allowed video hearings, and made it easier to track why a case is pending. Free legal aid is available to those who cannot afford a lawyer.\nSpeed, however, must not come at the cost of fairness. A trial that is quick but careless can be as unjust as one that is slow. The aim is a system in which every person gets a fair hearing within a reasonable time.",
+   "questions": [
+    {
+     "q": "Under which Article of the Constitution does the right to a speedy trial fall, according to the passage?",
+     "points": [
+      "It is part of Article 21, the right to life and personal liberty, as held by the Supreme Court."
+     ]
+    },
+    {
+     "q": "Why is long detention before trial called a punishment before guilt?",
+     "points": [
+      "The accused loses liberty for years although no court has found him guilty."
+     ]
+    },
+    {
+     "q": "Who are undertrial prisoners?",
+     "points": [
+      "People kept in jail while their trial is still going on."
+     ]
+    },
+    {
+     "q": "Why do many undertrials stay in jail for long?",
+     "points": [
+      "Many are poor and cannot pay for bail or hire a good lawyer."
+     ]
+    },
+    {
+     "q": "What does the law say about a first-time undertrial who has spent half the maximum punishment in jail?",
+     "points": [
+      "He or she should be released on bail."
+     ]
+    },
+    {
+     "q": "Mention any three causes of delay given in the passage.",
+     "points": [
+      "Any three: too few judges and vacant posts, absent witnesses, slow files, adjournments, slow police investigation, late forensic reports."
+     ]
+    },
+    {
+     "q": "How do Lok Adalats help reduce delay?",
+     "points": [
+      "They settle many cases by agreement, without a long trial."
+     ]
+    },
+    {
+     "q": "What has the e-Courts project done?",
+     "points": [
+      "Put case information online, allowed video hearings and made it easier to track pending cases."
+     ]
+    },
+    {
+     "q": "Why does the passage warn that speed must not come at the cost of fairness?",
+     "points": [
+      "A quick but careless trial can be as unjust as a slow one."
+     ]
+    },
+    {
+     "q": "What is the central idea of the passage?",
+     "points": [
+      "Every accused person deserves a fair trial within a reasonable time; delay is injustice, but so is careless speed."
+     ]
+    }
+   ]
+  },
+  "essays": [
+   {
+    "topic": "The use of artificial intelligence in our courts",
+    "points": [
+     "AI can sort and translate documents, search past judgments and show case status quickly",
+     "It can reduce delay and help judges with research (e-Courts, SUPACE, SUVAS translation)",
+     "Risks: wrong answers, bias in data, privacy of litigants",
+     "Final decisions must stay with human judges; AI is a helper, not a judge"
+    ]
+   },
+   {
+    "topic": "Why young people should read newspapers every day",
+    "points": [
+     "Builds general knowledge and awareness of rights and duties",
+     "Improves vocabulary and writing, useful for exams and jobs",
+     "Helps tell real news from fake news on social media",
+     "Even 20 minutes a day, editorials and local news, makes a difference"
+    ]
+   },
+   {
+    "topic": "My experience of saving water at home",
+    "points": [
+     "A real habit: closing taps, reusing water, fixing leaks",
+     "A family or neighbourhood change you saw (rainwater collection, wells)",
+     "Why it matters in Kerala summers",
+     "One simple step every home can take"
+    ]
+   }
+  ]
+ }
+}

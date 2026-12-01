@@ -443,6 +443,7 @@ function makePlan(){const tk=todayKey();if(D.plan&&D.plan.day===tk)return D.plan
   const phone=isPhone();const steps=[];const ni=nextLessonIdx();
   if(phone){
     steps.push(hcMode()?{kind:'daily',label:'High Court round (20)',why:'9 English, 8 GK and 3 Maths, the same mix as the exam.',act:"startDaily()",match:['quiz:daily']}:{kind:'daily',label:'Daily 10 quiz',why:'10 fresh exam questions, every option explained.',act:"startDaily()",match:['quiz:daily']});
+    if(hcMode()&&isWeekend()&&writingOpenToday())steps.push({kind:'writing',label:'Writing practice (this week)',why:'Précis, comprehension and essays on paper, like the High Court written test.',act:"go('writing')",match:['writing']});
     const due=dueCount();if(due>=3)steps.push({kind:'review',label:`Review ${due} cards`,why:'These are questions you missed before. Fixing them now makes them stick.',act:"startReview()",match:['quiz:review']});
     else{const ch=nextChapter();if(ch)steps.push({kind:'story',label:`Read: ${ch.title}`,why:'A short story chapter with exam facts inside.',act:`openChapter('${ch.id}')`,match:['quiz:chapter']})}
     steps.push({kind:'fun',label:'Topic quiz on your weakest topic',why:`Your weakest topic is ${GKX.topics[weakestTopic()].name}.`,act:`startTopicQuiz('${weakestTopic()}')`,match:['quiz:topic']});

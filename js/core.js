@@ -1,6 +1,6 @@
 'use strict';
 /* ================= CORE: utilities, data, time, sound, UI helpers, keyboard, avatars ================= */
-const APP_VERSION='3.1', APP_DATE='1 Dec 2026';
+const APP_VERSION='3.2', APP_DATE='1 Dec 2026';
 const APP='AnnieTyping', STORE='annieTyping_v1', LOCKKEY='annieTyping_lock';
 const SITE='https://jithinxavier30-alt.github.io/annie-typing/';
 const $=s=>document.querySelector(s);
@@ -25,7 +25,7 @@ function defaultData(){return{
   prefs:{exam:'hc',pace:'relaxed',goalMin:15,share:false,supporterEmail:'',helpPhone:'',ts:0},
   lessons:{},sessions:[],badges:{},missReasons:{},bests:{},firstDay:null,remindedOn:null,seenAvatars:[],focusKeys:[],
   srs:{},daily:{},stories:{},cards:{},plan:null,rewards:{outfits:[],outfit:'',themes:['light','dark'],gifts:0},
-  challenges:{},quest:null,packsSeen:[],questAsked:false,ideas:[]
+  challenges:{},quest:null,packsSeen:[],questAsked:false,ideas:[],writing:{}
 }}
 function upgrade(d){const def=defaultData();
   d.profile=Object.assign(def.profile,d.profile||{});d.settings=Object.assign(def.settings,d.settings||{});
@@ -35,7 +35,7 @@ function upgrade(d){const def=defaultData();
   if(d.settings.goalMin&&!d.prefs.ts){d.prefs.goalMin=d.settings.goalMin}
   delete d.settings.pace;delete d.settings.goalMin;
   if(!d.profile.short&&d.profile.name)d.profile.short=d.profile.name.split(' ')[0];
-  for(const k of ['lessons','badges','missReasons','bests','srs','daily','stories','cards','challenges'])d[k]=d[k]||{};
+  for(const k of ['lessons','badges','missReasons','bests','srs','daily','stories','cards','challenges','writing'])d[k]=d[k]||{};
   d.sessions=d.sessions||[];d.seenAvatars=d.seenAvatars||[];d.focusKeys=d.focusKeys||[];d.packsSeen=d.packsSeen||[];d.ideas=d.ideas||[];
   d.rewards=Object.assign(def.rewards,d.rewards||{});
   for(const r of Object.values(d.lessons)){if(r.passed===undefined){r.passed=(r.stars||0)>=2;r.good=r.passed?3:0}}
