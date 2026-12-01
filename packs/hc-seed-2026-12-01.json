@@ -1,0 +1,3601 @@
+{
+"id": "hc-seed-2026-12-01",
+"title": "High Court starter: English, Maths, Courts & Laws",
+"date": "2026-12-01",
+"kind": "weekly",
+"questions": [
+{
+"id": "hce_s001",
+"t": "en_legal",
+"lv": 2,
+"q": "\"Bona fide\" means:",
+"o": [
+"in good faith",
+"in bad faith",
+"for the time being",
+"by the way"
+],
+"a": 0,
+"ex": [
+"Correct. Bona fide = genuine, honest (a bona fide student).",
+"That is mala fide.",
+"That is pro tem.",
+"That is by the by or en passant."
+],
+"tip": "Bona = good (bonus).",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s002",
+"t": "en_legal",
+"lv": 2,
+"q": "A case that is \"sub judice\" is:",
+"o": [
+"already decided",
+"under consideration by a court",
+"thrown out of court",
+"settled outside court"
+],
+"a": 1,
+"ex": [
+"A decided case is \"res judicata\".",
+"Correct. Sub judice = still before the court, so the media should not judge it.",
+"That is \"dismissed\".",
+"That is an out-of-court settlement."
+],
+"tip": "Sub = under, judice = judge.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s003",
+"t": "en_legal",
+"lv": 2,
+"q": "\"Ex parte\" order means an order passed:",
+"o": [
+"with both sides present",
+"in the absence of one party",
+"by the full bench",
+"after the appeal"
+],
+"a": 1,
+"ex": [
+"That is an inter partes hearing.",
+"Correct. Ex parte = from one side only, when the other side is absent.",
+"A full bench is a large group of judges.",
+"Not related to appeal."
+],
+"tip": "Ex = out; one party is out.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s004",
+"t": "en_legal",
+"lv": 2,
+"q": "When a court acts \"suo motu\", it acts:",
+"o": [
+"on its own",
+"on a lawyer's request",
+"on the President's order",
+"after a long delay"
+],
+"a": 0,
+"ex": [
+"Correct. Suo motu = on its own motion, without anyone filing a case.",
+"That is on a petition.",
+"Courts do not act on the President's order.",
+"Not related to delay."
+],
+"tip": "Suo = its own.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s005",
+"t": "en_legal",
+"lv": 2,
+"q": "\"Prima facie\" means:",
+"o": [
+"at first sight",
+"after full inquiry",
+"beyond doubt",
+"in the end"
+],
+"a": 0,
+"ex": [
+"Correct. Prima facie evidence looks true at first view.",
+"That is after investigation.",
+"That is \"beyond reasonable doubt\".",
+"That is \"ultimately\"."
+],
+"tip": "Prima = first, facie = face.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s006",
+"t": "en_legal",
+"lv": 2,
+"q": "A written statement made on oath and signed before an authorised officer is an:",
+"o": [
+"affidavit",
+"agenda",
+"annexure",
+"amendment"
+],
+"a": 0,
+"ex": [
+"Correct. An affidavit is a sworn written statement.",
+"An agenda is a list of items for a meeting.",
+"An annexure is an attached paper.",
+"An amendment is a change to a law or document."
+],
+"tip": "Affidavit: \"he has affirmed\".",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s007",
+"t": "en_legal",
+"lv": 2,
+"q": "The person who files a civil case is the:",
+"o": [
+"plaintiff",
+"defendant",
+"respondent",
+"accused"
+],
+"a": 0,
+"ex": [
+"Correct. The plaintiff brings the suit.",
+"The defendant is the one sued.",
+"The respondent answers a petition or appeal.",
+"The accused faces a criminal charge."
+],
+"tip": "Plaintiff complains (plaint).",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s008",
+"t": "en_legal",
+"lv": 2,
+"q": "To \"acquit\" someone means to:",
+"o": [
+"declare them not guilty",
+"send them to jail",
+"postpone the case",
+"take their statement"
+],
+"a": 0,
+"ex": [
+"Correct. Acquittal = set free, not guilty.",
+"That is conviction and sentencing.",
+"That is adjournment.",
+"That is recording a statement."
+],
+"tip": "Acquit = quit the charge.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s009",
+"t": "en_legal",
+"lv": 2,
+"q": "A court \"adjourns\" a case when it:",
+"o": [
+"postpones it to another day",
+"closes it forever",
+"transfers it",
+"decides it"
+],
+"a": 0,
+"ex": [
+"Correct. Adjourn = put off to a later date.",
+"That is disposal or closure.",
+"That is a transfer.",
+"That is judgment."
+],
+"tip": "Ad-journ = to another day (jour = day).",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s010",
+"t": "en_legal",
+"lv": 2,
+"q": "An \"alibi\" is a plea that the accused:",
+"o": [
+"was elsewhere when the crime happened",
+"was insane",
+"acted in self-defence",
+"was a minor"
+],
+"a": 0,
+"ex": [
+"Correct. Alibi = Latin \"elsewhere\".",
+"That is the insanity plea.",
+"That is self-defence.",
+"That is juvenile status."
+],
+"tip": "Alibi = elsewhere.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s011",
+"t": "en_legal",
+"lv": 2,
+"q": "\"Habeas corpus\" is a writ that orders:",
+"o": [
+"producing a detained person before the court",
+"a lower court to stop a case",
+"a public official to do a duty",
+"someone to show by what right they hold office"
+],
+"a": 0,
+"ex": [
+"Correct. \"You may have the body\": it protects against illegal detention.",
+"That is prohibition.",
+"That is mandamus.",
+"That is quo warranto."
+],
+"tip": "Habeas corpus = bring the body.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s012",
+"t": "en_legal",
+"lv": 2,
+"q": "\"Mandamus\" literally means:",
+"o": [
+"we command",
+"to have the body",
+"by what authority",
+"to be certified"
+],
+"a": 0,
+"ex": [
+"Correct. Mandamus orders a public authority to do its duty.",
+"That is habeas corpus.",
+"That is quo warranto.",
+"That is certiorari."
+],
+"tip": "Mandate = command.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s013",
+"t": "en_legal",
+"lv": 2,
+"q": "A person appointed by a court to manage the affairs of a minor or a person of unsound mind is a:",
+"o": [
+"guardian",
+"plaintiff",
+"surety",
+"juror"
+],
+"a": 0,
+"ex": [
+"Correct. A guardian looks after a minor's person or property.",
+"A plaintiff files a suit.",
+"A surety guarantees bail.",
+"A juror sits on a jury."
+],
+"tip": "Guard = protect.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s014",
+"t": "en_legal",
+"lv": 2,
+"q": "\"Pro bono\" work by a lawyer is work done:",
+"o": [
+"free of charge for the public good",
+"for a high fee",
+"for the government only",
+"in secret"
+],
+"a": 0,
+"ex": [
+"Correct. Pro bono publico = for the public good.",
+"A high fee is the opposite.",
+"It is not limited to government work.",
+"It is not secret work."
+],
+"tip": "Pro bono = for good.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s015",
+"t": "en_legal",
+"lv": 2,
+"q": "\"Status quo\" means:",
+"o": [
+"the existing state of affairs",
+"a new order",
+"a court fee",
+"a legal notice"
+],
+"a": 0,
+"ex": [
+"Correct. Courts often order parties to keep the status quo.",
+"A new order is the opposite.",
+"A court fee is not the meaning.",
+"A legal notice is not the meaning."
+],
+"tip": "Status = state; quo = in which.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s016",
+"t": "en_legal",
+"lv": 2,
+"q": "A person who makes a will is a:",
+"o": [
+"testator",
+"legatee",
+"executor",
+"trustee"
+],
+"a": 0,
+"ex": [
+"Correct. Testator (man) or testatrix (woman) makes the will.",
+"A legatee receives a gift under the will.",
+"An executor carries out the will.",
+"A trustee holds property for others."
+],
+"tip": "Testament = will.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s017",
+"t": "en_legal",
+"lv": 2,
+"q": "\"Ad hoc\" means:",
+"o": [
+"for this purpose only",
+"permanent",
+"according to law",
+"in advance"
+],
+"a": 0,
+"ex": [
+"Correct. An ad hoc committee is formed for one task.",
+"Opposite.",
+"That is \"de jure\".",
+"That is \"in advance\" or \"a priori\"."
+],
+"tip": "Ad hoc = for this.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s018",
+"t": "en_legal",
+"lv": 2,
+"q": "\"De jure\" means:",
+"o": [
+"by law",
+"in fact",
+"for the time",
+"by force"
+],
+"a": 0,
+"ex": [
+"Correct. De jure = legally recognised.",
+"In fact is \"de facto\" (asked in 2019).",
+"\"For the time\" is \"pro tem\".",
+"\"By force\" is \"vi et armis\"."
+],
+"tip": "Jure = jury = law.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s019",
+"t": "en_legal",
+"lv": 2,
+"q": "Money paid by a husband to his ex-wife after divorce is:",
+"o": [
+"alimony",
+"dowry",
+"stipend",
+"bounty"
+],
+"a": 0,
+"ex": [
+"Correct. Alimony is maintenance after separation (asked in 2020).",
+"Dowry is a banned payment at marriage.",
+"A stipend is pay for a trainee.",
+"A bounty is a reward."
+],
+"tip": "Alimony = allowance for living.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s020",
+"t": "en_legal",
+"lv": 2,
+"q": "A formal request to a higher court to change a lower court's decision is an:",
+"o": [
+"appeal",
+"affidavit",
+"alibi",
+"arrest"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"A sworn statement.",
+"A plea of being elsewhere.",
+"Taking someone into custody."
+],
+"tip": "Appeal = ask higher.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s021",
+"t": "en_grammar",
+"lv": 2,
+"q": "Neither the teacher nor the students ___ present.",
+"o": [
+"was",
+"were",
+"is",
+"has"
+],
+"a": 1,
+"ex": [
+"With neither/nor, the verb agrees with the nearer subject, \"students\".",
+"Correct. \"Students\" is plural, so \"were\".",
+"Wrong tense and number.",
+"\"Has present\" is wrong."
+],
+"tip": "Neither/nor: verb follows the nearer subject.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s022",
+"t": "en_grammar",
+"lv": 2,
+"q": "Each of the boys ___ given a prize.",
+"o": [
+"was",
+"were",
+"are",
+"have been"
+],
+"a": 0,
+"ex": [
+"Correct. \"Each\" is singular.",
+"\"Were\" is plural.",
+"\"Are\" is plural.",
+"\"Have been\" is plural."
+],
+"tip": "Each, every, either = singular.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s023",
+"t": "en_grammar",
+"lv": 2,
+"q": "If I ___ a bird, I would fly to you.",
+"o": [
+"am",
+"was",
+"were",
+"had been"
+],
+"a": 2,
+"ex": [
+"Wrong for an imaginary wish.",
+"Informal; exams want \"were\".",
+"Correct. Unreal present uses \"were\" for all persons.",
+"That is for the past."
+],
+"tip": "If I were ... I would ...",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s024",
+"t": "en_grammar",
+"lv": 2,
+"q": "He has been living here ___ 2015.",
+"o": [
+"for",
+"since",
+"from",
+"by"
+],
+"a": 1,
+"ex": [
+"\"For\" goes with a period (for ten years).",
+"Correct. \"Since\" goes with a point of time.",
+"\"From\" needs \"to\" or does not fit perfect tense.",
+"\"By 2015\" means not later than 2015."
+],
+"tip": "Since + point; for + period.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s025",
+"t": "en_grammar",
+"lv": 2,
+"q": "He is good ___ mathematics.",
+"o": [
+"in",
+"at",
+"on",
+"with"
+],
+"a": 1,
+"ex": [
+"\"Good in\" is not standard.",
+"Correct. Good at a subject or skill.",
+"\"Good on\" is not used for subjects.",
+"\"Good with\" is for people or tools."
+],
+"tip": "Good at, bad at.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s026",
+"t": "en_grammar",
+"lv": 2,
+"q": "She is senior ___ me.",
+"o": [
+"than",
+"to",
+"from",
+"over"
+],
+"a": 1,
+"ex": [
+"Latin comparatives (senior, junior, superior, prior) do not take \"than\".",
+"Correct. Senior to, junior to, superior to.",
+"\"From\" is not used with senior.",
+"\"Over\" is not used with senior."
+],
+"tip": "Words ending in -ior take \"to\".",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s027",
+"t": "en_grammar",
+"lv": 2,
+"q": "Hardly had I reached the station ___ the train left.",
+"o": [
+"than",
+"when",
+"then",
+"that"
+],
+"a": 1,
+"ex": [
+"\"Than\" goes with \"no sooner\".",
+"Correct. Hardly/scarcely ... when.",
+"\"Then\" means after that.",
+"\"That\" does not join these parts."
+],
+"tip": "No sooner ... than; hardly ... when.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s028",
+"t": "en_grammar",
+"lv": 2,
+"q": "No sooner had he left ___ it started raining.",
+"o": [
+"when",
+"than",
+"then",
+"as"
+],
+"a": 1,
+"ex": [
+"\"When\" goes with hardly.",
+"Correct. No sooner ... than.",
+"\"Then\" means after that.",
+"\"As\" does not pair with no sooner."
+],
+"tip": "No sooner = than.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s029",
+"t": "en_grammar",
+"lv": 2,
+"q": "The sun ___ in the east.",
+"o": [
+"rise",
+"rises",
+"is rising",
+"rose"
+],
+"a": 1,
+"ex": [
+"Wrong subject-verb agreement.",
+"Correct. Universal truths use simple present.",
+"Continuous is not for permanent facts.",
+"Past is wrong for a universal truth."
+],
+"tip": "Truths: simple present.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s030",
+"t": "en_grammar",
+"lv": 2,
+"q": "I look forward to ___ you.",
+"o": [
+"meet",
+"meeting",
+"met",
+"be meeting"
+],
+"a": 1,
+"ex": [
+"After \"to\" here we need -ing, because \"to\" is a preposition.",
+"Correct. Look forward to + -ing.",
+"\"Met\" is past participle.",
+"\"Be meeting\" is wrong after \"to\" here."
+],
+"tip": "Look forward to meeting.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s031",
+"t": "en_grammar",
+"lv": 2,
+"q": "Let's go for a walk, ___?",
+"o": [
+"shall we",
+"will we",
+"don't we",
+"do we"
+],
+"a": 0,
+"ex": [
+"Correct. \"Let's\" takes \"shall we?\"",
+"Not used with let's.",
+"\"Don't we\" is not used with let's.",
+"\"Do we\" is not used with let's."
+],
+"tip": "Let's ... shall we?",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s032",
+"t": "en_grammar",
+"lv": 2,
+"q": "Nobody came to the party, ___?",
+"o": [
+"did they",
+"didn't they",
+"did he",
+"didn't he"
+],
+"a": 0,
+"ex": [
+"Correct. \"Nobody\" is negative, so the tag is positive, with \"they\".",
+"Negative sentence needs positive tag.",
+"Use \"they\" for nobody/somebody.",
+"Wrong on both counts."
+],
+"tip": "Nobody ... did they?",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s033",
+"t": "en_grammar",
+"lv": 2,
+"q": "I am right, ___?",
+"o": [
+"am I not",
+"aren't I",
+"isn't I",
+"amn't I"
+],
+"a": 1,
+"ex": [
+"Too formal; exams accept \"aren't I\".",
+"Correct. \"I am\" takes \"aren't I?\"",
+"\"Isn't I\" is wrong: \"is\" goes with he/she/it.",
+"Not a word."
+],
+"tip": "I am ... aren't I?",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s034",
+"t": "en_grammar",
+"lv": 2,
+"q": "Change to passive: Who wrote this letter?",
+"o": [
+"By whom was this letter written?",
+"Who was this letter written?",
+"By whom this letter was written?",
+"Whom was this letter written by him?"
+],
+"a": 0,
+"ex": [
+"Correct. Who becomes \"By whom\", past simple becomes was + written.",
+"Missing \"by whom\".",
+"Word order of a question is wrong.",
+"Not English."
+],
+"tip": "Who ...? becomes By whom ...?",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s035",
+"t": "en_grammar",
+"lv": 2,
+"q": "Change to passive: Open the door.",
+"o": [
+"Let the door be opened.",
+"The door is opened.",
+"The door was opened.",
+"The door should open."
+],
+"a": 0,
+"ex": [
+"Correct. Commands take \"Let ... be + past participle\".",
+"That is a statement.",
+"That is past.",
+"Changes the meaning."
+],
+"tip": "Command: Let it be done.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s036",
+"t": "en_grammar",
+"lv": 2,
+"q": "He said, \"I am busy.\" In indirect speech:",
+"o": [
+"He said that he was busy.",
+"He said that I am busy.",
+"He said that he is busy.",
+"He told that he was busy."
+],
+"a": 0,
+"ex": [
+"Correct. Pronoun and tense both change.",
+"Pronoun must change.",
+"Tense should go back.",
+"\"Told\" needs an object (told me)."
+],
+"tip": "Said ... \"am\" becomes was.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s037",
+"t": "en_grammar",
+"lv": 2,
+"q": "She said to me, \"Where do you live?\" In indirect speech:",
+"o": [
+"She asked me where I lived.",
+"She asked me where did I live.",
+"She said me where I lived.",
+"She asked me that where I lived."
+],
+"a": 0,
+"ex": [
+"Correct. Question becomes a statement order, tense goes back.",
+"No question form in reported speech.",
+"\"Said me\" is wrong.",
+"No \"that\" before a wh-word."
+],
+"tip": "Asked + wh-word + subject + verb.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s038",
+"t": "en_grammar",
+"lv": 2,
+"q": "Choose the correct article: He is ___ honest man.",
+"o": [
+"a",
+"an",
+"the",
+"no article"
+],
+"a": 1,
+"ex": [
+"\"Honest\" starts with a vowel sound (silent h).",
+"Correct.",
+"Not specific.",
+"An article is needed."
+],
+"tip": "Silent h: an hour, an honest man.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s039",
+"t": "en_grammar",
+"lv": 2,
+"q": "Choose the correct article: She is ___ European.",
+"o": [
+"a",
+"an",
+"the",
+"no article"
+],
+"a": 0,
+"ex": [
+"Correct. \"European\" starts with a \"yoo\" sound.",
+"\"An\" is for vowel sounds.",
+"Not specific.",
+"An article is needed."
+],
+"tip": "A European, a university, a one-rupee coin.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s040",
+"t": "en_grammar",
+"lv": 2,
+"q": "The plural of \"passer-by\" is:",
+"o": [
+"passer-bys",
+"passers-by",
+"passers-bys",
+"passer-by"
+],
+"a": 1,
+"ex": [
+"\"Passer-bys\" adds s to the wrong word.",
+"Correct. Add s to the main word.",
+"Only one s is added.",
+"That is singular."
+],
+"tip": "Mothers-in-law, passers-by.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s041",
+"t": "en_grammar",
+"lv": 2,
+"q": "Which is correct?",
+"o": [
+"The cattle is grazing.",
+"The cattle are grazing.",
+"The cattles are grazing.",
+"The cattles is grazing."
+],
+"a": 1,
+"ex": [
+"\"Cattle\" is plural, so use \"are\".",
+"Correct.",
+"\"Cattles\" is not a word.",
+"\"Cattles\" is not a word."
+],
+"tip": "Cattle, people, police = plural.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s042",
+"t": "en_grammar",
+"lv": 2,
+"q": "Which is correct?",
+"o": [
+"The news are good.",
+"The news is good.",
+"The newses are good.",
+"A news is good."
+],
+"a": 1,
+"ex": [
+"\"News\" is singular, so use \"is\".",
+"Correct.",
+"\"Newses\" is not a word.",
+"Say \"a piece of news\"."
+],
+"tip": "News, mathematics, physics = singular.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s043",
+"t": "en_grammar",
+"lv": 2,
+"q": "He is one of those who ___ always on time.",
+"o": [
+"is",
+"are",
+"was",
+"has"
+],
+"a": 1,
+"ex": [
+"The verb agrees with \"those\".",
+"Correct. \"Who\" refers to \"those\" (plural).",
+"\"Was\" is singular and past.",
+"\"Has\" is singular."
+],
+"tip": "One of those who + plural verb.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s044",
+"t": "en_grammar",
+"lv": 2,
+"q": "I prefer tea ___ coffee.",
+"o": [
+"than",
+"to",
+"over",
+"from"
+],
+"a": 1,
+"ex": [
+"Prefer does not take \"than\".",
+"Correct. Prefer X to Y.",
+"Not standard in exams.",
+"\"From\" is not used with prefer."
+],
+"tip": "Prefer ... to.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s045",
+"t": "en_grammar",
+"lv": 2,
+"q": "The Principal, along with the teachers, ___ coming.",
+"o": [
+"is",
+"are",
+"were",
+"have"
+],
+"a": 0,
+"ex": [
+"Correct. \"Along with\" does not change the subject (Principal).",
+"\"Are\" would agree with teachers, not the Principal.",
+"\"Were\" is plural and past.",
+"\"Have coming\" is wrong grammar."
+],
+"tip": "Along with, as well as: verb follows the first subject.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s046",
+"t": "en_grammar",
+"lv": 2,
+"q": "Fill in: I have never seen ___ a beautiful sight.",
+"o": [
+"so",
+"such",
+"too",
+"very"
+],
+"a": 1,
+"ex": [
+"\"So\" goes before an adjective alone (so beautiful).",
+"Correct. Such + a + adjective + noun.",
+"\"Too\" means more than needed.",
+"\"Very\" cannot go before \"a\"."
+],
+"tip": "Such a beautiful sight; so beautiful.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s047",
+"t": "en_grammar",
+"lv": 2,
+"q": "She is ___ than her sister.",
+"o": [
+"more cleverer",
+"cleverer",
+"most clever",
+"more clever than"
+],
+"a": 1,
+"ex": [
+"Double comparative is wrong.",
+"Correct.",
+"That is superlative.",
+"\"Than\" is already in the sentence."
+],
+"tip": "Never \"more cleverer\".",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s048",
+"t": "en_grammar",
+"lv": 2,
+"q": "Fill in: He died ___ cholera.",
+"o": [
+"from",
+"of",
+"by",
+"with"
+],
+"a": 1,
+"ex": [
+"\"Died from\" is for injuries or causes like wounds.",
+"Correct. Die of a disease.",
+"\"Died by\" is used for a method (by hanging).",
+"\"Died with\" is not used for disease."
+],
+"tip": "Die of illness, die from injury.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s049",
+"t": "en_grammar",
+"lv": 2,
+"q": "Fill in: The thief was charged ___ theft.",
+"o": [
+"for",
+"with",
+"of",
+"on"
+],
+"a": 1,
+"ex": [
+"\"Charged for\" is used for prices.",
+"Correct. Charged with an offence.",
+"\"Accused of\" uses \"of\".",
+"\"Charged on\" is wrong."
+],
+"tip": "Charged with, accused of.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s050",
+"t": "en_grammar",
+"lv": 2,
+"q": "Fill in: She was accused ___ cheating.",
+"o": [
+"for",
+"with",
+"of",
+"on"
+],
+"a": 2,
+"ex": [
+"\"Accused for\" is wrong.",
+"\"With\" goes with charged.",
+"Correct. Accused of.",
+"\"Accused on\" is wrong."
+],
+"tip": "Accused of, charged with.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s051",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"A white elephant\" means:",
+"o": [
+"a costly thing that is of little use",
+"a rare animal",
+"a lucky charm",
+"a peaceful person"
+],
+"a": 0,
+"ex": [
+"Correct. Something expensive to keep but not useful.",
+"It is an idiom, not about the real animal.",
+"A lucky charm is a \"mascot\".",
+"A peaceful person is \"a dove\"."
+],
+"tip": "Kings gave white elephants to ruin rivals with cost.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s052",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"To burn the midnight oil\" means:",
+"o": [
+"to work or study late into the night",
+"to waste money",
+"to start a fire",
+"to sleep early"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Wasting money is \"money down the drain\".",
+"It is an idiom; no real fire.",
+"Sleeping early is \"to hit the sack early\"."
+],
+"tip": "Oil lamps burning at midnight = late study.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s053",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"To beat about the bush\" means:",
+"o": [
+"to avoid coming to the point",
+"to work hard",
+"to search a forest",
+"to win easily"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Working hard is \"to keep your nose to the grindstone\".",
+"It is an idiom; no real bush.",
+"Winning easily is \"walkover\"."
+],
+"tip": "Talk around, not about.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s054",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"To spill the beans\" means:",
+"o": [
+"to reveal a secret",
+"to waste food",
+"to cook badly",
+"to make a mistake"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"It is an idiom; no food is wasted.",
+"Cooking badly is not the meaning.",
+"A mistake is a \"slip\"."
+],
+"tip": "Beans fall out = secret falls out.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s055",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"A blessing in disguise\" is:",
+"o": [
+"something good that first looked bad",
+"a hidden enemy",
+"a holy person",
+"a costly gift"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"A hidden enemy is \"a snake in the grass\".",
+"A holy person is a \"saint\".",
+"A costly gift is not the meaning."
+],
+"tip": "Bad outside, good inside.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s056",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"Once in a blue moon\" means:",
+"o": [
+"very rarely",
+"every month",
+"at night",
+"always"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Every month would be \"monthly\".",
+"It is not about the night sky.",
+"Always is the opposite of rarely."
+],
+"tip": "A blue moon is rare.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s057",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"To turn a deaf ear\" means:",
+"o": [
+"to ignore",
+"to listen carefully",
+"to become deaf",
+"to whisper"
+],
+"a": 0,
+"ex": [
+"Correct. Refuse to listen.",
+"Listening carefully is the opposite.",
+"It is an idiom; no one becomes deaf.",
+"To whisper is to speak softly."
+],
+"tip": "Deaf ear = will not hear.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s058",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"At the eleventh hour\" means:",
+"o": [
+"at the last moment",
+"at 11 o'clock",
+"too early",
+"in the evening"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"It is an idiom, not a clock time.",
+"Too early is the opposite.",
+"It is not about the evening."
+],
+"tip": "Just before the deadline (12).",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s059",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"To bury the hatchet\" means:",
+"o": [
+"to make peace",
+"to hide a weapon",
+"to start a war",
+"to dig the ground"
+],
+"a": 0,
+"ex": [
+"Correct. End a quarrel.",
+"It is an idiom, not hiding a weapon.",
+"Starting a war is \"to take up arms\".",
+"It is not about digging."
+],
+"tip": "Hatchet = axe; bury it = stop fighting.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s060",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"To cry over spilt milk\" means:",
+"o": [
+"to regret what cannot be undone",
+"to waste food",
+"to be careless",
+"to be very sad at a death"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"It is an idiom; no food is wasted.",
+"Carelessness is not the meaning.",
+"Grief at a death is \"mourning\"."
+],
+"tip": "Milk is spilt; tears will not help.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s061",
+"t": "en_idiom",
+"lv": 2,
+"q": "Phrasal verb: The meeting was ___ because of rain. (cancelled)",
+"o": [
+"called off",
+"called on",
+"called up",
+"called in"
+],
+"a": 0,
+"ex": [
+"Correct. Call off = cancel.",
+"Call on = visit.",
+"Call up = phone or summon to the army.",
+"Call in = ask an expert to come."
+],
+"tip": "Call off = cancel.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s062",
+"t": "en_idiom",
+"lv": 2,
+"q": "Phrasal verb: Please ___ the form before 5 pm. (complete)",
+"o": [
+"fill in",
+"fill up",
+"fill on",
+"fill off"
+],
+"a": 0,
+"ex": [
+"Correct. Fill in (or fill out) a form.",
+"Fill up is for a tank or glass.",
+"\"Fill on\" is not a phrasal verb.",
+"\"Fill off\" is not a phrasal verb."
+],
+"tip": "Fill in a form; fill up a tank.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s063",
+"t": "en_idiom",
+"lv": 2,
+"q": "Phrasal verb: I cannot ___ his rude behaviour. (tolerate)",
+"o": [
+"put up with",
+"put off",
+"put on",
+"put out"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Put off = postpone.",
+"Put on = wear.",
+"Put out = extinguish."
+],
+"tip": "Put up with = bear.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s064",
+"t": "en_idiom",
+"lv": 2,
+"q": "Phrasal verb: The child ___ his father. (resembles)",
+"o": [
+"takes after",
+"takes off",
+"takes over",
+"takes in"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Take off = remove or a plane leaving.",
+"Take over = take control.",
+"Take in = deceive or absorb."
+],
+"tip": "Take after = look like a parent.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s065",
+"t": "en_idiom",
+"lv": 2,
+"q": "Phrasal verb: The police are ___ the case. (investigating)",
+"o": [
+"looking into",
+"looking after",
+"looking for",
+"looking up to"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Look after = take care of.",
+"Look for = search.",
+"Look up to = respect."
+],
+"tip": "Look into = examine.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s066",
+"t": "en_oneword",
+"lv": 2,
+"q": "A person who cannot be corrected:",
+"o": [
+"incorrigible",
+"invincible",
+"incredible",
+"indelible"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Invincible = cannot be defeated.",
+"Incredible = unbelievable.",
+"Indelible = cannot be erased."
+],
+"tip": "In-correct-ible.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s067",
+"t": "en_oneword",
+"lv": 2,
+"q": "A government by the people:",
+"o": [
+"democracy",
+"autocracy",
+"bureaucracy",
+"theocracy"
+],
+"a": 0,
+"ex": [
+"Correct. Demos = people.",
+"Rule by one person.",
+"Rule by officials.",
+"Rule by religious leaders."
+],
+"tip": "Demo = people.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s068",
+"t": "en_oneword",
+"lv": 2,
+"q": "One who knows everything:",
+"o": [
+"omniscient",
+"omnipotent",
+"omnipresent",
+"omnivorous"
+],
+"a": 0,
+"ex": [
+"Correct. Sci = know.",
+"All-powerful.",
+"Present everywhere.",
+"Eats everything."
+],
+"tip": "Science = knowledge.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s069",
+"t": "en_oneword",
+"lv": 2,
+"q": "A speech made without preparation:",
+"o": [
+"extempore",
+"verbatim",
+"eloquent",
+"soliloquy"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Word for word.",
+"Fluent and persuasive.",
+"Talking to oneself (asked in 2020)."
+],
+"tip": "Extempore = on the spot.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s070",
+"t": "en_oneword",
+"lv": 2,
+"q": "A place where dead bodies are kept for identification:",
+"o": [
+"mortuary",
+"sanatorium",
+"asylum",
+"cemetery"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"A place for long illness recovery.",
+"A place of shelter.",
+"A burial ground."
+],
+"tip": "Mort = death.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s071",
+"t": "en_oneword",
+"lv": 2,
+"q": "A person who does not eat meat, fish, eggs or milk products:",
+"o": [
+"vegan",
+"vegetarian",
+"carnivore",
+"cannibal"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Vegetarians may take milk.",
+"Eats meat.",
+"Eats human flesh."
+],
+"tip": "Vegan = no animal products at all.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s072",
+"t": "en_oneword",
+"lv": 2,
+"q": "A list of books used in writing a book:",
+"o": [
+"bibliography",
+"biography",
+"autograph",
+"catalogue"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Life story written by another.",
+"Signature.",
+"A list of items for sale or in a library."
+],
+"tip": "Biblio = book.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s073",
+"t": "en_oneword",
+"lv": 2,
+"q": "The study of handwriting:",
+"o": [
+"graphology",
+"geology",
+"philately",
+"calligraphy"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Study of rocks.",
+"Stamp collecting.",
+"The art of beautiful writing."
+],
+"tip": "Graph = writing.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s074",
+"t": "en_oneword",
+"lv": 2,
+"q": "The murder of a king:",
+"o": [
+"regicide",
+"homicide",
+"genocide",
+"fratricide"
+],
+"a": 0,
+"ex": [
+"Correct. Rex = king.",
+"Killing a human.",
+"Killing a whole race.",
+"Killing a brother."
+],
+"tip": "Regal = royal.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s075",
+"t": "en_oneword",
+"lv": 2,
+"q": "A person who loves his country:",
+"o": [
+"patriot",
+"traitor",
+"pacifist",
+"loyalist"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Betrays the country.",
+"Opposes war.",
+"Loyal to a ruler or party."
+],
+"tip": "Patria = fatherland.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s076",
+"t": "en_spell",
+"lv": 2,
+"q": "Pick the correctly spelt word:",
+"o": [
+"Accommodate",
+"Acommodate",
+"Accomodate",
+"Acomodate"
+],
+"a": 0,
+"ex": [
+"Correct. Double c, double m.",
+"Missing one c.",
+"Missing one m.",
+"Missing c and m."
+],
+"tip": "Accommodate has room for two c and two m.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s077",
+"t": "en_spell",
+"lv": 2,
+"q": "Pick the correctly spelt word:",
+"o": [
+"Seperate",
+"Separate",
+"Separete",
+"Saparate"
+],
+"a": 1,
+"ex": [
+"\"Seperate\" is a very common mistake; it is sep-a-rate.",
+"Correct. \"There is a rat in separate\".",
+"The ending is -ate, not -ete.",
+"It starts with \"sep\"."
+],
+"tip": "sep-A-RAT-e.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s078",
+"t": "en_spell",
+"lv": 2,
+"q": "Pick the correctly spelt word:",
+"o": [
+"Occurence",
+"Occurrence",
+"Ocurrence",
+"Occurance"
+],
+"a": 1,
+"ex": [
+"Needs double r.",
+"Correct. Double c, double r, -ence.",
+"Needs double c.",
+"Ends in -ence."
+],
+"tip": "Occur + r + ence.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s079",
+"t": "en_spell",
+"lv": 2,
+"q": "Pick the correctly spelt word:",
+"o": [
+"Neccessary",
+"Necessary",
+"Necesary",
+"Neccesary"
+],
+"a": 1,
+"ex": [
+"One c only.",
+"Correct. One collar, two sleeves: 1 c, 2 s.",
+"Needs double s.",
+"One c and two s: necessary."
+],
+"tip": "One Coat, two Sleeves.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s080",
+"t": "en_spell",
+"lv": 2,
+"q": "Pick the wrongly spelt word:",
+"o": [
+"Committee",
+"Millennium",
+"Harrass",
+"Recommend"
+],
+"a": 2,
+"ex": [
+"Correct spelling.",
+"Correct spelling.",
+"Correct choice. It should be \"harass\" (one r).",
+"Correct spelling."
+],
+"tip": "Harass: one r, two s.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s081",
+"t": "en_spell",
+"lv": 2,
+"q": "Pick the wrongly spelt word:",
+"o": [
+"Definitely",
+"Guarantee",
+"Rhythm",
+"Grammer"
+],
+"a": 3,
+"ex": [
+"Correct spelling.",
+"Correct spelling.",
+"Correct spelling.",
+"Correct choice. It is \"grammar\" (asked in 2020)."
+],
+"tip": "Grammar ends in -ar.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s082",
+"t": "en_spell",
+"lv": 2,
+"q": "Pick the correctly spelt word:",
+"o": [
+"Concientious",
+"Conscientious",
+"Consciencious",
+"Conscientous"
+],
+"a": 1,
+"ex": [
+"Missing s.",
+"Correct.",
+"Wrong ending.",
+"Missing i."
+],
+"tip": "Con-science-tious.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s083",
+"t": "en_vocab",
+"lv": 2,
+"q": "Synonym of \"candid\":",
+"o": [
+"frank",
+"sweet",
+"hidden",
+"cruel"
+],
+"a": 0,
+"ex": [
+"Correct. Candid = honest and direct.",
+"Sweet means pleasant to taste.",
+"Hidden is the opposite of candid.",
+"Cruel means unkind."
+],
+"tip": "Candid camera shows the truth.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s084",
+"t": "en_vocab",
+"lv": 2,
+"q": "Synonym of \"frugal\":",
+"o": [
+"thrifty",
+"wasteful",
+"rich",
+"generous"
+],
+"a": 0,
+"ex": [
+"Correct. Careful with money.",
+"Wasteful is the opposite.",
+"Rich means having money, not careful spending.",
+"Generous means giving freely, nearly opposite."
+],
+"tip": "Frugal = spends little.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s085",
+"t": "en_vocab",
+"lv": 2,
+"q": "Antonym of \"transparent\":",
+"o": [
+"opaque",
+"clear",
+"bright",
+"thin"
+],
+"a": 0,
+"ex": [
+"Correct. Opaque = light cannot pass.",
+"Clear is a synonym.",
+"Bright means full of light.",
+"Thin is not the opposite."
+],
+"tip": "Glass is transparent, wood is opaque.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s086",
+"t": "en_vocab",
+"lv": 2,
+"q": "Antonym of \"generous\":",
+"o": [
+"stingy",
+"kind",
+"wealthy",
+"humble"
+],
+"a": 0,
+"ex": [
+"Correct. Stingy = mean with money.",
+"Synonym in spirit.",
+"Not opposite.",
+"Not opposite."
+],
+"tip": "Generous gives, stingy keeps.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s087",
+"t": "en_vocab",
+"lv": 2,
+"q": "Synonym of \"obstinate\":",
+"o": [
+"stubborn",
+"obedient",
+"weak",
+"lazy"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Obedient is the opposite.",
+"Weak is not the meaning.",
+"Lazy is not the meaning."
+],
+"tip": "Obstinate = will not change.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s088",
+"t": "en_vocab",
+"lv": 2,
+"q": "Antonym of \"ancient\":",
+"o": [
+"modern",
+"old",
+"historic",
+"antique"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Old is a synonym.",
+"Historic is linked to the past.",
+"Antique is a synonym."
+],
+"tip": "Ancient vs modern.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s089",
+"t": "en_vocab",
+"lv": 2,
+"q": "Synonym of \"diligent\":",
+"o": [
+"hard-working",
+"careless",
+"clever",
+"quick"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Careless is the opposite.",
+"Clever means quick to learn.",
+"Quick means fast."
+],
+"tip": "Diligent = steady effort.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s090",
+"t": "en_rare",
+"lv": 2,
+"q": "Acrophobia is the fear of:",
+"o": [
+"heights",
+"water",
+"spiders",
+"crowds"
+],
+"a": 0,
+"ex": [
+"Correct. Acro = top, height.",
+"That is hydrophobia or aquaphobia.",
+"That is arachnophobia.",
+"That is ochlophobia or demophobia."
+],
+"tip": "Acropolis = high city.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s091",
+"t": "en_rare",
+"lv": 2,
+"q": "Hydrophobia (another name for rabies) literally means fear of:",
+"o": [
+"water",
+"fire",
+"height",
+"darkness"
+],
+"a": 0,
+"ex": [
+"Correct. Hydro = water.",
+"That is pyrophobia.",
+"That is acrophobia.",
+"That is nyctophobia."
+],
+"tip": "Hydro = water.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s092",
+"t": "en_rare",
+"lv": 2,
+"q": "Kleptomania is an urge to:",
+"o": [
+"steal",
+"lie",
+"burn things",
+"buy things"
+],
+"a": 0,
+"ex": [
+"Correct. Compare \"sticky fingers\" (2022).",
+"That is mythomania.",
+"That is pyromania.",
+"That is oniomania."
+],
+"tip": "Klepto = steal.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s093",
+"t": "en_rare",
+"lv": 2,
+"q": "Megalomania is:",
+"o": [
+"an obsession with power and greatness",
+"fear of large things",
+"love of music",
+"fear of being alone"
+],
+"a": 0,
+"ex": [
+"Correct. Mega = big.",
+"Fear of large things is megalophobia.",
+"Love of music is melomania.",
+"That is monophobia."
+],
+"tip": "Mega = great.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s094",
+"t": "en_rare",
+"lv": 2,
+"q": "Infanticide is the killing of:",
+"o": [
+"an infant",
+"an insect",
+"an infantry soldier",
+"a parent"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Insecticide kills insects.",
+"There is no \"-cide\" word for soldiers here.",
+"That is parricide."
+],
+"tip": "Infant + cide.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s095",
+"t": "en_rare",
+"lv": 2,
+"q": "Fratricide is the killing of:",
+"o": [
+"a brother",
+"a father",
+"a friend",
+"a king"
+],
+"a": 0,
+"ex": [
+"Correct. Frater = brother (fraternity).",
+"Patricide.",
+"Not a standard word.",
+"Regicide."
+],
+"tip": "Fraternal = brotherly.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s096",
+"t": "en_usage",
+"lv": 2,
+"q": "A group of ships is called a:",
+"o": [
+"fleet",
+"flock",
+"herd",
+"pack"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"A flock of sheep or birds.",
+"A herd of cattle.",
+"A pack of wolves."
+],
+"tip": "Fleet of ships.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s097",
+"t": "en_usage",
+"lv": 2,
+"q": "A group of lions is called a:",
+"o": [
+"pride",
+"pack",
+"school",
+"swarm"
+],
+"a": 0,
+"ex": [
+"Correct. A pride of lions.",
+"A pack is used for wolves.",
+"A school is used for fish.",
+"A swarm is used for bees."
+],
+"tip": "Lions are proud.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s098",
+"t": "en_usage",
+"lv": 2,
+"q": "The feminine of \"drake\" is:",
+"o": [
+"duck",
+"hen",
+"goose",
+"doe"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Feminine of cock.",
+"Feminine of gander.",
+"Feminine of buck."
+],
+"tip": "Drake and duck.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s099",
+"t": "en_usage",
+"lv": 2,
+"q": "The feminine of \"fox\" is:",
+"o": [
+"vixen",
+"doe",
+"mare",
+"ewe"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Female deer.",
+"Female horse.",
+"Female sheep."
+],
+"tip": "Fox and vixen.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s100",
+"t": "en_usage",
+"lv": 2,
+"q": "A homophone of \"principal\" is:",
+"o": [
+"principle",
+"prince",
+"principality",
+"print"
+],
+"a": 0,
+"ex": [
+"Correct. Principal (head) and principle (rule) sound alike.",
+"Different sound.",
+"Different word.",
+"Different word."
+],
+"tip": "Principal is your pal; principle is a rule.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s101",
+"t": "en_usage",
+"lv": 2,
+"q": "Choose the correct word: The ___ of the drug lasted two hours.",
+"o": [
+"effect",
+"affect",
+"efect",
+"affekt"
+],
+"a": 0,
+"ex": [
+"Correct. Effect is usually a noun.",
+"Affect is usually a verb.",
+"\"Efect\" is misspelt.",
+"\"Affekt\" is misspelt."
+],
+"tip": "Affect = verb, Effect = end result.",
+"img": null,
+"src": "PSC style"
+},
+{
+"id": "hce_s102",
+"t": "en_usage",
+"lv": 2,
+"q": "Polite way to refuse an invitation:",
+"o": [
+"I am afraid I won't be able to come, but thank you for inviting me.",
+"I don't want to come.",
+"No.",
+"Why should I come?"
+],
+"a": 0,
+"ex": [
+"Correct. Regret + reason + thanks.",
+"Too blunt; it hurts the person who invited you.",
+"Too short and rude.",
+"Sounds angry and rude."
+],
+"tip": "Soften with \"I'm afraid\".",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hce_s103",
+"t": "en_sentence",
+"lv": 2,
+"q": "Find the error: He did not (A) / knew the answer (B) / to that question. (C) / No error (D)",
+"o": [
+"A",
+"B",
+"C",
+"D"
+],
+"a": 1,
+"ex": [
+"\"Did not\" is fine.",
+"Correct. After \"did not\" use the base form: know.",
+"This part is correct.",
+"There is an error."
+],
+"tip": "Did + base verb.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s104",
+"t": "en_sentence",
+"lv": 2,
+"q": "Find the error: The furnitures (A) / in this room (B) / are very costly. (C) / No error (D)",
+"o": [
+"A",
+"B",
+"C",
+"D"
+],
+"a": 0,
+"ex": [
+"Correct. \"Furniture\" has no plural; also say \"is very costly\".",
+"This part is correct.",
+"This changes with A.",
+"There is an error."
+],
+"tip": "Furniture, luggage, advice: no plural.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s105",
+"t": "en_sentence",
+"lv": 2,
+"q": "Find the error: She is (A) / more taller (B) / than her brother. (C) / No error (D)",
+"o": [
+"A",
+"B",
+"C",
+"D"
+],
+"a": 1,
+"ex": [
+"This part is correct.",
+"Correct. Should be \"taller\", not \"more taller\".",
+"This part is correct.",
+"There is an error."
+],
+"tip": "No double comparatives.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s106",
+"t": "en_sentence",
+"lv": 2,
+"q": "Find the error: One of my friend (A) / is coming (B) / to see me today. (C) / No error (D)",
+"o": [
+"A",
+"B",
+"C",
+"D"
+],
+"a": 0,
+"ex": [
+"Correct. \"One of my friends\" needs a plural noun (like 2024 Q68).",
+"This part is correct.",
+"This part is correct.",
+"There is an error."
+],
+"tip": "One of + plural.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hce_s107",
+"t": "en_sentence",
+"lv": 2,
+"q": "Find the error: Unless you do not work hard (A) / you will not (B) / pass the exam. (C) / No error (D)",
+"o": [
+"A",
+"B",
+"C",
+"D"
+],
+"a": 0,
+"ex": [
+"Correct. \"Unless\" already means \"if not\"; remove \"do not\".",
+"This part is correct.",
+"This part is correct.",
+"There is an error."
+],
+"tip": "Unless = if not; no double negative.",
+"img": null,
+"src": "SSC style"
+},
+{
+"id": "hcm_s108",
+"t": "ma_arith",
+"lv": 2,
+"q": "The average of 5 numbers is 20. If one number is removed, the average becomes 18. The removed number is:",
+"o": [
+"28",
+"20",
+"22",
+"30"
+],
+"a": 0,
+"ex": [
+"Correct. Total 100; four numbers make 72; removed = 28.",
+"20 is the old average, not the removed number.",
+"22 does not give 72 for the rest.",
+"30 would leave 70."
+],
+"tip": "Total = count x average.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s109",
+"t": "ma_arith",
+"lv": 2,
+"q": "A shopkeeper buys an item for Rs 400 and sells it for Rs 500. Profit percent is:",
+"o": [
+"25%",
+"20%",
+"10%",
+"50%"
+],
+"a": 0,
+"ex": [
+"Correct. Profit 100 on cost 400 = 25%.",
+"20% is profit on selling price, not cost.",
+"Too small.",
+"Too big."
+],
+"tip": "Profit % is always on cost price.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s110",
+"t": "ma_arith",
+"lv": 2,
+"q": "Simple interest on Rs 5,000 at 8% per year for 3 years is:",
+"o": [
+"Rs 1,200",
+"Rs 1,000",
+"Rs 1,500",
+"Rs 800"
+],
+"a": 0,
+"ex": [
+"Correct. 5000 x 8 x 3 / 100 = 1,200.",
+"That is 2.5 years.",
+"That is 10% for 3 years.",
+"That is 2 years."
+],
+"tip": "SI = P x R x T / 100.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s111",
+"t": "ma_arith",
+"lv": 2,
+"q": "A train 150 m long runs at 54 km/h. Time to pass a pole:",
+"o": [
+"10 seconds",
+"15 seconds",
+"5 seconds",
+"20 seconds"
+],
+"a": 0,
+"ex": [
+"Correct. 54 km/h = 15 m/s; 150 / 15 = 10 s.",
+"Wrong speed conversion.",
+"Too fast.",
+"Too slow."
+],
+"tip": "km/h x 5/18 = m/s.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s112",
+"t": "ma_arith",
+"lv": 2,
+"q": "A can do a work in 10 days and B in 15 days. Together they finish it in:",
+"o": [
+"6 days",
+"5 days",
+"12.5 days",
+"8 days"
+],
+"a": 0,
+"ex": [
+"Correct. 1/10 + 1/15 = 1/6.",
+"Too fast.",
+"That is the average, not together.",
+"Too slow."
+],
+"tip": "Add the daily work.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s113",
+"t": "ma_arith",
+"lv": 2,
+"q": "The ratio of boys to girls is 3:2. If there are 30 boys, girls are:",
+"o": [
+"20",
+"45",
+"15",
+"25"
+],
+"a": 0,
+"ex": [
+"Correct. 30 / 3 x 2 = 20.",
+"That multiplies the wrong way.",
+"15 would be half the boys.",
+"25 does not keep the 3:2 ratio."
+],
+"tip": "Find 1 part first.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s114",
+"t": "ma_arith",
+"lv": 2,
+"q": "What is 15% of 240?",
+"o": [
+"36",
+"24",
+"30",
+"40"
+],
+"a": 0,
+"ex": [
+"Correct. 10% = 24, 5% = 12, total 36.",
+"That is only 10%.",
+"That is 12.5%.",
+"That is about 16.7%."
+],
+"tip": "10% + 5%.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s115",
+"t": "ma_arith",
+"lv": 2,
+"q": "A price rises from Rs 80 to Rs 100. The percent increase is:",
+"o": [
+"25%",
+"20%",
+"15%",
+"30%"
+],
+"a": 0,
+"ex": [
+"Correct. 20 / 80 = 25%.",
+"20% is on the new price.",
+"Too small.",
+"Too big."
+],
+"tip": "Increase / original x 100.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s116",
+"t": "ma_arith",
+"lv": 2,
+"q": "The LCM of 12 and 18 is:",
+"o": [
+"36",
+"6",
+"72",
+"216"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"6 is the HCF.",
+"72 is a multiple but not the least.",
+"That is the product."
+],
+"tip": "LCM x HCF = product: 36 x 6 = 216.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s117",
+"t": "ma_arith",
+"lv": 2,
+"q": "The HCF of 24 and 36 is:",
+"o": [
+"12",
+"6",
+"72",
+"4"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"A factor, but not the highest.",
+"That is the LCM.",
+"A factor, but not the highest."
+],
+"tip": "Highest common factor.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s118",
+"t": "ma_arith",
+"lv": 2,
+"q": "If 3x - 7 = 11, then x is:",
+"o": [
+"6",
+"4",
+"5",
+"18"
+],
+"a": 0,
+"ex": [
+"Correct. 3x = 18.",
+"x = 4 gives 3 x 4 - 7 = 5.",
+"x = 5 gives 8.",
+"18 is 3x, not x."
+],
+"tip": "Move 7 to the other side.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s119",
+"t": "ma_arith",
+"lv": 2,
+"q": "The remainder when 2 to the power 10 is divided by 7:",
+"o": [
+"2",
+"1",
+"4",
+"3"
+],
+"a": 0,
+"ex": [
+"Correct. 2 cubed = 8 leaves 1, so 2 to the 9 leaves 1 and 2 to the 10 leaves 2.",
+"1 would be the remainder for 2 to the 9.",
+"4 would be the remainder for 2 to the 11.",
+"3 never appears as a remainder of powers of 2 by 7."
+],
+"tip": "Find a power that leaves 1 (like 2024 Q91).",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s120",
+"t": "ma_arith",
+"lv": 2,
+"q": "A sum doubles in 8 years at simple interest. The rate is:",
+"o": [
+"12.5%",
+"10%",
+"8%",
+"15%"
+],
+"a": 0,
+"ex": [
+"Correct. Interest = P in 8 years, so rate = 100/8.",
+"That gives 10 years.",
+"That gives 12.5 years.",
+"Too high."
+],
+"tip": "Rate = 100 / years to double.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s121",
+"t": "ma_arith",
+"lv": 2,
+"q": "Discount of 20% on a marked price of Rs 750. Selling price:",
+"o": [
+"Rs 600",
+"Rs 650",
+"Rs 550",
+"Rs 700"
+],
+"a": 0,
+"ex": [
+"Correct. 20% of 750 = 150, so 750 - 150 = 600.",
+"Rs 650 is a 13.3% discount.",
+"Rs 550 is about 27% off.",
+"Rs 700 is under 7% off."
+],
+"tip": "SP = MP x (100 - d)/100.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s122",
+"t": "ma_reason",
+"lv": 2,
+"q": "Find the next number: 2, 6, 12, 20, 30, ?",
+"o": [
+"42",
+"40",
+"36",
+"44"
+],
+"a": 0,
+"ex": [
+"Correct. Differences 4, 6, 8, 10, 12.",
+"40 adds 10 again, but the gap grows by 2.",
+"36 adds only 6.",
+"44 adds 14."
+],
+"tip": "Look at the differences.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s123",
+"t": "ma_reason",
+"lv": 2,
+"q": "Find the odd one: 3, 5, 7, 9, 11",
+"o": [
+"9",
+"3",
+"5",
+"11"
+],
+"a": 0,
+"ex": [
+"Correct. 9 = 3 x 3, so it is not prime.",
+"3 is prime.",
+"5 is prime.",
+"11 is prime."
+],
+"tip": "Check for primes.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s124",
+"t": "ma_reason",
+"lv": 2,
+"q": "If CAT is coded as DBU, then DOG is coded as:",
+"o": [
+"EPH",
+"EOH",
+"FPH",
+"CPH"
+],
+"a": 0,
+"ex": [
+"Correct. Each letter + 1.",
+"O should become P.",
+"D should become E.",
+"D should become E."
+],
+"tip": "Shift each letter by one.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s125",
+"t": "ma_reason",
+"lv": 2,
+"q": "A is B's brother. C is A's mother. How is C related to B?",
+"o": [
+"Mother",
+"Sister",
+"Aunt",
+"Grandmother"
+],
+"a": 0,
+"ex": [
+"Correct. A and B are siblings, so A's mother is B's mother.",
+"A sister would be the same generation.",
+"An aunt is a parent's sister.",
+"A grandmother is a parent's mother."
+],
+"tip": "Siblings share a mother.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s126",
+"t": "ma_reason",
+"lv": 2,
+"q": "Pointing to a man, Rita said, \"He is the son of my father's only son.\" The man is Rita's:",
+"o": [
+"nephew",
+"brother",
+"son",
+"cousin"
+],
+"a": 0,
+"ex": [
+"Correct. Her father's only son is her brother; his son is her nephew.",
+"Her brother is her father's son, not his son.",
+"Rita's son would be her own child.",
+"A cousin is an uncle's or aunt's child."
+],
+"tip": "Break it into steps: father's only son = brother.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s127",
+"t": "ma_reason",
+"lv": 2,
+"q": "A clock shows 3:00. The angle between the hands is:",
+"o": [
+"90 degrees",
+"60 degrees",
+"180 degrees",
+"45 degrees"
+],
+"a": 0,
+"ex": [
+"Correct. Each hour mark is 30 degrees; 3 x 30 = 90.",
+"That is 2:00.",
+"That is 6:00.",
+"Not on an hour mark."
+],
+"tip": "30 degrees per hour.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s128",
+"t": "ma_reason",
+"lv": 2,
+"q": "Statements: All pens are books. All books are tables. Conclusion: All pens are tables.",
+"o": [
+"Follows",
+"Does not follow",
+"Only if some books are pens",
+"Cannot say"
+],
+"a": 0,
+"ex": [
+"Correct. A in B and B in C, so A in C.",
+"It does follow.",
+"Not needed.",
+"We can say."
+],
+"tip": "Draw circles inside circles.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s129",
+"t": "ma_reason",
+"lv": 2,
+"q": "Ravi walks 5 km north, turns right and walks 3 km, then turns right and walks 5 km. How far is he from the start?",
+"o": [
+"3 km",
+"5 km",
+"8 km",
+"13 km"
+],
+"a": 0,
+"ex": [
+"Correct. He ends 3 km east of the start.",
+"5 km is one leg only.",
+"8 km adds two legs wrongly.",
+"13 km is the total distance walked."
+],
+"tip": "Draw the path.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s130",
+"t": "ma_reason",
+"lv": 2,
+"q": "If MONDAY is coded as 123456 and DAY as 456, how is MAY coded?",
+"o": [
+"156",
+"465",
+"126",
+"345"
+],
+"a": 0,
+"ex": [
+"Correct. M = 1, A = 5, Y = 6.",
+"Wrong letters.",
+"Wrong letters.",
+"Wrong letters."
+],
+"tip": "Match each letter to its number.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s131",
+"t": "ma_reason",
+"lv": 2,
+"q": "Find the missing letter group: AZ, BY, CX, ?",
+"o": [
+"DW",
+"DV",
+"EW",
+"CW"
+],
+"a": 0,
+"ex": [
+"Correct. First letter goes up, second goes down.",
+"Second letter is W.",
+"First letter is D.",
+"First letter is D."
+],
+"tip": "Opposite letters: A-Z, B-Y.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcm_s132",
+"t": "ma_reason",
+"lv": 2,
+"q": "In a row Mini is 7th from the left and 12th from the right. How many are in the row?",
+"o": [
+"18",
+"19",
+"17",
+"20"
+],
+"a": 0,
+"ex": [
+"Correct. 7 + 12 - 1 = 18.",
+"Forgot to subtract 1.",
+"Subtracted 2.",
+"20 adds 1 instead of subtracting."
+],
+"tip": "Left + right - 1.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s133",
+"t": "courts",
+"lv": 2,
+"q": "The Kerala High Court is located at:",
+"o": [
+"Ernakulam (Kochi)",
+"Thiruvananthapuram",
+"Thrissur",
+"Kozhikode"
+],
+"a": 0,
+"ex": [
+"Correct. It sits at Ernakulam and also serves Lakshadweep.",
+"Thiruvananthapuram is the capital but not the High Court seat.",
+"Thrissur is the cultural capital.",
+"Kozhikode has no High Court bench."
+],
+"tip": "Capital in the south, High Court in the middle: Kochi.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s134",
+"t": "courts",
+"lv": 2,
+"q": "The first woman judge of a High Court in India was:",
+"o": [
+"Anna Chandy",
+"Fathima Beevi",
+"Leila Seth",
+"Indu Malhotra"
+],
+"a": 0,
+"ex": [
+"Correct. Anna Chandy became a Kerala High Court judge in 1959.",
+"Fathima Beevi was the first woman judge of the Supreme Court (1989).",
+"Leila Seth was the first woman Chief Justice of a High Court (Himachal, 1991).",
+"Indu Malhotra was the first woman lawyer made a Supreme Court judge directly (2018)."
+],
+"tip": "Anna first in the High Court; Fathima first in the Supreme Court.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s135",
+"t": "courts",
+"lv": 2,
+"q": "The first woman judge of the Supreme Court of India was:",
+"o": [
+"M Fathima Beevi",
+"Anna Chandy",
+"Sujata Manohar",
+"Ruma Pal"
+],
+"a": 0,
+"ex": [
+"Correct. From Pathanamthitta, Kerala; appointed in 1989; later Governor of Tamil Nadu.",
+"Anna Chandy was a High Court judge.",
+"Sujata Manohar was the second woman SC judge.",
+"Ruma Pal was the third."
+],
+"tip": "Fathima Beevi: Supreme Court 1989.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s136",
+"t": "courts",
+"lv": 2,
+"q": "Which Article says there shall be a High Court for each State?",
+"o": [
+"Article 214",
+"Article 124",
+"Article 226",
+"Article 32"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Article 124 sets up the Supreme Court.",
+"Article 226 gives High Courts power to issue writs.",
+"Article 32 is the right to move the Supreme Court."
+],
+"tip": "214 = High Court; 124 = Supreme Court.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s137",
+"t": "courts",
+"lv": 2,
+"q": "The retirement age of a High Court judge is:",
+"o": [
+"62 years",
+"65 years",
+"60 years",
+"70 years"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"65 is for Supreme Court judges.",
+"60 is for many government jobs.",
+"No judge retires at 70."
+],
+"tip": "High Court 62, Supreme Court 65.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s138",
+"t": "courts",
+"lv": 2,
+"q": "Which is the oldest High Court in India?",
+"o": [
+"Calcutta",
+"Bombay",
+"Madras",
+"Allahabad"
+],
+"a": 0,
+"ex": [
+"Correct. Calcutta HC was set up on 1 July 1862 (Bombay and Madras soon after).",
+"Bombay came in August 1862.",
+"Madras came in August 1862.",
+"Allahabad came in 1866."
+],
+"tip": "Calcutta, then Bombay and Madras: all in 1862.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s139",
+"t": "courts",
+"lv": 2,
+"q": "Which High Court has the largest number of sanctioned judges?",
+"o": [
+"Allahabad",
+"Bombay",
+"Calcutta",
+"Madras"
+],
+"a": 0,
+"ex": [
+"Correct. About 160 judges.",
+"Bombay has fewer.",
+"Calcutta has fewer.",
+"Madras has fewer."
+],
+"tip": "Biggest state, biggest High Court.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s140",
+"t": "courts",
+"lv": 2,
+"q": "Dr B R Ambedkar called which Article the \"heart and soul\" of the Constitution?",
+"o": [
+"Article 32",
+"Article 21",
+"Article 14",
+"Article 368"
+],
+"a": 0,
+"ex": [
+"Correct. The right to constitutional remedies.",
+"Article 21 is the right to life.",
+"Article 14 is equality before law.",
+"Article 368 is about amendments."
+],
+"tip": "32 protects all other rights.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s141",
+"t": "courts",
+"lv": 2,
+"q": "Lok Adalats got statutory status under the:",
+"o": [
+"Legal Services Authorities Act, 1987",
+"Family Courts Act, 1984",
+"Gram Nyayalayas Act, 2008",
+"Code of Civil Procedure, 1908"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"This Act set up family courts.",
+"This Act set up village courts.",
+"The CPC is the civil procedure law."
+],
+"tip": "Lok Adalat = people's court, under the 1987 Act.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s142",
+"t": "courts",
+"lv": 2,
+"q": "The Patron-in-Chief of the National Legal Services Authority (NALSA) is:",
+"o": [
+"the Chief Justice of India",
+"the President",
+"the Law Minister",
+"the Attorney General"
+],
+"a": 0,
+"ex": [
+"Correct. The senior-most SC judge after the CJI is its Executive Chairman.",
+"The President is not part of NALSA.",
+"The Law Minister is not part of NALSA.",
+"The Attorney General advises the government."
+],
+"tip": "Legal aid is led by the CJI.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s143",
+"t": "courts",
+"lv": 2,
+"q": "The \"basic structure\" doctrine was laid down in:",
+"o": [
+"Kesavananda Bharati case, 1973",
+"Golaknath case, 1967",
+"Minerva Mills case, 1980",
+"Maneka Gandhi case, 1978"
+],
+"a": 0,
+"ex": [
+"Correct. A 13-judge bench, the largest ever.",
+"Golaknath said Parliament cannot amend fundamental rights.",
+"Minerva Mills protected the balance between rights and directive principles.",
+"Maneka Gandhi widened Article 21."
+],
+"tip": "Kesavananda, a Kerala swami, gave India the basic structure.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s144",
+"t": "courts",
+"lv": 2,
+"q": "The Supreme Court declared the right to privacy a fundamental right in:",
+"o": [
+"K S Puttaswamy case, 2017",
+"Shreya Singhal case, 2015",
+"Vishaka case, 1997",
+"Indra Sawhney case, 1992"
+],
+"a": 0,
+"ex": [
+"Correct. A 9-judge bench under Article 21.",
+"Shreya Singhal struck down Section 66A of the IT Act.",
+"Vishaka gave guidelines against sexual harassment at work.",
+"Indra Sawhney capped reservation at 50%."
+],
+"tip": "Puttaswamy = privacy.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s145",
+"t": "courts",
+"lv": 2,
+"q": "Section 66A of the IT Act was struck down in:",
+"o": [
+"Shreya Singhal v Union of India",
+"Puttaswamy v Union of India",
+"Navtej Johar v Union of India",
+"Joseph Shine v Union of India"
+],
+"a": 0,
+"ex": [
+"Correct. In 2015, for violating free speech.",
+"That case was about privacy.",
+"That case decriminalised homosexuality (2018).",
+"That case struck down adultery as a crime (2018)."
+],
+"tip": "Shreya Singhal saved free speech online.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s146",
+"t": "courts",
+"lv": 2,
+"q": "Guidelines against sexual harassment of women at work were given in:",
+"o": [
+"Vishaka case, 1997",
+"Shah Bano case, 1985",
+"Mathura case, 1979",
+"Nirbhaya case, 2017"
+],
+"a": 0,
+"ex": [
+"Correct. Later the 2013 POSH Act was passed.",
+"Shah Bano was about maintenance for a divorced Muslim woman.",
+"Mathura case led to changes in rape law in 1983.",
+"Nirbhaya case was a 2012 rape case."
+],
+"tip": "Vishaka guidelines, then the 2013 POSH Act.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s147",
+"t": "courts",
+"lv": 2,
+"q": "The 50% ceiling on reservations was laid down in:",
+"o": [
+"Indra Sawhney case",
+"Kesavananda Bharati case",
+"Minerva Mills case",
+"S R Bommai case"
+],
+"a": 0,
+"ex": [
+"Correct. Also called the Mandal case (1992).",
+"That case gave basic structure.",
+"That case was about Parliament's amending power.",
+"Bommai (1994) was about misuse of Article 356."
+],
+"tip": "Mandal case = 50% cap.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s148",
+"t": "courts",
+"lv": 2,
+"q": "Article 226 gives writ powers to:",
+"o": [
+"High Courts",
+"the Supreme Court",
+"District Courts",
+"Tribunals"
+],
+"a": 0,
+"ex": [
+"Correct. Wider than Article 32, as it covers legal rights too.",
+"The Supreme Court uses Article 32.",
+"District courts cannot issue writs.",
+"Tribunals cannot issue writs."
+],
+"tip": "226 High Court; 32 Supreme Court.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s149",
+"t": "newlaws",
+"lv": 2,
+"q": "Which new law replaced the Code of Criminal Procedure (CrPC)?",
+"o": [
+"Bharatiya Nagarik Suraksha Sanhita",
+"Bharatiya Nyaya Sanhita",
+"Bharatiya Sakshya Adhiniyam",
+"Bharatiya Dand Sanhita"
+],
+"a": 0,
+"ex": [
+"Correct. BNSS came into force on 1 July 2024.",
+"BNS replaced the Indian Penal Code.",
+"BSA replaced the Indian Evidence Act.",
+"No such law."
+],
+"tip": "Nagarik Suraksha = procedure to protect citizens.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s150",
+"t": "newlaws",
+"lv": 2,
+"q": "The Bharatiya Sakshya Adhiniyam replaced:",
+"o": [
+"the Indian Evidence Act, 1872",
+"the Indian Penal Code, 1860",
+"the CrPC, 1973",
+"the Indian Contract Act, 1872"
+],
+"a": 0,
+"ex": [
+"Correct. Sakshya = evidence.",
+"IPC was replaced by BNS.",
+"CrPC was replaced by BNSS.",
+"The Contract Act is still in force."
+],
+"tip": "Sakshi = witness, Sakshya = evidence.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s151",
+"t": "newlaws",
+"lv": 2,
+"q": "The three new criminal laws came into force on:",
+"o": [
+"1 July 2024",
+"1 January 2024",
+"26 January 2024",
+"15 August 2024"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"New Year 2024 is not the date; the laws were passed in December 2023.",
+"Republic Day 2024 is not the date.",
+"Independence Day 2024 is not the date."
+],
+"tip": "1 July 2024: IPC, CrPC and Evidence Act retired.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s152",
+"t": "newlaws",
+"lv": 2,
+"q": "The Act that protects personal data of Indians online is the:",
+"o": [
+"Digital Personal Data Protection Act, 2023",
+"IT Act, 2000",
+"Telecommunications Act, 2023",
+"RTI Act, 2005"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"The IT Act is the main cyber law but not this data law.",
+"This Act replaced the Telegraph Act of 1885.",
+"RTI is about getting information from the government."
+],
+"tip": "DPDP 2023 = data privacy.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s153",
+"t": "newlaws",
+"lv": 2,
+"q": "The Telecommunications Act, 2023 replaced the:",
+"o": [
+"Indian Telegraph Act, 1885",
+"IT Act, 2000",
+"Indian Post Office Act, 1898",
+"Cable TV Act, 1995"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"The IT Act is still in force.",
+"The Post Office Act was replaced by the Post Office Act, 2023.",
+"The Cable TV Act is separate."
+],
+"tip": "Telegraph to telecom.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s154",
+"t": "newlaws",
+"lv": 2,
+"q": "The Nari Shakti Vandan Adhiniyam (2023) provides:",
+"o": [
+"33% reservation for women in Lok Sabha and Assemblies",
+"free education for girls",
+"maternity leave of 26 weeks",
+"equal pay for women"
+],
+"a": 0,
+"ex": [
+"Correct. It is the 106th Constitutional Amendment.",
+"Not this law.",
+"Maternity leave comes under the Maternity Benefit Act.",
+"Equal pay was under the Equal Remuneration Act (now the Code on Wages)."
+],
+"tip": "One-third seats for women.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s155",
+"t": "newlaws",
+"lv": 2,
+"q": "Under the RTI Act, information about a person's life or liberty must be given within:",
+"o": [
+"48 hours",
+"30 days",
+"7 days",
+"15 days"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"30 days is the normal time limit.",
+"Not the rule.",
+"Not the rule."
+],
+"tip": "Life and liberty: 48 hours.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s156",
+"t": "newlaws",
+"lv": 2,
+"q": "The POCSO Act, which protects children from sexual offences, was passed in:",
+"o": [
+"2012",
+"2005",
+"2015",
+"2019"
+],
+"a": 0,
+"ex": [
+"Correct. Amended in 2019 for harsher punishment.",
+"2005 brought the Domestic Violence Act and RTI.",
+"2015 brought the new Juvenile Justice Act.",
+"2019 brought the amendment, not the Act."
+],
+"tip": "POCSO 2012.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s157",
+"t": "cyber",
+"lv": 2,
+"q": "The national helpline number to report cyber fraud is:",
+"o": [
+"1930",
+"100",
+"1098",
+"112"
+],
+"a": 0,
+"ex": [
+"Correct. Run by the Indian Cyber Crime Coordination Centre (I4C).",
+"100 is the old police number.",
+"1098 is Childline.",
+"112 is the all-emergency number."
+],
+"tip": "1930 for cyber fraud.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s158",
+"t": "cyber",
+"lv": 2,
+"q": "Which malware pretends to be useful software but harms the system?",
+"o": [
+"Trojan horse",
+"Worm",
+"Firewall",
+"Cookie"
+],
+"a": 0,
+"ex": [
+"Correct. Like the wooden horse of Troy.",
+"A worm copies itself across networks.",
+"A firewall protects a network.",
+"A cookie is a small file saved by websites."
+],
+"tip": "Trojan = gift with soldiers inside.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s159",
+"t": "cyber",
+"lv": 2,
+"q": "The first computer virus (1971) was:",
+"o": [
+"Creeper",
+"Brain",
+"ILOVEYOU",
+"Melissa"
+],
+"a": 0,
+"ex": [
+"Correct. Reaper was made to remove it (asked in 2022).",
+"Brain (1986) was the first PC virus.",
+"ILOVEYOU (2000) spread through email.",
+"Melissa (1999) spread through email."
+],
+"tip": "Creeper first, Reaper to catch it.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s160",
+"t": "cyber",
+"lv": 2,
+"q": "Malware that locks your files and asks for money is:",
+"o": [
+"Ransomware",
+"Spyware",
+"Adware",
+"Firmware"
+],
+"a": 0,
+"ex": [
+"Correct.",
+"Spyware secretly watches you.",
+"Adware shows unwanted ads.",
+"Firmware is normal built-in software."
+],
+"tip": "Ransom = money for release.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s161",
+"t": "cyber",
+"lv": 2,
+"q": "The \"S\" in HTTPS stands for:",
+"o": [
+"Secure",
+"System",
+"Server",
+"Simple"
+],
+"a": 0,
+"ex": [
+"Correct. Data is encrypted.",
+"System is not part of HTTPS.",
+"Server is not what S means.",
+"Simple is not what S means."
+],
+"tip": "S = Secure padlock.",
+"img": null,
+"src": "HC style"
+},
+{
+"id": "hcg_s162",
+"t": "cyber",
+"lv": 2,
+"q": "The national database that tracks pending court cases is:",
+"o": [
+"National Judicial Data Grid (NJDG)",
+"CERT-In",
+"DigiLocker",
+"NIC"
+],
+"a": 0,
+"ex": [
+"Correct. Part of the e-Courts project.",
+"CERT-In handles cyber security incidents.",
+"DigiLocker stores documents.",
+"NIC runs government websites."
+],
+"tip": "NJDG = data on judges' work.",
+"img": null,
+"src": "HC style"
+}
+],
+"lines": [
+"Bona fide means in good faith and mala fide means in bad faith.",
+"Sub judice means a case is still before the court.",
+"Habeas corpus means you may have the body.",
+"The Kerala High Court sits at Ernakulam and also serves Lakshadweep.",
+"Anna Chandy was the first woman judge of a High Court in India.",
+"Fathima Beevi was the first woman judge of the Supreme Court.",
+"The Bharatiya Nyaya Sanhita has 358 sections and replaced the Indian Penal Code.",
+"Caveat emptor means let the buyer beware.",
+"An abettor is a person who helps another person in a crime.",
+"Article 226 gives writ powers to High Courts.",
+"Kesavananda Bharati gave India the basic structure doctrine in 1973.",
+"The national cyber fraud helpline number is 1930."
+],
+"words": [
+"affidavit",
+"plaintiff",
+"acquit",
+"adjourn",
+"alibi",
+"mandamus",
+"testator",
+"abettor",
+"perjury",
+"alimony",
+"judice",
+"caveat",
+"emptor"
+]
+}

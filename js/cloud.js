@@ -48,7 +48,7 @@ function mergeAll(inc){if(!inc||!Array.isArray(inc.sessions))return;inc=upgrade(
   (inc.focusKeys||[]).forEach(k=>{if(!D.focusKeys.includes(k))D.focusKeys.push(k)});(inc.seenAvatars||[]).forEach(k=>{if(!D.seenAvatars.includes(k))D.seenAvatars.push(k)});
   (inc.packsSeen||[]).forEach(k=>{if(!D.packsSeen.includes(k))D.packsSeen.push(k)});D.questAsked=D.questAsked||inc.questAsked;
   for(const[id,s] of Object.entries(inc.srs||{})){const l=D.srs[id];if(!l||(s.last||0)>(l.last||0))D.srs[id]=s}
-  for(const[day,v] of Object.entries(inc.daily||{})){const l=D.daily[day];if(!l)D.daily[day]=v;else{Object.assign(l.ans,v.ans);if(!Object.keys(l.ans).length)l.ids=v.ids}}
+  for(const[day,v] of Object.entries(inc.daily||{})){const l=D.daily[day];if(!l)D.daily[day]=v;else{Object.assign(l.ans,v.ans);if(!Object.keys(l.ans).length&&!l.hc)l.ids=v.ids;else{(v.ids||[]).forEach(id=>{if(!l.ids.includes(id))l.ids.push(id)});l.rounds=Math.max(l.rounds||0,v.rounds||0);if(v.hc)l.hc=true}}}
   for(const[id,v] of Object.entries(inc.stories||{})){const l=D.stories[id]||{};l.pages=Math.max(l.pages||0,v.pages||0);l.quiz=Math.max(l.quiz||0,v.quiz||0);l.done=!!(l.done||v.done);l.read=!!(l.read||v.read);D.stories[id]=l}
   for(const[id,t] of Object.entries(inc.cards||{}))D.cards[id]=D.cards[id]?Math.min(D.cards[id],t):t;
   const R=inc.rewards||{};(R.outfits||[]).forEach(o=>{if(!D.rewards.outfits.includes(o))D.rewards.outfits.push(o)});(R.themes||[]).forEach(o=>{if(!D.rewards.themes.includes(o))D.rewards.themes.push(o)});

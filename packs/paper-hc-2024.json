@@ -1,0 +1,2265 @@
+{
+"id": "paper-hc-2024",
+"title": "High Court Assistant 2024 paper",
+"date": "2024-10-27",
+"kind": "paper",
+"paper": {
+"title": "High Court Assistant 2024 paper",
+"year": "2024",
+"mins": 75,
+"neg": 0.25,
+"order": [
+"hc24_001",
+"hc24_002",
+"hc24_003",
+"hc24_004",
+"hc24_005",
+"hc24_006",
+"hc24_007",
+"hc24_008",
+"hc24_009",
+"hc24_010",
+"hc24_011",
+"hc24_012",
+"hc24_013",
+"hc24_014",
+"hc24_015",
+"hc24_016",
+"hc24_017",
+"hc24_018",
+"hc24_019",
+"hc24_020",
+"hc24_021",
+"hc24_022",
+"hc24_023",
+"hc24_024",
+"hc24_025",
+"hc24_026",
+"hc24_027",
+"hc24_028",
+"hc24_029",
+"hc24_030",
+"hc24_031",
+"hc24_032",
+"hc24_033",
+"hc24_034",
+"hc24_035",
+"hc24_036",
+"hc24_037",
+"hc24_039",
+"hc24_040",
+"hc24_041",
+"hc24_042",
+"hc24_043",
+"hc24_044",
+"hc24_045",
+"hc24_046",
+"hc24_047",
+"hc24_048",
+"hc24_049",
+"hc24_050",
+"hc24_051",
+"hc24_052",
+"hc24_053",
+"hc24_054",
+"hc24_055",
+"hc24_056",
+"hc24_057",
+"hc24_058",
+"hc24_059",
+"hc24_060",
+"hc24_061",
+"hc24_062",
+"hc24_063",
+"hc24_064",
+"hc24_065",
+"hc24_066",
+"hc24_067",
+"hc24_068",
+"hc24_069",
+"hc24_070",
+"hc24_071",
+"hc24_072",
+"hc24_073",
+"hc24_074",
+"hc24_075",
+"hc24_076",
+"hc24_077",
+"hc24_078",
+"hc24_079",
+"hc24_080",
+"hc24_081",
+"hc24_082",
+"hc24_083",
+"hc24_084",
+"hc24_085",
+"hc24_087",
+"hc24_088",
+"hc24_089",
+"hc24_090",
+"hc24_091",
+"hc24_092",
+"hc24_094",
+"hc24_095",
+"hc24_096",
+"hc24_097",
+"hc24_098",
+"hc24_099",
+"hc24_100"
+],
+"note": "Held 27 Oct 2024. 97 questions (3 left out: one needs a picture, two had unclear answers)."
+},
+"questions": [
+{
+"id": "hc24_001",
+"t": "currentaffairs",
+"lv": 2,
+"q": "The first mothership to reach Vizhinjam International Seaport in July 2024 was:",
+"o": [
+"San Maersk",
+"San Fernando",
+"Ever Green",
+"San Ferninando"
+],
+"a": 1,
+"ex": [
+"Maersk is the shipping company, but this was not the ship's name.",
+"Correct. The Maersk ship San Fernando arrived on 11 July 2024.",
+"Evergreen is another shipping company.",
+"A misspelling meant to confuse you."
+],
+"tip": "San Fernando sailed in first.",
+"img": null,
+"src": "HC 2024 Q1",
+"paperOnly": true
+},
+{
+"id": "hc24_002",
+"t": "currentaffairs",
+"lv": 2,
+"q": "At the Paris Olympics 2024, Noah Lyles won the 100 m gold ahead of Kishane Thompson by ___ seconds.",
+"o": [
+"0.5",
+"0.05",
+"0.005",
+"0.0005"
+],
+"a": 2,
+"ex": [
+"Far too big a gap.",
+"Still too big.",
+"Correct. Lyles 9.784 s, Thompson 9.789 s: a gap of 5 thousandths.",
+"0.0005 is smaller than the real 0.005 gap."
+],
+"tip": "The closest 100 m final ever: 0.005.",
+"img": null,
+"src": "HC 2024 Q2",
+"paperOnly": true
+},
+{
+"id": "hc24_003",
+"t": "misc",
+"lv": 2,
+"q": "The \"Mahatma Gandhi District\", popularly called Hillcroft, is in:",
+"o": [
+"Durban, South Africa",
+"Bristol, UK",
+"Houston, USA",
+"Gujarat, India"
+],
+"a": 2,
+"ex": [
+"Durban has Gandhi links, but not this district.",
+"Bristol is not the answer.",
+"Correct. Houston, Texas named its Indian shopping area the Mahatma Gandhi District.",
+"The district is in the USA, not in Gujarat."
+],
+"tip": "Houston has a Gandhi District of Indian shops.",
+"img": null,
+"src": "HC 2024 Q3"
+},
+{
+"id": "hc24_004",
+"t": "currentaffairs",
+"lv": 2,
+"q": "The project by the Education Ministry and UGC to produce 22,000 books in Indian languages in five years is:",
+"o": [
+"STARS",
+"ASMITA",
+"Samagra Shiksha",
+"SATAT"
+],
+"a": 1,
+"ex": [
+"STARS is a World Bank school education project.",
+"Correct. ASMITA = Augmenting Study Materials in Indian languages through Translation and Academic writing.",
+"Samagra Shiksha is the school education scheme.",
+"SATAT is about compressed biogas."
+],
+"tip": "ASMITA = pride in our languages.",
+"img": null,
+"src": "HC 2024 Q4"
+},
+{
+"id": "hc24_005",
+"t": "courts",
+"lv": 2,
+"q": "India's first court dealing only with crimes against women, started in 2013, is in:",
+"o": [
+"Kalaburagi, Karnataka",
+"Mumbai, Maharashtra",
+"Malda, West Bengal",
+"Ahmedabad, Gujarat"
+],
+"a": 2,
+"ex": [
+"Kalaburagi has a High Court bench, but not this court.",
+"Mumbai was not the first.",
+"Correct. Inaugurated in January 2013 by the Calcutta High Court Chief Justice.",
+"Not Ahmedabad."
+],
+"tip": "Malda, women judges and staff, 2013.",
+"img": null,
+"src": "HC 2024 Q5"
+},
+{
+"id": "hc24_006",
+"t": "economy",
+"lv": 2,
+"q": "After SBI, the second largest public sector bank by number of branches (July 2024) is:",
+"o": [
+"Bank of Baroda",
+"Canara Bank",
+"Punjab National Bank",
+"Union Bank of India"
+],
+"a": 2,
+"ex": [
+"Bank of Baroda is large, but had fewer branches.",
+"Canara Bank is large, but had fewer branches.",
+"Correct (official key). PNB had the most branches after SBI.",
+"Union Bank had fewer branches."
+],
+"tip": "SBI first, PNB second in branches.",
+"img": null,
+"src": "HC 2024 Q6",
+"paperOnly": true
+},
+{
+"id": "hc24_007",
+"t": "history",
+"lv": 2,
+"q": "Rani ki Vav, a UNESCO site in Gujarat, was built by Queen Udayamati in memory of her husband:",
+"o": [
+"King Bhima I",
+"King Bhima II",
+"King Mulraj I",
+"King Jaysinh I"
+],
+"a": 0,
+"ex": [
+"Correct. A stepwell at Patan built in the 11th century for Bhima I of the Chaulukya (Solanki) dynasty.",
+"Bhima II ruled much later.",
+"Mularaja I founded the dynasty.",
+"Jayasimha Siddharaja ruled later."
+],
+"tip": "Rani ki Vav is on the 100 rupee note.",
+"img": null,
+"src": "HC 2024 Q7"
+},
+{
+"id": "hc24_008",
+"t": "currentaffairs",
+"lv": 2,
+"q": "The PM SVANidhi scheme is for:",
+"o": [
+"school children of tribal villages",
+"women entrepreneurs of villages",
+"street vendors",
+"Swachh Bharat workers"
+],
+"a": 2,
+"ex": [
+"Not for school children.",
+"Not specially for women.",
+"Correct. It gives small loans to street vendors.",
+"Not for sanitation workers."
+],
+"tip": "SV = Street Vendors.",
+"img": null,
+"src": "HC 2024 Q8"
+},
+{
+"id": "hc24_009",
+"t": "newlaws",
+"lv": 2,
+"q": "The Bharatiya Nyaya Sanhita (BNS), which replaced the IPC, has ___ sections.",
+"o": [
+"260",
+"358",
+"415",
+"511"
+],
+"a": 1,
+"ex": [
+"260 is too few; BNS has 358.",
+"Correct. BNS has 358 sections and came into force on 1 July 2024.",
+"Not the number.",
+"511 was the number of sections in the old IPC."
+],
+"tip": "IPC 511 became BNS 358.",
+"img": null,
+"src": "HC 2024 Q9"
+},
+{
+"id": "hc24_010",
+"t": "history",
+"lv": 2,
+"q": "Match the UNESCO sites with states: a. Valley of Flowers b. Pattadakal c. Chittorgarh Fort d. Champaner-Pavagadh with 1. Karnataka 2. Gujarat 3. Rajasthan 4. Uttarakhand",
+"o": [
+"a-1, b-2, c-3, d-4",
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-2, d-3",
+"a-4, b-3, c-1, d-2"
+],
+"a": 1,
+"ex": [
+"Valley of Flowers is not in Karnataka.",
+"Correct. Valley of Flowers in Uttarakhand, Pattadakal in Karnataka, Chittorgarh in Rajasthan, Champaner in Gujarat.",
+"Chittorgarh is in Rajasthan, not Gujarat.",
+"Pattadakal is in Karnataka, not Rajasthan."
+],
+"tip": "Pattadakal = Chalukya temples of Karnataka.",
+"img": null,
+"src": "HC 2024 Q10"
+},
+{
+"id": "hc24_011",
+"t": "science",
+"lv": 2,
+"q": "Which missiles were developed under the Integrated Guided Missile Development Programme? 1. Agni 2. Arjun 3. Trishul 4. Prachand",
+"o": [
+"1 and 2 only",
+"3 and 4 only",
+"1 and 3 only",
+"1, 2, 3 and 4"
+],
+"a": 2,
+"ex": [
+"Arjun is a battle tank, not a missile.",
+"Prachand is a light combat helicopter.",
+"Correct. IGMDP gave Agni, Prithvi, Trishul, Akash and Nag.",
+"Arjun and Prachand are not missiles."
+],
+"tip": "IGMDP = PATNA: Prithvi, Agni, Trishul, Nag, Akash.",
+"img": null,
+"src": "HC 2024 Q11"
+},
+{
+"id": "hc24_012",
+"t": "kerala",
+"lv": 2,
+"q": "The project \"Monsoon Croaks Bioblitz 2024\" in Kerala was organised by:",
+"o": [
+"CUSAT",
+"Kerala Forest Research Institute",
+"India Meteorological Department",
+"KUFOS"
+],
+"a": 1,
+"ex": [
+"CUSAT did not organise it.",
+"Correct. KFRI ran this citizen science project to record Kerala's frogs.",
+"IMD forecasts weather; it did not organise it.",
+"KUFOS did not organise it."
+],
+"tip": "Frogs croak in forests: KFRI.",
+"img": null,
+"src": "HC 2024 Q12"
+},
+{
+"id": "hc24_013",
+"t": "kerala",
+"lv": 2,
+"q": "Arrange these Kerala social protests in time order: 1. Kadakkal Samaram 2. Kallumala Samaram 3. Villuvandi Samaram 4. Marumarakkal Samaram",
+"o": [
+"4, 2, 1, 3",
+"1, 3, 4, 2",
+"4, 3, 2, 1",
+"3, 1, 2, 4"
+],
+"a": 2,
+"ex": [
+"Villuvandi (1893) came before Kallumala (1915).",
+"Kadakkal (1938) was the latest, not the first.",
+"Correct. Marumarakkal (Channar, 1800s), Villuvandi (1893), Kallumala (1915), Kadakkal (1938).",
+"Villuvandi was not first; Marumarakkal was."
+],
+"tip": "Cloth, cart, beads, then Kadakkal: 4, 3, 2, 1.",
+"img": null,
+"src": "HC 2024 Q13",
+"rep": 2
+},
+{
+"id": "hc24_014",
+"t": "courts",
+"lv": 2,
+"q": "Find the mismatched pair (book and author):",
+"o": [
+"Silence! The Court is in Session: Vijay Tendulkar",
+"Justice for the Judge: Ranjan Gogoi",
+"My Tryst with Justice: P N Bhagwati",
+"Whither Indian Judiciary: H R Khanna"
+],
+"a": 3,
+"ex": [
+"Correctly matched; a Marathi play by Vijay Tendulkar.",
+"Correctly matched; Gogoi's autobiography (2021).",
+"Correctly matched; by Justice P N Bhagwati.",
+"Correct (mismatch). Whither Indian Judiciary is by Justice Markandey Katju. H R Khanna wrote Neither Roses nor Thorns."
+],
+"tip": "Katju asks \"whither\"; Khanna found neither roses nor thorns.",
+"img": null,
+"src": "HC 2024 Q14",
+"rep": 2
+},
+{
+"id": "hc24_015",
+"t": "courts",
+"lv": 2,
+"q": "Which are correct about the High Court of Kerala? 1. Established in 1956. 2. Justice K T Koshi was the first Chief Justice. 3. Justice M Fathima Beevi was its first woman judge. 4. Sanctioned strength is 34 permanent judges including the Chief Justice.",
+"o": [
+"1 and 3 only",
+"1 and 2 only",
+"2 and 3 only",
+"1, 2, 3 and 4"
+],
+"a": 1,
+"ex": [
+"Statement 3 is wrong: Anna Chandy (1959) was the first woman judge of the Kerala High Court.",
+"Correct. Kerala HC began on 1 November 1956 with K T Koshi as first Chief Justice.",
+"Statement 3 is wrong.",
+"Statements 3 and 4 are wrong (the sanctioned strength is higher)."
+],
+"tip": "Anna Chandy: first woman HC judge in India (Kerala, 1959).",
+"img": null,
+"src": "HC 2024 Q15"
+},
+{
+"id": "hc24_016",
+"t": "currentaffairs",
+"lv": 2,
+"q": "Which group of countries could Indians visit visa-free (2024)?",
+"o": [
+"Barbados, Haiti, Senegal, Maldives",
+"Dominican Republic, Bhutan, Austria, Nepal",
+"Maldives, Hong Kong, Denmark, Mali",
+"Qatar, Nepal, Bangladesh, Ukraine"
+],
+"a": 0,
+"ex": [
+"Correct (2024). All four allowed Indians in without a prior visa.",
+"Austria needs a Schengen visa.",
+"Denmark needs a Schengen visa.",
+"Bangladesh and Ukraine need visas."
+],
+"tip": "Any Schengen country spoils the group.",
+"img": null,
+"src": "HC 2024 Q16",
+"paperOnly": true
+},
+{
+"id": "hc24_017",
+"t": "polity",
+"lv": 2,
+"q": "The Punchhi Commission was set up to look into:",
+"o": [
+"Centre-State relations",
+"government corruption",
+"backward class quota in state services",
+"linguistic and religious minorities"
+],
+"a": 0,
+"ex": [
+"Correct. Set up in 2007 under Justice Madan Mohan Punchhi.",
+"Not this commission.",
+"Not this commission.",
+"Not this commission."
+],
+"tip": "Punchhi and Sarkaria = Centre-State.",
+"img": null,
+"src": "HC 2024 Q17"
+},
+{
+"id": "hc24_018",
+"t": "misc",
+"lv": 2,
+"q": "The first city in the world to ban non-vegetarian food completely:",
+"o": [
+"Nara, Japan",
+"Palitana, India",
+"Prey Veng, Cambodia",
+"Phuket, Thailand"
+],
+"a": 1,
+"ex": [
+"Nara is famous for deer, not this ban.",
+"Correct. Palitana in Gujarat, a Jain pilgrim town, banned it in 2014.",
+"Prey Veng is a province of Cambodia; no such ban.",
+"Phuket is a Thai beach island; no such ban."
+],
+"tip": "Palitana: a hill of Jain temples.",
+"img": null,
+"src": "HC 2024 Q18"
+},
+{
+"id": "hc24_019",
+"t": "economy",
+"lv": 2,
+"q": "Which country got the most aid from India in the 2024-25 budget?",
+"o": [
+"Bangladesh",
+"Nepal",
+"Bhutan",
+"Mauritius"
+],
+"a": 2,
+"ex": [
+"Bangladesh got much less.",
+"Nepal was second.",
+"Correct. Bhutan got about Rs 2,068 crore.",
+"Mauritius got less."
+],
+"tip": "Bhutan is always top of India's aid list.",
+"img": null,
+"src": "HC 2024 Q19",
+"paperOnly": true
+},
+{
+"id": "hc24_020",
+"t": "science",
+"lv": 2,
+"q": "What is Oumuamua?",
+"o": [
+"a Buddhist school of thought",
+"an interstellar object",
+"a Japanese corona vaccine",
+"China's fastest bullet train"
+],
+"a": 1,
+"ex": [
+"It is not a religious school.",
+"Correct. Found in 2017, the first known object from outside our solar system to pass through it.",
+"It is not a vaccine.",
+"It is not a train."
+],
+"tip": "A Hawaiian word for \"scout\" from far away.",
+"img": null,
+"src": "HC 2024 Q20"
+},
+{
+"id": "hc24_021",
+"t": "newlaws",
+"lv": 2,
+"q": "Which Acts govern the Enforcement Directorate? 1. PMLA 2. FEOA 3. FEMA 4. COFEPOSA",
+"o": [
+"1 and 2 only",
+"1, 2 and 3 only",
+"3 and 4 only",
+"1, 2, 3 and 4"
+],
+"a": 3,
+"ex": [
+"FEMA is also enforced by the ED.",
+"The ED is also the sponsoring agency under COFEPOSA.",
+"PMLA and FEOA are main ED laws.",
+"Correct. The ED enforces PMLA, FEMA and FEOA, and sponsors detention cases under COFEPOSA."
+],
+"tip": "ED = money laundering + foreign exchange + fugitives.",
+"img": null,
+"src": "HC 2024 Q21",
+"paperOnly": true
+},
+{
+"id": "hc24_022",
+"t": "kerala",
+"lv": 2,
+"q": "Which are true about Wayanad? 1. Formed in 1980. 2. The Kabini river is in Wayanad. 3. Chengeri rock, Edakkal caves and Kanthanpara falls are in Wayanad. 4. Chembra Peak is 2,500 m high.",
+"o": [
+"1 and 2 only",
+"3 and 4 only",
+"1, 2 and 3 only",
+"1, 2, 3 and 4"
+],
+"a": 2,
+"ex": [
+"Statement 3 is also true.",
+"Statement 4 is false.",
+"Correct. Wayanad was formed on 1 November 1980. Chembra Peak is about 2,100 m, not 2,500 m.",
+"Statement 4 is false."
+],
+"tip": "Chembra is about 2,100 m, famous for its heart-shaped lake.",
+"img": null,
+"src": "HC 2024 Q22"
+},
+{
+"id": "hc24_023",
+"t": "misc",
+"lv": 2,
+"q": "The only Indian to win the Abel Prize (top maths award):",
+"o": [
+"S R Srinivasa Varadhan",
+"Shakuntala Devi",
+"Srinivasa Ramanujan",
+"C R Rao"
+],
+"a": 0,
+"ex": [
+"Correct. He won it in 2007 for work in probability.",
+"A famous \"human computer\", not an Abel winner.",
+"He died in 1920, before the prize existed (2003).",
+"He won the International Prize in Statistics (2023)."
+],
+"tip": "Abel 2007: Varadhan.",
+"img": null,
+"src": "HC 2024 Q23"
+},
+{
+"id": "hc24_024",
+"t": "cyber",
+"lv": 2,
+"q": "CAPTCHA stands for:",
+"o": [
+"Computer Aided Public Test to Cite Humans Apart",
+"Completely Automated Personal Test to track Computers and Humans Apart",
+"Completely Automated Public Turing test to tell Computers and Humans Apart",
+"Computer Automated Personal Test to cite Humans Apart"
+],
+"a": 2,
+"ex": [
+"Wrong expansion.",
+"It is \"Public Turing test\", not \"Personal Test\".",
+"Correct: Completely Automated Public Turing test to tell Computers and Humans Apart.",
+"Wrong expansion."
+],
+"tip": "CAPTCHA tells a computer from a human.",
+"img": null,
+"src": "HC 2024 Q24"
+},
+{
+"id": "hc24_025",
+"t": "kerala",
+"lv": 2,
+"q": "Which is NOT a GI-tagged product of Kerala?",
+"o": [
+"Kuttiattoor Mango",
+"Vazhakulam Pineapple",
+"Marayur Jaggery",
+"Ramassery Idli"
+],
+"a": 3,
+"ex": [
+"GI-tagged (Kannur).",
+"GI-tagged (Ernakulam).",
+"GI-tagged (Idukki).",
+"Correct. Ramassery idli of Palakkad is famous but did not have a GI tag."
+],
+"tip": "Fruits and jaggery yes, idli no.",
+"img": null,
+"src": "HC 2024 Q25"
+},
+{
+"id": "hc24_026",
+"t": "courts",
+"lv": 2,
+"q": "\"Law is not a mausoleum. It is not an antique to be taken down, dusted, admired and put back on the shelf.\" This is a famous quote of:",
+"o": [
+"Justice D Y Chandrachud",
+"Justice P N Bhagwati",
+"Justice V R Krishna Iyer",
+"Justice Markandey Katju"
+],
+"a": 1,
+"ex": [
+"Not his quote.",
+"Correct (official key). Justice P N Bhagwati, father of PIL in India.",
+"Krishna Iyer is famous for other quotes like \"bail, not jail\".",
+"Not his quote."
+],
+"tip": "Bhagwati wanted law to be alive, not in a tomb.",
+"img": null,
+"src": "HC 2024 Q26"
+},
+{
+"id": "hc24_027",
+"t": "polity",
+"lv": 2,
+"q": "Who was NOT a member of the Constituent Assembly in 1946?",
+"o": [
+"Ammu Swaminathan",
+"Dakshayani Velayudhan",
+"Akkamma Cheriyan",
+"Annie Mascarene"
+],
+"a": 2,
+"ex": [
+"She was a member.",
+"She was a member, the only Dalit woman in it.",
+"Correct. Akkamma Cheriyan led the Travancore freedom struggle but was not a member.",
+"She was a member from Travancore-Cochin."
+],
+"tip": "Akkamma = Jhansi Rani of Travancore, not in the Assembly.",
+"img": null,
+"src": "HC 2024 Q27",
+"rep": 2
+},
+{
+"id": "hc24_028",
+"t": "currentaffairs",
+"lv": 2,
+"q": "The highest ever NOTA votes in a Lok Sabha seat (2024) were in:",
+"o": [
+"Bardoli, Gujarat",
+"Indore, Madhya Pradesh",
+"Akola, Maharashtra",
+"Jalore, Rajasthan"
+],
+"a": 1,
+"ex": [
+"Bardoli is famous for the 1928 Satyagraha, not NOTA.",
+"Correct. Over 2 lakh NOTA votes in Indore.",
+"Akola did not record the highest NOTA.",
+"Jalore did not record the highest NOTA."
+],
+"tip": "Indore: cleanest city, most NOTA.",
+"img": null,
+"src": "HC 2024 Q28",
+"paperOnly": true
+},
+{
+"id": "hc24_029",
+"t": "misc",
+"lv": 2,
+"q": "Match festivals with states: a. Hornbill b. Tansen Sangeet Samaroh c. Magnetic Fields d. Enchanted Valley Carnival with 1. Maharashtra 2. Madhya Pradesh 3. Nagaland 4. Rajasthan",
+"o": [
+"a-3, b-2, c-4, d-1",
+"a-4, b-1, c-2, d-3",
+"a-1, b-4, c-2, d-3",
+"a-4, b-1, c-3, d-2"
+],
+"a": 0,
+"ex": [
+"Correct. Hornbill in Nagaland, Tansen in Gwalior (MP), Magnetic Fields in Alsisar (Rajasthan), Enchanted Valley in Aamby Valley (Maharashtra).",
+"Hornbill is in Nagaland.",
+"Hornbill is not in Maharashtra.",
+"Hornbill is not in Rajasthan."
+],
+"tip": "Tansen was from Gwalior.",
+"img": null,
+"src": "HC 2024 Q29"
+},
+{
+"id": "hc24_030",
+"t": "history",
+"lv": 2,
+"q": "What is Rakhigarhi?",
+"o": [
+"an Indus Valley site in India",
+"a Mayan calendar",
+"a Hindu festival on Shravana full moon",
+"a village in Punjab near Pakistan"
+],
+"a": 0,
+"ex": [
+"Correct. In Haryana; the largest Harappan site in India.",
+"The Mayan calendar comes from Central America.",
+"That is Raksha Bandhan.",
+"It is in Haryana, not Punjab."
+],
+"tip": "Rakhigarhi = biggest Harappan site in India.",
+"img": null,
+"src": "HC 2024 Q30"
+},
+{
+"id": "hc24_031",
+"t": "polity",
+"lv": 2,
+"q": "Time taken by the Constituent Assembly to draft the Constitution:",
+"o": [
+"3 years 1 month 14 days",
+"1 year 11 months 7 days",
+"2 years 11 months 17 days",
+"1 year 10 months 27 days"
+],
+"a": 2,
+"ex": [
+"3 years 1 month is too long.",
+"Under 2 years is too short.",
+"Correct. From 9 December 1946 to 26 November 1949.",
+"Under 2 years is too short."
+],
+"tip": "2-11-17.",
+"img": null,
+"src": "HC 2024 Q31"
+},
+{
+"id": "hc24_032",
+"t": "polity",
+"lv": 2,
+"q": "Which Article lists the functions of the UPSC?",
+"o": [
+"Article 315",
+"Article 323",
+"Article 316",
+"Article 320"
+],
+"a": 3,
+"ex": [
+"315 sets up the Public Service Commissions.",
+"323 is about their reports.",
+"316 is about appointing members.",
+"Correct. Article 320 gives the functions of the UPSC."
+],
+"tip": "315 create, 316 appoint, 320 functions, 323 reports.",
+"img": null,
+"src": "HC 2024 Q32"
+},
+{
+"id": "hc24_033",
+"t": "courts",
+"lv": 2,
+"q": "How many High Courts have jurisdiction over more than one State or UT? (official 2024 key)",
+"o": [
+"4",
+"5",
+"6",
+"3"
+],
+"a": 2,
+"ex": [
+"4 is too few as per the key.",
+"5 is too few as per the key.",
+"Exam answer: 6. Bombay, Calcutta, Guwahati, Kerala, Madras, Punjab & Haryana. The J&K and Ladakh High Court also serves two UTs.",
+"3 is too few as per the key."
+],
+"tip": "Kerala HC also covers Lakshadweep.",
+"img": null,
+"src": "HC 2024 Q33",
+"paperOnly": true
+},
+{
+"id": "hc24_034",
+"t": "cyber",
+"lv": 2,
+"q": "The technique used to verify the integrity of a message:",
+"o": [
+"Message Digest",
+"Digital Signature",
+"Algorithm encrypting",
+"Protocol"
+],
+"a": 0,
+"ex": [
+"Correct (official key). A hash (message digest) shows if a message was changed.",
+"Mainly proves who sent it (authentication).",
+"Encryption hides content.",
+"A protocol is a set of rules."
+],
+"tip": "Digest = fingerprint of a message.",
+"img": null,
+"src": "HC 2024 Q34"
+},
+{
+"id": "hc24_035",
+"t": "cyber",
+"lv": 2,
+"q": "A phishing attack aimed at a specific person, group or organisation:",
+"o": [
+"Angler phishing",
+"HTTPS phishing",
+"Spear phishing",
+"Clone phishing"
+],
+"a": 2,
+"ex": [
+"Uses fake customer-care accounts on social media.",
+"Uses fake secure websites.",
+"Correct. A spear hits one chosen target.",
+"Copies a real earlier email with bad links."
+],
+"tip": "Spear = one target; net = many.",
+"img": null,
+"src": "HC 2024 Q35"
+},
+{
+"id": "hc24_036",
+"t": "science",
+"lv": 2,
+"q": "Which is called \"Philosopher's Wool\"?",
+"o": [
+"Zinc bromide",
+"Zinc nitrate",
+"Zinc chloride",
+"Zinc oxide"
+],
+"a": 3,
+"ex": [
+"Zinc bromide is used in batteries.",
+"Zinc nitrate is used in dyeing.",
+"Zinc chloride is used in soldering flux.",
+"Correct. Burning zinc gives fluffy white zinc oxide."
+],
+"tip": "White woolly ash of zinc.",
+"img": null,
+"src": "HC 2024 Q36"
+},
+{
+"id": "hc24_037",
+"t": "science",
+"lv": 2,
+"q": "The National Carbon Registry open-source software was developed by:",
+"o": [
+"UNEP",
+"Ministry of IT",
+"UNDP",
+"UNFCCC"
+],
+"a": 2,
+"ex": [
+"UNEP is the UN Environment Programme; it did not make this software.",
+"Not an Indian ministry.",
+"Correct. UNDP made it as a free digital tool for countries.",
+"UNFCCC runs climate talks."
+],
+"tip": "UNDP builds tools for development.",
+"img": null,
+"src": "HC 2024 Q37"
+},
+{
+"id": "hc24_039",
+"t": "economy",
+"lv": 2,
+"q": "The first bank in India to issue a green bond for renewable energy:",
+"o": [
+"ICICI Bank",
+"SBI",
+"Yes Bank",
+"Kotak Mahindra"
+],
+"a": 2,
+"ex": [
+"ICICI Bank came later.",
+"SBI issued green bonds later.",
+"Correct. Yes Bank, in 2015.",
+"Kotak Mahindra was not the first."
+],
+"tip": "Yes to green, 2015.",
+"img": null,
+"src": "HC 2024 Q39"
+},
+{
+"id": "hc24_040",
+"t": "courts",
+"lv": 2,
+"q": "Which High Court has the largest number of benches? (2024 paper)",
+"o": [
+"Kolkata High Court",
+"Guwahati High Court",
+"Mumbai High Court",
+"Delhi High Court"
+],
+"a": 1,
+"ex": [
+"Calcutta has two circuit benches.",
+"Exam answer. Guwahati has benches at Kohima, Aizawl and Itanagar. Since 2025 Bombay also has four.",
+"In 2024 Bombay had three: Nagpur, Aurangabad, Goa.",
+"Delhi has none."
+],
+"tip": "Asked in 2022 and again in 2024!",
+"img": null,
+"src": "HC 2024 Q40",
+"rep": 2,
+"paperOnly": true
+},
+{
+"id": "hc24_041",
+"t": "en_legal",
+"lv": 2,
+"q": "A sum claimed or awarded as compensation for loss or injury:",
+"o": [
+"discharge",
+"demurrage",
+"damage",
+"damages"
+],
+"a": 3,
+"ex": [
+"Discharge = release.",
+"Demurrage = charge for delaying a ship or wagon.",
+"\"Damage\" means harm, not money.",
+"Correct. \"Damages\" (plural) = money awarded by a court."
+],
+"tip": "Damages with s = money.",
+"img": null,
+"src": "HC 2024 Q41"
+},
+{
+"id": "hc24_042",
+"t": "en_legal",
+"lv": 2,
+"q": "A deliberate and intentional act is:",
+"o": [
+"willing",
+"wilful",
+"wild",
+"vile"
+],
+"a": 1,
+"ex": [
+"Willing = ready to do.",
+"Correct. Wilful = done on purpose.",
+"Wild = uncontrolled.",
+"Vile = very bad."
+],
+"tip": "Wilful = will + full.",
+"img": null,
+"src": "HC 2024 Q42"
+},
+{
+"id": "hc24_043",
+"t": "en_legal",
+"lv": 2,
+"q": "A person who instigates, encourages or helps another in a crime:",
+"o": [
+"abettor",
+"abater",
+"abattoir",
+"assister"
+],
+"a": 0,
+"ex": [
+"Correct. Abettor (also asked in 2022).",
+"One who reduces something.",
+"A slaughterhouse.",
+"Not a legal word."
+],
+"tip": "Abet = aid a crime.",
+"img": null,
+"src": "HC 2024 Q43",
+"rep": 2
+},
+{
+"id": "hc24_044",
+"t": "en_rare",
+"lv": 2,
+"q": "Meaning of \"floccinaucinihilipilification\":",
+"o": [
+"desire for change",
+"estimating something as worthless",
+"fond of forest scenery",
+"going against popular opinion"
+],
+"a": 1,
+"ex": [
+"A desire for change is \"novaturient\".",
+"Correct. A famous long word: thinking something is worth nothing.",
+"Fondness for forests is \"nemophilist\".",
+"Going against opinion is \"contrarian\"."
+],
+"tip": "Nihil = nothing.",
+"img": null,
+"src": "HC 2024 Q44"
+},
+{
+"id": "hc24_045",
+"t": "en_usage",
+"lv": 2,
+"q": "Which word is in plural form?",
+"o": [
+"criteria",
+"alumnus",
+"analysis",
+"stratum"
+],
+"a": 0,
+"ex": [
+"Correct. Criterion is singular; criteria is plural.",
+"Singular (plural: alumni).",
+"Singular (plural: analyses).",
+"Singular (plural: strata)."
+],
+"tip": "One criterion, many criteria.",
+"img": null,
+"src": "HC 2024 Q45"
+},
+{
+"id": "hc24_046",
+"t": "en_usage",
+"lv": 2,
+"q": "Match collective nouns: a. Bees b. Crows c. Eagles d. Fish with 1. Shoal 2. Swarm 3. Convocation 4. Murder",
+"o": [
+"a-2, b-1, c-3, d-4",
+"a-2, b-4, c-3, d-1",
+"a-3, b-1, c-4, d-2",
+"a-1, b-2, c-3, d-4"
+],
+"a": 1,
+"ex": [
+"Crows are not a shoal.",
+"Correct. A swarm of bees, a murder of crows, a convocation of eagles, a shoal of fish.",
+"Bees are a swarm.",
+"Bees are not a shoal."
+],
+"tip": "A murder of crows sounds spooky.",
+"img": null,
+"src": "HC 2024 Q46"
+},
+{
+"id": "hc24_047",
+"t": "en_sentence",
+"lv": 2,
+"q": "Arrange into a paragraph: 1. As a metaphor for the legend, the land formed by the axe was destroyed by it. 2. It did not rise up again. 3. That is, the water reclaimed the land that had risen from it. 4. The last flood 150 years ago submerged our land forever. 5. This was taught to me by my father, who learnt it from his father.",
+"o": [
+"1, 5, 4, 3, 2",
+"5, 2, 4, 3, 1",
+"2, 4, 3, 1, 5",
+"4, 2, 1, 3, 5"
+],
+"a": 3,
+"ex": [
+"Cannot start with a metaphor.",
+"\"It did not rise\" needs a subject before it.",
+"\"It\" has nothing to refer to.",
+"Correct. The flood (4), it did not rise (2), metaphor (1), \"that is\" explains (3), taught by father (5)."
+],
+"tip": "\"That is\" explains the sentence just before it.",
+"img": null,
+"src": "HC 2024 Q47"
+},
+{
+"id": "hc24_048",
+"t": "en_legal",
+"lv": 2,
+"q": "In \"save as otherwise prescribed\", \"save\" means:",
+"o": [
+"except",
+"excuse",
+"expose",
+"extract"
+],
+"a": 0,
+"ex": [
+"Excuse means to forgive.",
+"Expose means to uncover.",
+"Extract means to take out.",
+"Extract means to take out."
+],
+"tip": "Save = except.",
+"img": null,
+"src": "HC 2024 Q48"
+},
+{
+"id": "hc24_049",
+"t": "en_legal",
+"lv": 2,
+"q": "Steps a reasonable person or business is expected to take to avoid harm:",
+"o": [
+"intrinsic obligation",
+"deep discretion",
+"due diligence",
+"infinite care"
+],
+"a": 2,
+"ex": [
+"Intrinsic obligation is not a legal term.",
+"Deep discretion is not the term.",
+"Correct. Due diligence = reasonable care before acting.",
+"Infinite care is not the legal term."
+],
+"tip": "Due = proper care.",
+"img": null,
+"src": "HC 2024 Q49"
+},
+{
+"id": "hc24_050",
+"t": "en_legal",
+"lv": 2,
+"q": "The phrase meaning \"let the buyer beware\":",
+"o": [
+"quid pro quo",
+"caveat emptor",
+"pari passu",
+"quo vadis"
+],
+"a": 1,
+"ex": [
+"Quid pro quo = something for something.",
+"Correct. Caveat (beware) emptor (buyer).",
+"Pari passu = on equal footing.",
+"Quo vadis = where are you going?"
+],
+"tip": "Emptor = buyer.",
+"img": null,
+"src": "HC 2024 Q50",
+"rep": 3
+},
+{
+"id": "hc24_051",
+"t": "en_grammar",
+"lv": 2,
+"q": "How ___ did you work there?",
+"o": [
+"far",
+"far away",
+"long",
+"far along"
+],
+"a": 2,
+"ex": [
+"\"How far\" asks distance.",
+"\"Far away\" tells place, not time.",
+"Correct. \"How long\" asks about time.",
+"\"Far along\" means well advanced."
+],
+"tip": "Time = how long; distance = how far.",
+"img": null,
+"src": "HC 2024 Q51"
+},
+{
+"id": "hc24_052",
+"t": "en_usage",
+"lv": 2,
+"q": "A correct and truthful reply to \"How often do you visit your home town?\" from someone who visits now and then:",
+"o": [
+"Only once as often.",
+"Not as often.",
+"Ever so often.",
+"Every so often."
+],
+"a": 3,
+"ex": [
+"\"Only once as often\" is not correct English.",
+"\"Not as often\" is incomplete.",
+"\"Ever so often\" means very often.",
+"Correct. \"Every so often\" = now and then."
+],
+"tip": "Every so often = sometimes.",
+"img": null,
+"src": "HC 2024 Q52"
+},
+{
+"id": "hc24_053",
+"t": "en_rare",
+"lv": 2,
+"q": "The intense fear of the number 13 is:",
+"o": [
+"Cleithrophobia",
+"Claustrophobia",
+"Triskaidekaphobia",
+"Alaktrophobia"
+],
+"a": 2,
+"ex": [
+"Fear of being locked in.",
+"Fear of closed spaces.",
+"Correct. Tris-kai-deka = 3 and 10 = 13.",
+"Fear of chickens (alektorophobia)."
+],
+"tip": "Triskaideka = thirteen.",
+"img": null,
+"src": "HC 2024 Q53",
+"rep": 3
+},
+{
+"id": "hc24_054",
+"t": "en_spell",
+"lv": 2,
+"q": "Pick the correctly spelt word:",
+"o": [
+"valueble",
+"embarrassment",
+"permiable",
+"canatankerous"
+],
+"a": 1,
+"ex": [
+"Should be valuable.",
+"Correct. Asked again: double r and double s.",
+"Should be permeable.",
+"Should be cantankerous."
+],
+"tip": "Embarrassment: asked in 2020, 2022 and 2024!",
+"img": null,
+"src": "HC 2024 Q54",
+"rep": 3
+},
+{
+"id": "hc24_055",
+"t": "en_grammar",
+"lv": 2,
+"q": "Those piles on the floor are newspapers ___ last year.",
+"o": [
+"of",
+"for",
+"from",
+"during"
+],
+"a": 2,
+"ex": [
+"\"Newspapers of last year\" is not natural.",
+"\"Newspapers for last year\" is wrong.",
+"Correct. Newspapers from last year.",
+"\"During last year\" does not fit here."
+],
+"tip": "From = where or when something comes from.",
+"img": null,
+"src": "HC 2024 Q55"
+},
+{
+"id": "hc24_056",
+"t": "en_sentence",
+"lv": 2,
+"q": "Arrange the words: 1 corner 2 LED 3 shapely 4 a 5 cast 6 an 7 wall 8 in 9 shadows 10 on 11 bulb 12 the",
+"o": [
+"12, 2, 11, 10, 4, 7, 5, 3, 9, 8, 6, 1",
+"6, 2, 11, 8, 4, 1, 5, 3, 9, 10, 12, 7",
+"12, 3, 9, 5, 4, 1, 10, 7, 6, 2, 8, 11",
+"4, 2, 11, 5, 3, 9, 10, 12, 1, 8, 6, 7"
+],
+"a": 1,
+"ex": [
+"Does not make sense.",
+"Correct. An LED bulb in a corner cast shapely shadows on the wall.",
+"Does not make sense.",
+"\"a LED\" is wrong; it must be \"an LED\"."
+],
+"tip": "\"An\" before vowel sound: an LED.",
+"img": null,
+"src": "HC 2024 Q56"
+},
+{
+"id": "hc24_057",
+"t": "en_idiom",
+"lv": 2,
+"q": "Replace \"appear\" with a phrasal verb: The audience waited for more than an hour, but the speaker did not appear.",
+"o": [
+"turn out",
+"turn down",
+"turn up",
+"turn over"
+],
+"a": 2,
+"ex": [
+"Turn out = result in.",
+"Turn down = refuse.",
+"Correct. Turn up = arrive, appear.",
+"Turn over = flip."
+],
+"tip": "Turn up = show up.",
+"img": null,
+"src": "HC 2024 Q57"
+},
+{
+"id": "hc24_058",
+"t": "en_grammar",
+"lv": 2,
+"q": "Indirect speech: \"You're right. There is a mistake.\"",
+"o": [
+"He agreed with me that there is a mistake.",
+"He agreed with me that there was a mistake.",
+"He agreed with me that there has been a mistake.",
+"He agreed with me that there had been a mistake."
+],
+"a": 1,
+"ex": [
+"Present should change to past.",
+"Correct. \"Is\" becomes \"was\".",
+"Present perfect is the wrong tense here.",
+"Past perfect goes too far back."
+],
+"tip": "Is becomes was.",
+"img": null,
+"src": "HC 2024 Q58"
+},
+{
+"id": "hc24_059",
+"t": "en_grammar",
+"lv": 2,
+"q": "Passive voice: They are building a new bridge across the narrow part of the lake.",
+"o": [
+"A new bridge is being built across the narrow part of the lake.",
+"A new bridge is being build across ...",
+"A new bridge is built across ...",
+"A new bridge is building across ..."
+],
+"a": 0,
+"ex": [
+"Correct. Continuous passive: is being + past participle.",
+"\"Build\" should be \"built\".",
+"This loses the continuous sense.",
+"\"Is building\" is active, not passive."
+],
+"tip": "Are building becomes is being built.",
+"img": null,
+"src": "HC 2024 Q59"
+},
+{
+"id": "hc24_060",
+"t": "en_spell",
+"lv": 2,
+"q": "Pick the wrongly spelt word:",
+"o": [
+"impervious",
+"imperical",
+"impressionable",
+"impresario"
+],
+"a": 1,
+"ex": [
+"Correct spelling.",
+"Correct. It should be \"empirical\".",
+"Correct spelling.",
+"Correct spelling."
+],
+"tip": "Empirical starts with E.",
+"img": null,
+"src": "HC 2024 Q60"
+},
+{
+"id": "hc24_061",
+"t": "en_sentence",
+"lv": 2,
+"q": "Find the error: \"I am very obliged to you / for helping me like this\", / said my friend indignantly. / No error",
+"o": [
+"Part A",
+"Part B",
+"Part C",
+"No error"
+],
+"a": 2,
+"ex": [
+"\"Very obliged\" is fine (it means very thankful).",
+"\"For helping me like this\" is fine.",
+"Correct. \"Indignantly\" means angrily; it does not fit with thanks. Use \"gratefully\".",
+"There is an error."
+],
+"tip": "Check if the words match the feeling.",
+"img": null,
+"src": "HC 2024 Q61"
+},
+{
+"id": "hc24_062",
+"t": "en_grammar",
+"lv": 2,
+"q": "Had I known, ___.",
+"o": [
+"I had never have gone",
+"I may never have gone",
+"I would never have gone",
+"I had never had gone"
+],
+"a": 2,
+"ex": [
+"\"Had never have\" is wrong grammar.",
+"\"May\" does not fit this conditional.",
+"Correct. Third conditional: would have + past participle.",
+"\"Had never had gone\" is wrong grammar."
+],
+"tip": "Had I known ... I would have ...",
+"img": null,
+"src": "HC 2024 Q62"
+},
+{
+"id": "hc24_063",
+"t": "en_grammar",
+"lv": 2,
+"q": "She regretted ___ us about the money.",
+"o": [
+"having told",
+"to be telling",
+"being telling",
+"having telling"
+],
+"a": 0,
+"ex": [
+"Correct. Regret + having done = sorry about a past action.",
+"\"To be telling\" is wrong after regret here.",
+"\"Being telling\" is not correct English.",
+"\"Having telling\" is not correct English."
+],
+"tip": "Regret having done.",
+"img": null,
+"src": "HC 2024 Q63"
+},
+{
+"id": "hc24_064",
+"t": "en_grammar",
+"lv": 2,
+"q": "Which sentence is correctly punctuated?",
+"o": [
+"He said; \"Why did you do that, when I'd told you not to?\"",
+"He said, \"Why did you do that, when I'd told you not to?\"",
+"He said: \"Why did you do that; when I'd told you not to?\"",
+"He said, \"Why did you do that; when I'd told you not to?\""
+],
+"a": 1,
+"ex": [
+"Do not use a semicolon before speech.",
+"Correct. Comma before the quote, question mark inside it.",
+"The semicolon in the middle is wrong.",
+"The semicolon in the middle is wrong."
+],
+"tip": "Comma before speech.",
+"img": null,
+"src": "HC 2024 Q64"
+},
+{
+"id": "hc24_065",
+"t": "en_grammar",
+"lv": 2,
+"q": "Which is a compound sentence?",
+"o": [
+"Shane said that he wanted to be a teacher.",
+"She is a student who has great ability.",
+"His absence is due to illness.",
+"He walked fast, nevertheless he missed the train."
+],
+"a": 3,
+"ex": [
+"Complex sentence (a \"that\" clause).",
+"Complex sentence (a \"who\" clause).",
+"Simple sentence.",
+"Correct. Two main clauses joined."
+],
+"tip": "Compound = two full sentences joined.",
+"img": null,
+"src": "HC 2024 Q65"
+},
+{
+"id": "hc24_066",
+"t": "en_grammar",
+"lv": 2,
+"q": "It is good for health ___.",
+"o": [
+"doing exercise daily",
+"exercising daily",
+"to do exercise daily",
+"to do exercising daily"
+],
+"a": 2,
+"ex": [
+"\"It is good ... doing\" is wrong.",
+"\"It is good ... exercising\" is wrong after \"it is good\".",
+"Correct. \"It is good to do ...\" (infinitive).",
+"\"To do exercising\" is not correct English."
+],
+"tip": "It is good to ...",
+"img": null,
+"src": "HC 2024 Q66"
+},
+{
+"id": "hc24_067",
+"t": "en_grammar",
+"lv": 2,
+"q": "The students looked at ___ when the teacher asked them a question.",
+"o": [
+"one another",
+"each other",
+"ourselves",
+"themselves"
+],
+"a": 0,
+"ex": [
+"Correct. \"One another\" is used for more than two people.",
+"\"Each other\" is for two people.",
+"\"Ourselves\" is first person; the students are \"they\".",
+"Means each looked at himself or herself."
+],
+"tip": "Two = each other; many = one another.",
+"img": null,
+"src": "HC 2024 Q67"
+},
+{
+"id": "hc24_068",
+"t": "en_sentence",
+"lv": 2,
+"q": "Find the error: Bicycle Thieves / is one of the best movie / I have watched in Italian. / No error",
+"o": [
+"Part A",
+"Part B",
+"Part C",
+"No error"
+],
+"a": 1,
+"ex": [
+"\"Bicycle Thieves\" (the film title) is fine.",
+"Correct. \"One of the best\" takes a plural: movies.",
+"\"I have watched in Italian\" is fine.",
+"There is an error."
+],
+"tip": "One of the + plural noun.",
+"img": null,
+"src": "HC 2024 Q68"
+},
+{
+"id": "hc24_069",
+"t": "en_rare",
+"lv": 2,
+"q": "The word meaning \"made up of both good and evil\":",
+"o": [
+"Nemophilist",
+"Agathokakological",
+"Solivagant",
+"Novaturient"
+],
+"a": 1,
+"ex": [
+"One who loves forests.",
+"Correct. Agatho (good) + kako (bad).",
+"One who wanders alone.",
+"Wanting change."
+],
+"tip": "Agatha = good; kaka = bad.",
+"img": null,
+"src": "HC 2024 Q69"
+},
+{
+"id": "hc24_070",
+"t": "en_grammar",
+"lv": 2,
+"q": "Which is a negative sentence?",
+"o": [
+"Everybody hates a dishonest man.",
+"No one is without faults.",
+"I care very little about what you say.",
+"I have spilt my coffee."
+],
+"a": 1,
+"ex": [
+"This is an affirmative sentence.",
+"Correct. \"No one\" makes it negative.",
+"Affirmative in form.",
+"This is an affirmative sentence."
+],
+"tip": "No, not, never, none = negative.",
+"img": null,
+"src": "HC 2024 Q70"
+},
+{
+"id": "hc24_071",
+"t": "en_vocab",
+"lv": 2,
+"q": "Antonym of \"proscribe\":",
+"o": [
+"Embargo",
+"Censure",
+"Interdict",
+"Permit"
+],
+"a": 3,
+"ex": [
+"Synonym (ban).",
+"Censure means strong criticism, not the opposite.",
+"Synonym (forbid).",
+"Correct. Proscribe = forbid; permit = allow."
+],
+"tip": "Proscribe = ban; prescribe = advise.",
+"img": null,
+"src": "HC 2024 Q71"
+},
+{
+"id": "hc24_072",
+"t": "en_oneword",
+"lv": 2,
+"q": "One word for \"clean and safe to drink\":",
+"o": [
+"porcelaneous",
+"portunus",
+"portable",
+"potable"
+],
+"a": 3,
+"ex": [
+"Like porcelain.",
+"Not a common word.",
+"Easy to carry.",
+"Correct. Potable water = drinking water."
+],
+"tip": "Potable sounds like \"pot\": drink.",
+"img": null,
+"src": "HC 2024 Q72"
+},
+{
+"id": "hc24_073",
+"t": "en_usage",
+"lv": 2,
+"q": "The feminine of \"Marquis\":",
+"o": [
+"Mistress",
+"Marchioness",
+"Marquistress",
+"Lady Marquis"
+],
+"a": 1,
+"ex": [
+"Feminine of master.",
+"Correct. Marquis/Marquess and Marchioness.",
+"\"Marquistress\" is not a word.",
+"\"Lady Marquis\" is not used."
+],
+"tip": "Marchioness marches with the Marquis.",
+"img": null,
+"src": "HC 2024 Q73"
+},
+{
+"id": "hc24_074",
+"t": "en_grammar",
+"lv": 2,
+"q": "Which question gets the answer \"I mean the shop round the corner\"?",
+"o": [
+"Which shop do you mean?",
+"Where is the shop you mean?",
+"Is this the shop you mean?",
+"What you mean round the corner?"
+],
+"a": 0,
+"ex": [
+"Correct. \"Which\" asks to pick one.",
+"Would get \"It is round the corner\".",
+"Would get yes or no.",
+"Not grammatical."
+],
+"tip": "Which ... ? asks to choose.",
+"img": null,
+"src": "HC 2024 Q74"
+},
+{
+"id": "hc24_075",
+"t": "en_oneword",
+"lv": 2,
+"q": "A polyglot is:",
+"o": [
+"a man with two wives",
+"a person who speaks many languages",
+"a person good at arithmetic",
+"a person who drives many vehicles"
+],
+"a": 1,
+"ex": [
+"That is a bigamist.",
+"Correct. Poly (many) + glot (tongue).",
+"A person good at arithmetic is a mathematician.",
+"There is no word polyglot for drivers."
+],
+"tip": "Glot = tongue (language).",
+"img": null,
+"src": "HC 2024 Q75"
+},
+{
+"id": "hc24_076",
+"t": "en_grammar",
+"lv": 2,
+"q": "Change to positive degree: Kovalam is more beautiful than any other beach I have seen.",
+"o": [
+"Kovalam is more beautiful than all other beaches I have seen.",
+"Kovalam is the most beautiful beach I have seen.",
+"Kovalam is beautiful than any other beach I have seen.",
+"No other beach I have seen is so beautiful as Kovalam."
+],
+"a": 3,
+"ex": [
+"Still comparative.",
+"This is the superlative degree.",
+"Wrong grammar.",
+"Correct. Positive degree: no other ... so/as beautiful as."
+],
+"tip": "Positive = as ... as.",
+"img": null,
+"src": "HC 2024 Q76"
+},
+{
+"id": "hc24_077",
+"t": "en_grammar",
+"lv": 2,
+"q": "The verb phrase in \"The sand in the deserts of Arabia gets very hot in the sun\" is:",
+"o": [
+"The sand in the deserts",
+"In the deserts of Arabia",
+"Arabia gets very hot",
+"gets very hot in the sun"
+],
+"a": 3,
+"ex": [
+"This is the subject part.",
+"Prepositional phrase.",
+"Mixes subject and verb.",
+"Correct. The predicate (verb phrase)."
+],
+"tip": "Find the verb \"gets\".",
+"img": null,
+"src": "HC 2024 Q77"
+},
+{
+"id": "hc24_078",
+"t": "en_grammar",
+"lv": 2,
+"q": "Change to assertive: Would that he were alive!",
+"o": [
+"He were alive.",
+"He was alive.",
+"I wish he were alive.",
+"I wish he was alive."
+],
+"a": 2,
+"ex": [
+"Not a sentence.",
+"Changes the meaning.",
+"Correct. A wish uses \"were\".",
+"\"Was\" is not correct in formal wishes."
+],
+"tip": "Would that = I wish.",
+"img": null,
+"src": "HC 2024 Q78"
+},
+{
+"id": "hc24_079",
+"t": "en_grammar",
+"lv": 2,
+"q": "Which is grammatically correct?",
+"o": [
+"I was born about 3 am on Tuesday, 11 May 1982.",
+"I was born about 3 am on 11 May 1982 Tuesday.",
+"I was born on Tuesday, 11 May 1982 about 3 am.",
+"I was born on 11 May 1982, Tuesday about 3 am."
+],
+"a": 0,
+"ex": [
+"Correct. Time, then day, then date.",
+"Day should come before the date.",
+"Time should come first.",
+"Wrong order of day and time."
+],
+"tip": "Small to big: time, day, date.",
+"img": null,
+"src": "HC 2024 Q79"
+},
+{
+"id": "hc24_080",
+"t": "en_grammar",
+"lv": 2,
+"q": "The auxiliary verb in \"He dare not come here when I am here\" is:",
+"o": [
+"dare",
+"am",
+"when",
+"come"
+],
+"a": 0,
+"ex": [
+"Correct. \"Dare not\" works as a modal auxiliary.",
+"\"Am\" is the main verb of the second clause.",
+"A conjunction.",
+"The main verb."
+],
+"tip": "Dare not = modal.",
+"img": null,
+"src": "HC 2024 Q80"
+},
+{
+"id": "hc24_081",
+"t": "en_idiom",
+"lv": 2,
+"q": "The new water treatment plant is a ___ between the townspeople and the authorities.",
+"o": [
+"boon from heaven",
+"bone of contention",
+"storm in a teacup",
+"bolt from the blue"
+],
+"a": 1,
+"ex": [
+"Does not fit \"between\".",
+"Correct. A subject of dispute.",
+"A small matter made big.",
+"A sudden shock."
+],
+"tip": "Two dogs fight over a bone.",
+"img": null,
+"src": "HC 2024 Q81"
+},
+{
+"id": "hc24_082",
+"t": "en_rare",
+"lv": 2,
+"q": "Meaning of \"defenestration\":",
+"o": [
+"rising to power against odds",
+"an attack deep into enemy land",
+"removal from a position of authority",
+"destroying a fenced space"
+],
+"a": 2,
+"ex": [
+"Rising to power against odds is not defenestration.",
+"An attack deep into enemy land is an incursion.",
+"Correct (official key). Literally throwing out of a window; used for sudden removal from power.",
+"Destroying a fenced space is not the meaning."
+],
+"tip": "Fenestra = window.",
+"img": null,
+"src": "HC 2024 Q82"
+},
+{
+"id": "hc24_083",
+"t": "en_usage",
+"lv": 2,
+"q": "Collective noun: We saw a group of kangaroos moving across the river bed.",
+"o": [
+"mob of",
+"skulk of",
+"muster of",
+"pack of"
+],
+"a": 0,
+"ex": [
+"Correct. A mob of kangaroos.",
+"A skulk of foxes.",
+"A muster of peacocks.",
+"A pack of wolves."
+],
+"tip": "Kangaroos move in a mob.",
+"img": null,
+"src": "HC 2024 Q83"
+},
+{
+"id": "hc24_084",
+"t": "en_usage",
+"lv": 2,
+"q": "\"Oh dear. Can't they come to the party this time too?\" \"Oh dear\" suggests:",
+"o": [
+"affection",
+"reflection",
+"irritation",
+"regret"
+],
+"a": 3,
+"ex": [
+"Affection is a warm, loving feeling.",
+"Reflection means deep thought.",
+"Irritation would sound like \"Oh no, not again!\"",
+"Correct (official key). A sad, sorry feeling."
+],
+"tip": "Oh dear = sadness.",
+"img": null,
+"src": "HC 2024 Q84"
+},
+{
+"id": "hc24_085",
+"t": "en_usage",
+"lv": 2,
+"q": "A homophone of \"sauce\" is:",
+"o": [
+"sours",
+"source",
+"saugh",
+"socks"
+],
+"a": 1,
+"ex": [
+"Different sound.",
+"Correct. Sauce and source sound alike (British English).",
+"Different word.",
+"Different sound."
+],
+"tip": "Homophone = same sound.",
+"img": null,
+"src": "HC 2024 Q85"
+},
+{
+"id": "hc24_087",
+"t": "en_oneword",
+"lv": 2,
+"q": "One word for \"at irregular intervals of time\":",
+"o": [
+"often",
+"frequently",
+"recurrently",
+"sporadically"
+],
+"a": 3,
+"ex": [
+"Often = many times.",
+"Frequently = often.",
+"Recurrently = again and again.",
+"Correct. Sporadic = now and then, irregular."
+],
+"tip": "Sporadic = scattered.",
+"img": null,
+"src": "HC 2024 Q87"
+},
+{
+"id": "hc24_088",
+"t": "en_rare",
+"lv": 2,
+"q": "\"Phonomania\" refers to:",
+"o": [
+"an obsession with killing",
+"a craze for technology",
+"an obsession with icons",
+"a craze for photography"
+],
+"a": 0,
+"ex": [
+"Correct. Phonos (Greek) = murder.",
+"A craze for technology is technomania.",
+"An obsession with icons is iconomania.",
+"A craze for photography is not phonomania."
+],
+"tip": "Phonos = murder, not phone.",
+"img": null,
+"src": "HC 2024 Q88"
+},
+{
+"id": "hc24_089",
+"t": "en_usage",
+"lv": 2,
+"q": "The polite reply when asked for more coffee and the pot is empty:",
+"o": [
+"Would you wait while I brew you some more?",
+"There's no more coffee in the pot, I'm afraid.",
+"Well, you've had two cups already, I think.",
+"That's all there is, I'm afraid."
+],
+"a": 0,
+"ex": [
+"Correct. It offers help.",
+"True but not helpful.",
+"This sounds rude.",
+"True but not helpful or warm."
+],
+"tip": "Polite = offer help.",
+"img": null,
+"src": "HC 2024 Q89"
+},
+{
+"id": "hc24_090",
+"t": "en_vocab",
+"lv": 2,
+"q": "A synonym of \"prudence\":",
+"o": [
+"ingenuous",
+"nonchalance",
+"shrewdness",
+"obtuse"
+],
+"a": 2,
+"ex": [
+"Ingenuous = innocent.",
+"Nonchalance = casual unconcern.",
+"Correct. Prudence = careful good sense.",
+"Obtuse = slow to understand."
+],
+"tip": "Prudent = wise and careful.",
+"img": null,
+"src": "HC 2024 Q90"
+},
+{
+"id": "hc24_091",
+"t": "ma_arith",
+"lv": 2,
+"q": "If 9 to the power 48 is divided by 728, the remainder is:",
+"o": [
+"0",
+"1",
+"727",
+"726"
+],
+"a": 1,
+"ex": [
+"Not divisible.",
+"Correct. 9 cubed = 729 = 728 + 1, so 9 to the power 48 = (9 cubed) to the power 16, leaving remainder 1.",
+"727 would mean 9 to the power 48 is 1 less than a multiple; it is 1 more.",
+"726 is not the remainder."
+],
+"tip": "Look for a power close to the divisor.",
+"img": null,
+"src": "HC 2024 Q91"
+},
+{
+"id": "hc24_092",
+"t": "ma_arith",
+"lv": 2,
+"q": "If 4m + 9n is a multiple of 11, which is also a multiple of 11?",
+"o": [
+"2m + 3n",
+"2m + 5n",
+"3m + 4n",
+"m + n + 11"
+],
+"a": 2,
+"ex": [
+"2m + 3n is not always a multiple of 11.",
+"2m + 5n is not always a multiple of 11.",
+"Correct. 9 x (4m + 9n) = 36m + 81n, which leaves 3m + 4n after removing multiples of 11.",
+"m + n + 11 is not always a multiple of 11."
+],
+"tip": "Multiply 4m + 9n by a small number and remove multiples of 11.",
+"img": null,
+"src": "HC 2024 Q92"
+},
+{
+"id": "hc24_094",
+"t": "ma_arith",
+"lv": 2,
+"q": "72% passed Geography, 48% passed History, 22% passed neither. 3,360 passed both. Total candidates?",
+"o": [
+"6,200",
+"8,000",
+"7,200",
+"7,600"
+],
+"a": 1,
+"ex": [
+"6,200 does not fit 42% = 3,360.",
+"Correct. Passed at least one = 78%. Both = 72 + 48 - 78 = 42%. 3,360 / 0.42 = 8,000.",
+"7,200 x 42% = 3,024, not 3,360.",
+"7,600 x 42% = 3,192, not 3,360."
+],
+"tip": "Both = A + B - (A or B).",
+"img": null,
+"src": "HC 2024 Q94"
+},
+{
+"id": "hc24_095",
+"t": "ma_reason",
+"lv": 2,
+"q": "Find the wrong number: 9, 22, 52, 116, 244, 516",
+"o": [
+"22",
+"52",
+"116",
+"244"
+],
+"a": 3,
+"ex": [
+"22 = 9 x 2 + 4: fits.",
+"52 = 22 x 2 + 8: fits.",
+"116 = 52 x 2 + 12: fits.",
+"Correct. Rule x2 + 4, +8, +12, +16, +20: 116 x 2 + 16 = 248, not 244."
+],
+"tip": "Double, then add 4 more each time.",
+"img": null,
+"src": "HC 2024 Q95"
+},
+{
+"id": "hc24_096",
+"t": "ma_arith",
+"lv": 2,
+"q": "A diamond worth Rs 2,50,000 breaks into 4 pieces in weight ratio 1:2:3:4. Value varies as the square of weight. Loss in value?",
+"o": [
+"1,75,000",
+"1,05,000",
+"1,25,000",
+"1,35,000"
+],
+"a": 0,
+"ex": [
+"Correct. Whole = 10 squared = 100 parts. Pieces = 1 + 4 + 9 + 16 = 30 parts. Loss = 70% of 2,50,000.",
+"1,05,000 is the value of the pieces plus wrong maths.",
+"1,25,000 would be half the value.",
+"1,35,000 does not fit 70% loss."
+],
+"tip": "Square each part.",
+"img": null,
+"src": "HC 2024 Q96"
+},
+{
+"id": "hc24_097",
+"t": "ma_reason",
+"lv": 2,
+"q": "If RAILWAY is coded VDMOADC, then AIRLINE is:",
+"o": [
+"ELOVMIQ",
+"DMVOMYJ",
+"ELVOMQI",
+"DMVOMXI"
+],
+"a": 2,
+"ex": [
+"ELOVMIQ has the right letters in the wrong order.",
+"DMVOMYJ uses +3 first, not +4.",
+"Correct. Add 4, 3, 4, 3, 4, 3, 4 to each letter: A to E, I to L, R to V ...",
+"DMVOMXI uses the wrong shifts."
+],
+"tip": "Alternate +4 and +3.",
+"img": null,
+"src": "HC 2024 Q97"
+},
+{
+"id": "hc24_098",
+"t": "ma_arith",
+"lv": 2,
+"q": "If p : q = r : s, s = 4p squared and 2qr = 64, find 2p + 3s.",
+"o": [
+"48",
+"36",
+"50",
+"52"
+],
+"a": 3,
+"ex": [
+"48 forgets the 2p part (3s alone is 48).",
+"36 does not fit p = 2, s = 16.",
+"50 does not fit p = 2, s = 16.",
+"Correct. ps = qr = 32, so 4p cubed = 32, p = 2, s = 16, 2p + 3s = 52."
+],
+"tip": "Product of extremes = product of means.",
+"img": null,
+"src": "HC 2024 Q98"
+},
+{
+"id": "hc24_099",
+"t": "ma_arith",
+"lv": 2,
+"q": "n2 is 5 more than n1; n4 is 11 more than n3; n1 is 23 less than n4; average of the four is 22. Find n1.",
+"o": [
+"16",
+"24",
+"17",
+"12"
+],
+"a": 3,
+"ex": [
+"16 gives a total of 104, not 88.",
+"24 gives a total of 136.",
+"17 gives a total of 108.",
+"Correct. n2 = x + 5, n4 = x + 23, n3 = x + 12, so 4x + 40 = 88 and x = 12."
+],
+"tip": "Write all in terms of n1.",
+"img": null,
+"src": "HC 2024 Q99"
+},
+{
+"id": "hc24_100",
+"t": "ma_arith",
+"lv": 2,
+"q": "Money split among X people gives each Rs 256. If two people get Rs 352 each and the rest split equally, each gets at most Rs 240. The maximum X is:",
+"o": [
+"20",
+"18",
+"14",
+"24"
+],
+"a": 2,
+"ex": [
+"With 20 people each other gets about 247, more than 240.",
+"With 18 people each other gets about 244, more than 240.",
+"Correct. (256X - 704)/(X - 2) is at most 240, so 16X is at most 224, X at most 14.",
+"With 24 people each other gets about 247."
+],
+"tip": "Set up the inequality.",
+"img": null,
+"src": "HC 2024 Q100"
+}
+]
+}

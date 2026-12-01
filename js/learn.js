@@ -442,7 +442,7 @@ function questFinish(){closeModal(true);let skipped=0;
 function makePlan(){const tk=todayKey();if(D.plan&&D.plan.day===tk)return D.plan;
   const phone=isPhone();const steps=[];const ni=nextLessonIdx();
   if(phone){
-    steps.push({kind:'daily',label:'Daily 10 quiz',why:'10 fresh exam questions, every option explained.',act:"startDaily()",match:['quiz:daily']});
+    steps.push(hcMode()?{kind:'daily',label:'High Court round (20)',why:'9 English, 8 GK and 3 Maths, the same mix as the exam.',act:"startDaily()",match:['quiz:daily']}:{kind:'daily',label:'Daily 10 quiz',why:'10 fresh exam questions, every option explained.',act:"startDaily()",match:['quiz:daily']});
     const due=dueCount();if(due>=3)steps.push({kind:'review',label:`Review ${due} cards`,why:'These are questions you missed before. Fixing them now makes them stick.',act:"startReview()",match:['quiz:review']});
     else{const ch=nextChapter();if(ch)steps.push({kind:'story',label:`Read: ${ch.title}`,why:'A short story chapter with exam facts inside.',act:`openChapter('${ch.id}')`,match:['quiz:chapter']})}
     steps.push({kind:'fun',label:'Topic quiz on your weakest topic',why:`Your weakest topic is ${GKX.topics[weakestTopic()].name}.`,act:`startTopicQuiz('${weakestTopic()}')`,match:['quiz:topic']});
@@ -451,7 +451,7 @@ function makePlan(){const tk=todayKey();if(D.plan&&D.plan.day===tk)return D.plan
     const wf=weakestFinger(),sk=slowKeys();const recentL=D.sessions.slice(-2).filter(s=>s.type==='lesson').length===2;
     if(!recentL||!wf)steps.push({kind:'lesson',label:`Lesson: ${LESSONS[ni].title}`,why:'Your next step on the journey.',act:`startLesson(${ni})`,match:['lesson']});
     else steps.push({kind:'finger',label:`Finger drill: ${FNAME[wf.f]}`,why:`This finger has ${wf.x.acc}% accuracy. A short drill helps most.`,act:`startFingerDrill('${wf.f}')`,match:['practice:finger']});
-    const boosters=[{label:'⚡ Beat Yesterday sprint',act:'startSprint()',match:['sprint']},{label:'🧠 Daily 10 GK quiz',act:'startDaily()',match:['quiz:daily']},{label:'🎮 A game',act:"go('games')",match:['game']}];
+    const boosters=[{label:'⚡ Beat Yesterday sprint',act:'startSprint()',match:['sprint']},{label:hcMode()?'⚖️ High Court round (20)':'🧠 Daily 10 GK quiz',act:'startDaily()',match:['quiz:daily']},{label:'🎮 A game',act:"go('games')",match:['game']}];
     if(currentLetterSet().length>=12)boosters.push({label:'🔥 Word Rush',act:'startWordRush()',match:['wordrush']});
     if(sk.length)boosters.push({label:`🐢 Slow keys: ${sk.map(x=>x.k.toUpperCase()).join(' ')}`,act:"startPractice('slow')",match:['practice:slow']});
     const b=boosters[Math.floor(Date.parse(tk)/864e5)%boosters.length];steps.push(Object.assign({kind:'booster',why:'Something different keeps it fun!'},b))}

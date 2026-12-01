@@ -1,5 +1,5 @@
 /* Service worker: works offline after the first visit, always tries the network first for app files so updates arrive. */
-const V='tj-v3.0.1';
+const V='tj-v3.1.0';
 const SHELL=['./','index.html','manifest.json','js/config.js','js/content.js','js/core.js','js/gk.js','js/learn.js','js/cloud.js','js/screens.js','icons/icon-192.png','icons/icon-512.png',
  'https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js','https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js','https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>Promise.all(SHELL.map(u=>c.add(u).catch(()=>{})))).then(()=>self.skipWaiting()))});

@@ -23,7 +23,23 @@ itself, explain the reason and suggestions first and wait for his OK before buil
 ```
 Then add `{"id":…,"title":…,"date":…,"file":"<id>.json","kind":…}` to `packs/index.json` → `packs`.
 
-Topics: history, kerala, polity, science, geography, culture, economy, misc (new topics may be added in a pack's `topics`).
+Topics (GK section): courts, newlaws, cyber, history, kerala, polity, science, geography, culture, economy, misc, currentaffairs.
+English section topics: en_grammar, en_legal, en_vocab, en_rare, en_idiom, en_oneword, en_spell, en_usage, en_sentence.
+Maths & Reasoning topics: ma_arith, ma_reason. (New topics may be added in a pack's `topics`, with `sec` = en / gk / ma.)
+
+## High Court mode (default since v3.1, 1 Dec 2026)
+- The learner now prepares mainly for **Kerala High Court Assistant** (Rec. 16/2026, 59 posts; exam date not announced).
+  Paper: 100 questions, 75 min, GK 40 + English 50 + Maths & Reasoning 10, minus 1/4 per wrong answer, shortlist line 40%.
+  Then a 60-min descriptive test (précis to 1/3 length, comprehension of a legal/social passage with 10 short answers, 2 of 3 short essays of 150 words).
+- Daily practice is rounds of 20 (9 English, 8 GK, 3 Maths). Daily packs must add **50 English, 50 GK, 15 Maths/Reasoning** questions.
+- Every question gets `src`: "HC style", "SSC style" or "PSC style" (or "HC 2024 Q12" for real past-paper questions).
+- English mix to follow (from the 2016-2024 HC papers): about 40% grammar rules (voice, narration, conditionals, gerunds, clauses, punctuation, kinds of sentences, articles, prepositions, tags),
+  20% legal & Latin words (bona fide, sub judice, caveat emptor, due diligence, abettor ...), 15% rare words/phobias/manias/-cide words, 10% idioms & phrasal verbs,
+  plus one-word substitutes, spellings, collective nouns, feminine forms, homophones, polite replies, error spotting, sentence order. Also use SSC (CGL/CHSL/MTS) and Kerala PSC degree-level English patterns.
+- GK mix: courts & judges (Kerala HC facts, landmark cases, judges' books), new laws (BNS/BNSS/BSA, DPDP, recent Acts), Constitution, Kerala history & renaissance, cyber & IT, current affairs (last 6-12 months), science, geography, history.
+- Maths: averages, percentages, profit and loss, SI/CI, time and work, pipes, ratio, number system/remainders, series, coding-decoding, blood relations, directions, seating, syllogisms.
+- Time-bound facts (a record, an office-holder, "as of 2024") must say the date in the question; past-paper questions whose answer has changed get `"paperOnly": true`.
+- Past papers live in `packs/paper-hc-<year>.json` with a `paper` block {title, year, mins, neg, order, note}.
 
 ## Content rules (important)
 - Learner: a graduate who cleared SSC; preparing for Kerala PSC (all levels) and SSC. **English only.**

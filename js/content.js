@@ -4,6 +4,9 @@
    Photos: Wikipedia article titles of places/things only (never people). */
 window.GK = {
 topics: {
+  courts:{name:'Courts & Judges',icon:'⚖️'},
+  newlaws:{name:'New Laws & Acts',icon:'📕'},
+  cyber:{name:'Computers & Cyber Law',icon:'💻'},
   history:{name:'Indian History',icon:'🏛️'},
   kerala:{name:'Kerala',icon:'🌴'},
   polity:{name:'Constitution & Polity',icon:'📜'},
@@ -11,7 +14,19 @@ topics: {
   geography:{name:'Geography',icon:'🌍'},
   culture:{name:'Art & Culture',icon:'🎭'},
   economy:{name:'Economy',icon:'💰'},
-  misc:{name:'Firsts, Books & Sports',icon:'🏅'}
+  misc:{name:'Firsts, Books & Sports',icon:'🏅'},
+  currentaffairs:{name:'Current Affairs',icon:'📰'},
+  en_grammar:{name:'Grammar rules',icon:'✏️',sec:'en'},
+  en_legal:{name:'Legal & Latin words',icon:'📑',sec:'en'},
+  en_vocab:{name:'Word meanings',icon:'🔤',sec:'en'},
+  en_rare:{name:'Rare words & phobias',icon:'🦉',sec:'en'},
+  en_idiom:{name:'Idioms & phrasal verbs',icon:'💬',sec:'en'},
+  en_oneword:{name:'One-word substitutes',icon:'☝️',sec:'en'},
+  en_spell:{name:'Spelling',icon:'🔡',sec:'en'},
+  en_usage:{name:'Usage & polite replies',icon:'🗣️',sec:'en'},
+  en_sentence:{name:'Errors & sentence order',icon:'🧩',sec:'en'},
+  ma_arith:{name:'Arithmetic',icon:'➗',sec:'ma'},
+  ma_reason:{name:'Reasoning',icon:'🔍',sec:'ma'}
 },
 
 series: [

@@ -19,6 +19,7 @@ const TYPE_OK=/^[A-Za-z0-9 .,'?]*$/;
   if(!c.id||!c.title||!Array.isArray(c.pages)||!c.pages.length)w('chapter needs id, title, pages');
   (c.pages||[]).forEach((p,i)=>{if(!TYPE_OK.test(p))w('page '+(i+1)+' has characters outside letters, digits and . , \' ?: '+JSON.stringify(p.replace(/[A-Za-z0-9 .,'?]/g,'')))});
   (c.qs||[]).forEach(id=>{if(!allIds.has(id))w('quiz id not found: '+id)});if(!c.card||!Array.isArray(c.card.facts))w('needs card {title,facts}')}));
+if(pk.paper){const ids=new Set((pk.questions||[]).map(q=>q.id));if(!Array.isArray(pk.paper.order)||!pk.paper.order.length)errs.push('paper needs order');else pk.paper.order.forEach(id=>{if(!ids.has(id))errs.push('paper order id not in pack: '+id)});if(!pk.paper.title)errs.push('paper needs title')}
 (pk.lines||[]).forEach(l=>{if(!TYPE_OK.test(l))errs.push('line has bad chars: '+l)});
 (pk.words||[]).forEach(w=>{if(!/^[a-z]+$/.test(w))errs.push('word must be lowercase letters: '+w)});
 if(!idx.packs.some(p=>process.argv[2].endsWith(p.file)))errs.push('pack file is not listed in packs/index.json');

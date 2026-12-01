@@ -35,6 +35,27 @@
    "date": "2026-11-01",
    "file": "ca-2026-10.json",
    "kind": "current"
+  },
+  {
+   "id": "paper-hc-2022",
+   "title": "High Court Assistant 2022 paper",
+   "date": "2026-12-01",
+   "file": "paper-hc-2022.json",
+   "kind": "paper"
+  },
+  {
+   "id": "paper-hc-2024",
+   "title": "High Court Assistant 2024 paper",
+   "date": "2026-12-01",
+   "file": "paper-hc-2024.json",
+   "kind": "paper"
+  },
+  {
+   "id": "hc-seed-2026-12-01",
+   "title": "High Court starter: English, Maths, Courts & Laws",
+   "date": "2026-12-01",
+   "file": "hc-seed-2026-12-01.json",
+   "kind": "weekly"
   }
  ]
 }

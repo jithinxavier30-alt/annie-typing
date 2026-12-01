@@ -1,6 +1,6 @@
 'use strict';
 /* ================= CORE: utilities, data, time, sound, UI helpers, keyboard, avatars ================= */
-const APP_VERSION='3.0', APP_DATE='29 Nov 2026';
+const APP_VERSION='3.1', APP_DATE='1 Dec 2026';
 const APP='AnnieTyping', STORE='annieTyping_v1', LOCKKEY='annieTyping_lock';
 const SITE='https://jithinxavier30-alt.github.io/annie-typing/';
 const $=s=>document.querySelector(s);
@@ -22,7 +22,7 @@ function defaultData(){return{
   app:APP,v:3,updatedAt:0,
   profile:{name:'',short:'',pinHash:null,salt:null,avatar:null,buddyName:'',pinSetAt:0},
   settings:{keyboard:'laptop',mode:'auto',sound:true,theme:'light',textSize:'m',reminderOn:true,reminderTime:'19:00',netTime:true,showKbSpeed:false},
-  prefs:{pace:'relaxed',goalMin:15,share:false,supporterEmail:'',helpPhone:'',ts:0},
+  prefs:{exam:'hc',pace:'relaxed',goalMin:15,share:false,supporterEmail:'',helpPhone:'',ts:0},
   lessons:{},sessions:[],badges:{},missReasons:{},bests:{},firstDay:null,remindedOn:null,seenAvatars:[],focusKeys:[],
   srs:{},daily:{},stories:{},cards:{},plan:null,rewards:{outfits:[],outfit:'',themes:['light','dark'],gifts:0},
   challenges:{},quest:null,packsSeen:[],questAsked:false,ideas:[]

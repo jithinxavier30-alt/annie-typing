@@ -1,0 +1,2309 @@
+{
+"id": "paper-hc-2022",
+"title": "High Court Assistant 2022 paper",
+"date": "2022-02-27",
+"kind": "paper",
+"paper": {
+"title": "High Court Assistant 2022 paper",
+"year": "2022",
+"mins": 75,
+"neg": 0.25,
+"order": [
+"hc22_001",
+"hc22_002",
+"hc22_003",
+"hc22_004",
+"hc22_005",
+"hc22_006",
+"hc22_007",
+"hc22_008",
+"hc22_009",
+"hc22_010",
+"hc22_011",
+"hc22_012",
+"hc22_013",
+"hc22_014",
+"hc22_015",
+"hc22_016",
+"hc22_017",
+"hc22_018",
+"hc22_019",
+"hc22_020",
+"hc22_021",
+"hc22_022",
+"hc22_023",
+"hc22_024",
+"hc22_025",
+"hc22_026",
+"hc22_027",
+"hc22_028",
+"hc22_029",
+"hc22_030",
+"hc22_031",
+"hc22_032",
+"hc22_033",
+"hc22_034",
+"hc22_035",
+"hc22_036",
+"hc22_037",
+"hc22_038",
+"hc22_039",
+"hc22_040",
+"hc22_041",
+"hc22_042",
+"hc22_043",
+"hc22_044",
+"hc22_045",
+"hc22_046",
+"hc22_047",
+"hc22_048",
+"hc22_049",
+"hc22_050",
+"hc22_051",
+"hc22_052",
+"hc22_053",
+"hc22_054",
+"hc22_055",
+"hc22_056",
+"hc22_057",
+"hc22_058",
+"hc22_059",
+"hc22_060",
+"hc22_061",
+"hc22_062",
+"hc22_063",
+"hc22_064",
+"hc22_065",
+"hc22_066",
+"hc22_067",
+"hc22_068",
+"hc22_069",
+"hc22_070",
+"hc22_071",
+"hc22_072",
+"hc22_073",
+"hc22_074",
+"hc22_075",
+"hc22_076",
+"hc22_078",
+"hc22_079",
+"hc22_080",
+"hc22_081",
+"hc22_082",
+"hc22_083",
+"hc22_084",
+"hc22_085",
+"hc22_086",
+"hc22_087",
+"hc22_088",
+"hc22_089",
+"hc22_090",
+"hc22_091",
+"hc22_092",
+"hc22_093",
+"hc22_094",
+"hc22_095",
+"hc22_096",
+"hc22_097",
+"hc22_098",
+"hc22_099",
+"hc22_100"
+],
+"note": "Held 27 Feb 2022. 99 questions (1 left out because its answer was unclear)."
+},
+"questions": [
+{
+"id": "hc22_001",
+"t": "science",
+"lv": 2,
+"q": "The animal with the most legs in the world, discovered in 2021, is:",
+"o": [
+"Illacme plenipes",
+"Polydesmida",
+"Julida",
+"Eumillipes persephone"
+],
+"a": 3,
+"ex": [
+"Illacme plenipes was the old record holder, with up to 750 legs.",
+"Polydesmida is a group (order) of flat-backed millipedes, not one animal.",
+"Julida is a group (order) of round, worm-like millipedes, not one animal.",
+"Correct. Found in Western Australia in 2021, it has 1,306 legs, the first animal with more than 1,000."
+],
+"tip": "Persephone was queen of the underworld; this millipede lives deep underground.",
+"img": null,
+"src": "HC 2022 Q1"
+},
+{
+"id": "hc22_002",
+"t": "courts",
+"lv": 2,
+"q": "India's first e-court (paperless court) was opened at the High Court of:",
+"o": [
+"Hyderabad",
+"Delhi",
+"Mumbai",
+"Bangalore"
+],
+"a": 0,
+"ex": [
+"Correct. It opened in July 2016 at the High Court at Hyderabad, then common for Telangana and Andhra Pradesh.",
+"Delhi High Court did not have the first e-court.",
+"The Bombay High Court sits in Mumbai; it was not the first e-court.",
+"Karnataka High Court sits in Bengaluru; it was not the first e-court."
+],
+"tip": "Hyderabad is a tech city, so it got the first paperless court.",
+"img": null,
+"src": "HC 2022 Q2"
+},
+{
+"id": "hc22_003",
+"t": "polity",
+"lv": 2,
+"q": "Who are on the Selection Committee that chooses the Lokpal? 1. President 2. Prime Minister 3. Speaker of Lok Sabha 4. Chairman of Rajya Sabha 5. Leader of Opposition in Lok Sabha 6. Chief Justice of India",
+"o": [
+"1, 2, 3 and 4 only",
+"2, 3, 5 and 6 only",
+"2, 5 and 6 only",
+"1, 2, 4 and 6 only"
+],
+"a": 1,
+"ex": [
+"The President appoints the Lokpal but does not sit on the selection committee.",
+"Correct. PM (chair), Lok Sabha Speaker, Leader of Opposition, CJI (or a judge he names) and an eminent jurist.",
+"This misses the Lok Sabha Speaker, who is a member.",
+"The President and the Rajya Sabha Chairman are not members."
+],
+"tip": "Lokpal panel = PM + Speaker + LoP + CJI + one jurist (5 people).",
+"img": null,
+"src": "HC 2022 Q3"
+},
+{
+"id": "hc22_004",
+"t": "kerala",
+"lv": 2,
+"q": "Which book was NOT written by Chattampi Swamikal?",
+"o": [
+"Pracheena Malayalam",
+"Jeeva Karunya Nirupanam",
+"Advaita Deepika",
+"Advaita Chinta Paddhati"
+],
+"a": 2,
+"ex": [
+"Pracheena Malayalam is by Chattampi Swamikal; it is about the old land system of Kerala.",
+"Jeeva Karunya Nirupanam is by Chattampi Swamikal; it teaches kindness to all living beings.",
+"Correct. Advaita Deepika was written by Sree Narayana Guru.",
+"Advaita Chinta Paddhati is by Chattampi Swamikal."
+],
+"tip": "Deepika = lamp; the Guru lit the lamp at Aruvippuram.",
+"img": null,
+"src": "HC 2022 Q4"
+},
+{
+"id": "hc22_005",
+"t": "kerala",
+"lv": 2,
+"q": "The only Keralite mentioned in Gandhiji's autobiography (My Experiments with Truth) is:",
+"o": [
+"Chettur Sankaran Nair",
+"Barrister G P Pillai",
+"Barrister A K Pillai",
+"V K Krishna Menon"
+],
+"a": 1,
+"ex": [
+"Chettur Sankaran Nair was the only Malayali Congress president (1897), but he is not in the book.",
+"Correct. G P Pillai met Gandhiji in Madras in 1896 and helped him; he is named in the autobiography.",
+"A K Pillai was a freedom fighter and writer, but he is not in the book.",
+"V K Krishna Menon was a later diplomat; he is not in the book."
+],
+"tip": "G P = Gandhi Pillai.",
+"img": null,
+"src": "HC 2022 Q5"
+},
+{
+"id": "hc22_006",
+"t": "science",
+"lv": 2,
+"q": "Which non-metal stays liquid at room temperature?",
+"o": [
+"Bromine",
+"Mercury",
+"Chlorine",
+"Phosphorus"
+],
+"a": 0,
+"ex": [
+"Correct. Bromine is the only non-metal that is liquid at room temperature.",
+"Mercury is liquid too, but it is a metal, not a non-metal.",
+"Chlorine is a gas at room temperature.",
+"Phosphorus is a solid at room temperature."
+],
+"tip": "B for Bromine, B for \"beaker of liquid\".",
+"img": null,
+"src": "HC 2022 Q6"
+},
+{
+"id": "hc22_007",
+"t": "science",
+"lv": 2,
+"q": "Which pollution causes knock-knee syndrome?",
+"o": [
+"Arsenic",
+"Nickel",
+"Fluoride",
+"Cadmium"
+],
+"a": 2,
+"ex": [
+"Arsenic in water causes skin lesions and blackfoot disease.",
+"Nickel can cause skin allergy (dermatitis).",
+"Correct. Too much fluoride in water bends the leg bones, giving knock-knees (skeletal fluorosis).",
+"Cadmium causes itai-itai disease (painful bones and kidney damage)."
+],
+"tip": "Fluoride: F for \"folded knees\".",
+"img": null,
+"src": "HC 2022 Q7"
+},
+{
+"id": "hc22_008",
+"t": "science",
+"lv": 2,
+"q": "Which hormone makes fruits ripen in plants?",
+"o": [
+"Cytokinins",
+"Calcium carbide",
+"Gibberellin",
+"Ethylene"
+],
+"a": 3,
+"ex": [
+"Cytokinins help cells divide and delay ageing of leaves.",
+"Calcium carbide is a chemical used to ripen fruit artificially; it is not a plant hormone.",
+"Gibberellins make stems grow longer.",
+"Correct. Ethylene is the gas hormone that ripens fruits."
+],
+"tip": "Ethylene is a gas; ripe fruit \"gives off\" it.",
+"img": null,
+"src": "HC 2022 Q8"
+},
+{
+"id": "hc22_009",
+"t": "kerala",
+"lv": 2,
+"q": "Arrange by year of birth, earliest first: 1. Vakkom Moulavi 2. Vagbhatananda 3. Ayyankali 4. Poikayil Yohannan",
+"o": [
+"3, 1, 4, 2",
+"4, 2, 1, 3",
+"3, 1, 2, 4",
+"1, 3, 2, 4"
+],
+"a": 0,
+"ex": [
+"Correct. Ayyankali 1863, Vakkom Moulavi 1873, Poikayil Yohannan 1879, Vagbhatananda 1885.",
+"Poikayil Yohannan (1879) was not the first; Ayyankali (1863) was.",
+"Vagbhatananda (1885) was born after Poikayil Yohannan (1879).",
+"Vakkom Moulavi (1873) was born after Ayyankali (1863)."
+],
+"tip": "A-V-P-V: Ayyankali, Vakkom, Poikayil, Vagbhatananda, like A-B-C order of age.",
+"img": null,
+"src": "HC 2022 Q9"
+},
+{
+"id": "hc22_010",
+"t": "cyber",
+"lv": 2,
+"q": "Which is NOT a mobile operating system?",
+"o": [
+"Android",
+"Solaris",
+"KaiOS",
+"Symbian"
+],
+"a": 1,
+"ex": [
+"Android is the most used mobile OS, made by Google.",
+"Correct. Solaris is a Unix operating system for servers and workstations.",
+"KaiOS runs on simple feature phones like JioPhone.",
+"Symbian ran on old Nokia phones."
+],
+"tip": "Solaris = Sun (servers), not phones.",
+"img": null,
+"src": "HC 2022 Q10"
+},
+{
+"id": "hc22_011",
+"t": "cyber",
+"lv": 2,
+"q": "Which was the first antivirus program?",
+"o": [
+"Brain",
+"Reaper",
+"Archie",
+"Spyware"
+],
+"a": 1,
+"ex": [
+"Brain (1986) was the first PC virus, made in Pakistan; it is not an antivirus.",
+"Correct. Reaper (1972) was made to find and delete the Creeper worm.",
+"Archie was the first internet search engine.",
+"Spyware is harmful software that spies on users."
+],
+"tip": "The Reaper came to cut down the Creeper.",
+"img": null,
+"src": "HC 2022 Q11"
+},
+{
+"id": "hc22_012",
+"t": "newlaws",
+"lv": 2,
+"q": "The Scheduled Tribes and Other Traditional Forest Dwellers (Forest Rights) Act came into force in:",
+"o": [
+"2011",
+"2003",
+"2007",
+"2010"
+],
+"a": 2,
+"ex": [
+"2011 is wrong; the rules were amended in 2012, not the Act started.",
+"2003 is too early.",
+"Correct. Passed in 2006, it came into force on 31 December 2007.",
+"2010 is wrong."
+],
+"tip": "Passed 2006, in force 2007.",
+"img": null,
+"src": "HC 2022 Q12"
+},
+{
+"id": "hc22_013",
+"t": "history",
+"lv": 2,
+"q": "Arrange in time order: 1. August Offer 2. Lucknow Pact 3. Champaran Satyagraha 4. Jallianwala Bagh massacre",
+"o": [
+"2, 3, 4, 1",
+"1, 2, 3, 4",
+"4, 3, 2, 1",
+"1, 4, 2, 3"
+],
+"a": 0,
+"ex": [
+"Correct. Lucknow Pact 1916, Champaran 1917, Jallianwala Bagh 1919, August Offer 1940.",
+"The August Offer (1940) came last, not first.",
+"This is the reverse order.",
+"The August Offer (1940) was the latest of all."
+],
+"tip": "16, 17, 19, then 40.",
+"img": null,
+"src": "HC 2022 Q13"
+},
+{
+"id": "hc22_014",
+"t": "polity",
+"lv": 2,
+"q": "Who was President when a National Emergency was declared for the first time (1962)?",
+"o": [
+"Dr Rajendra Prasad",
+"Dr Zakir Hussain",
+"Dr S Radhakrishnan",
+"Fakhruddin Ali Ahmed"
+],
+"a": 2,
+"ex": [
+"Rajendra Prasad left office in May 1962, before the October 1962 China war.",
+"Zakir Hussain was President from 1967 to 1969.",
+"Correct. Emergency was declared in October 1962 during the China war.",
+"Fakhruddin Ali Ahmed declared the 1975 Emergency, the third one."
+],
+"tip": "1962 war, 2nd President.",
+"img": null,
+"src": "HC 2022 Q14"
+},
+{
+"id": "hc22_015",
+"t": "kerala",
+"lv": 2,
+"q": "President's Rule was imposed in Kerala for the last time in:",
+"o": [
+"1959",
+"1986",
+"1982",
+"1964"
+],
+"a": 2,
+"ex": [
+"1959 was the first big one, after the EMS government was dismissed.",
+"There was no President's Rule in Kerala in 1986.",
+"Correct. The last President's Rule in Kerala was in 1982 (March to May).",
+"1964 was an earlier spell, not the last."
+],
+"tip": "Last one in 82.",
+"img": null,
+"src": "HC 2022 Q15"
+},
+{
+"id": "hc22_016",
+"t": "geography",
+"lv": 2,
+"q": "India's first emergency airstrip on a National Highway was opened at ___ in Rajasthan.",
+"o": [
+"Barmer",
+"Dholpur",
+"Jalore",
+"Dausa"
+],
+"a": 0,
+"ex": [
+"Correct. It is on NH-925A in Barmer district, opened in September 2021.",
+"Dholpur is in eastern Rajasthan; no such airstrip there.",
+"Jalore is near Barmer, but the airstrip is in Barmer.",
+"Dausa is near Jaipur; not the place."
+],
+"tip": "Barmer is on the Pakistan border, so planes may need to land there fast.",
+"img": null,
+"src": "HC 2022 Q16",
+"paperOnly": true
+},
+{
+"id": "hc22_017",
+"t": "currentaffairs",
+"lv": 2,
+"q": "Mobile Integrated Network Terminal (MINT), under Atmanirbhar Bharat, is linked with:",
+"o": [
+"ISRO",
+"DRDO",
+"Indian Army",
+"Indian Coast Guard"
+],
+"a": 2,
+"ex": [
+"ISRO builds rockets and satellites, not MINT.",
+"DRDO is a research body; MINT was ordered by the Army from Indian firms.",
+"Correct. The Indian Army is buying MINT systems for battlefield communication.",
+"The Coast Guard is not linked with MINT."
+],
+"tip": "MINT keeps the Army talking in the mountains.",
+"img": null,
+"src": "HC 2022 Q17",
+"paperOnly": true
+},
+{
+"id": "hc22_018",
+"t": "cyber",
+"lv": 2,
+"q": "India's first cyber law is:",
+"o": [
+"IT Act, 2000",
+"Cyber Law, 1989",
+"Computer Misuse Act, 1990",
+"Cyber Security Law, 2003"
+],
+"a": 0,
+"ex": [
+"Correct. The Information Technology Act, 2000 was India's first cyber law.",
+"There was no Indian Cyber Law of 1989.",
+"The Computer Misuse Act 1990 is a British law.",
+"There is no Indian Cyber Security Law of 2003."
+],
+"tip": "New millennium, new cyber law: 2000.",
+"img": null,
+"src": "HC 2022 Q18"
+},
+{
+"id": "hc22_019",
+"t": "geography",
+"lv": 2,
+"q": "Match: a. Majuli b. Auli c. Bhimbetka d. Dholavira with 1. Uttarakhand 2. Assam 3. Gujarat 4. Madhya Pradesh",
+"o": [
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-3, d-4",
+"a-5, b-2, c-4, d-3",
+"a-1, b-2, c-3, d-5"
+],
+"a": 0,
+"ex": [
+"Correct. Majuli (river island) in Assam, Auli (ski resort) in Uttarakhand, Bhimbetka (rock shelters) in MP, Dholavira (Harappan city) in Gujarat.",
+"Bhimbetka is in Madhya Pradesh, not Gujarat.",
+"Majuli is in Assam, not Uttar Pradesh.",
+"Majuli is in Assam, not Uttarakhand."
+],
+"tip": "Majuli floats on the Brahmaputra; Dholavira sits in the Rann of Kutch.",
+"img": null,
+"src": "HC 2022 Q19"
+},
+{
+"id": "hc22_020",
+"t": "geography",
+"lv": 2,
+"q": "The Maitri Setu bridge connects Sabroom in Tripura to ___ in Bangladesh.",
+"o": [
+"Cox's Bazar",
+"Sonargaon",
+"Ramgarh",
+"Srimangal"
+],
+"a": 2,
+"ex": [
+"Cox's Bazar is a sea beach town in Bangladesh, far from Tripura.",
+"Sonargaon is an old capital near Dhaka.",
+"Correct. The bridge over the Feni river links Sabroom and Ramgarh (opened 2021).",
+"Srimangal is the tea capital of Bangladesh."
+],
+"tip": "Sabroom to Ramgarh over the Feni.",
+"img": null,
+"src": "HC 2022 Q20"
+},
+{
+"id": "hc22_021",
+"t": "kerala",
+"lv": 2,
+"q": "Which are correct? 1. The first Kerala Assembly had 127 members including one nominated member. 2. It had 5 women members. 3. The first ministry had 11 ministers including the Chief Minister.",
+"o": [
+"1 and 2 only",
+"1 and 3 only",
+"2 and 3 only",
+"1, 2 and 3"
+],
+"a": 1,
+"ex": [
+"Statement 2 is wrong; there were 6 women members.",
+"Correct. 126 elected plus 1 nominated = 127, and EMS had 11 ministers.",
+"Statement 2 is wrong; the number of women was 6, not 5.",
+"Not all are correct; statement 2 is wrong."
+],
+"tip": "127 seats, 11 ministers, 6 women.",
+"img": null,
+"src": "HC 2022 Q21"
+},
+{
+"id": "hc22_022",
+"t": "courts",
+"lv": 2,
+"q": "The first transgender judge in India is:",
+"o": [
+"Prithika Yashini",
+"Swati Bidhan Baruah",
+"Rituparna Pradhan",
+"Joyita Mondal"
+],
+"a": 3,
+"ex": [
+"Prithika Yashini was India's first transgender police Sub-Inspector (Tamil Nadu).",
+"Swati Bidhan Baruah was the first transgender judge in Assam (2018), after Joyita Mondal.",
+"Rituparna Pradhan is not the answer.",
+"Correct. Joyita Mondal became a Lok Adalat judge in West Bengal in 2017."
+],
+"tip": "Joyita = Justice, first in 2017.",
+"img": null,
+"src": "HC 2022 Q22"
+},
+{
+"id": "hc22_023",
+"t": "polity",
+"lv": 2,
+"q": "Total number of amendments to the Indian Constitution as of October 2021:",
+"o": [
+"105",
+"98",
+"112",
+"101"
+],
+"a": 0,
+"ex": [
+"Correct. The 105th Amendment (2021) let states again make their own OBC lists.",
+"The 98th Amendment (2012) was about Hyderabad-Karnataka region.",
+"112 had not been reached.",
+"The 101st Amendment (2016) brought in GST."
+],
+"tip": "101 = GST, 103 = EWS, 105 = OBC lists.",
+"img": null,
+"src": "HC 2022 Q23",
+"paperOnly": true
+},
+{
+"id": "hc22_024",
+"t": "misc",
+"lv": 2,
+"q": "Which Dadasaheb Phalke Award winner played Apu in Satyajit Ray's Apur Sansar?",
+"o": [
+"Dipankar Dey",
+"Subhendu Chatterjee",
+"Utpal Dutt",
+"Soumitra Chatterjee"
+],
+"a": 3,
+"ex": [
+"Dipankar Dey is a Bengali actor, but not Apu.",
+"Subhendu Chatterjee acted in Ray films but did not play Apu.",
+"Utpal Dutt was a famous actor and playwright, not Apu.",
+"Correct. Soumitra Chatterjee played Apu and got the Phalke Award in 2012."
+],
+"tip": "Soumitra = Ray's favourite hero.",
+"img": null,
+"src": "HC 2022 Q24"
+},
+{
+"id": "hc22_025",
+"t": "misc",
+"lv": 2,
+"q": "India's first Paralympic gold medal was won in swimming at the 1972 Games by:",
+"o": [
+"Manoj Sarkar",
+"Deepa Malik",
+"Nishad Kumar",
+"Murlikant Petkar"
+],
+"a": 3,
+"ex": [
+"Manoj Sarkar is a para badminton player (bronze, Tokyo 2020).",
+"Deepa Malik was the first Indian woman to win a Paralympic medal (silver, 2016).",
+"Nishad Kumar won silver in high jump at Tokyo 2020.",
+"Correct. Murlikant Petkar won 50 m freestyle gold at Heidelberg 1972."
+],
+"tip": "Petkar, a soldier, swam to gold in 1972.",
+"img": null,
+"src": "HC 2022 Q25"
+},
+{
+"id": "hc22_026",
+"t": "currentaffairs",
+"lv": 2,
+"q": "The Indian Air Force helicopter that crashed near Coonoor, Tamil Nadu on 8 December 2021 was:",
+"o": [
+"Mi-26",
+"Mi-17V5",
+"MKIA",
+"MQ-9"
+],
+"a": 1,
+"ex": [
+"Mi-26 is a very heavy lift helicopter.",
+"Correct. An Mi-17V5 crashed near Coonoor; CDS General Bipin Rawat died in it.",
+"\"MKIA\" is not a helicopter; Su-30MKI is a fighter jet.",
+"MQ-9 is an American drone."
+],
+"tip": "17 and V5: the IAF's workhorse helicopter.",
+"img": null,
+"src": "HC 2022 Q26",
+"paperOnly": true
+},
+{
+"id": "hc22_027",
+"t": "currentaffairs",
+"lv": 2,
+"q": "The Central scheme to support children who lost both parents to COVID-19 is:",
+"o": [
+"PMJAY",
+"PMJJBY",
+"PM CARES for Children",
+"PM Shishu Suraksha Yojana"
+],
+"a": 2,
+"ex": [
+"PMJAY is Ayushman Bharat health insurance.",
+"PMJJBY is a life insurance scheme for adults.",
+"Correct. PM CARES for Children gives support, education and a fund of 10 lakh at age 23.",
+"There is no scheme by this name."
+],
+"tip": "The PM CARES for children who lost parents.",
+"img": null,
+"src": "HC 2022 Q27"
+},
+{
+"id": "hc22_028",
+"t": "cyber",
+"lv": 2,
+"q": "Which section of the IT (Amendment) Act 2008 deals with cyber terrorism?",
+"o": [
+"67A",
+"66F",
+"65",
+"67B"
+],
+"a": 1,
+"ex": [
+"67A punishes publishing sexually explicit material online.",
+"Correct. Section 66F is cyber terrorism; it can mean life imprisonment.",
+"Section 65 is about tampering with computer source documents.",
+"67B is about child sexual abuse material online."
+],
+"tip": "66F: F for \"Fear\" (terror).",
+"img": null,
+"src": "HC 2022 Q28"
+},
+{
+"id": "hc22_029",
+"t": "cyber",
+"lv": 2,
+"q": "The authority that gives orders for blocking websites in India (as per the exam answer):",
+"o": [
+"CERT-In",
+"National Security Agency",
+"National Investigation Agency",
+"National Cyber Security Division"
+],
+"a": 0,
+"ex": [
+"Exam answer. From 2003 CERT-In handled website blocking requests. Today a Designated Officer of the IT Ministry orders blocking under Section 69A.",
+"The NSA is an American agency.",
+"NIA investigates terror cases; it does not block websites.",
+"The National Cyber Security Division is part of the US government."
+],
+"tip": "CERT-In = India's cyber fire brigade.",
+"img": null,
+"src": "HC 2022 Q29",
+"paperOnly": true
+},
+{
+"id": "hc22_030",
+"t": "polity",
+"lv": 2,
+"q": "The Sixth Schedule of the Constitution covers tribal areas of:",
+"o": [
+"Assam, Meghalaya, Tripura, Mizoram",
+"Assam, Manipur, Tripura, Meghalaya",
+"Assam, Tripura, Arunachal Pradesh, Manipur",
+"Assam, Nagaland, Meghalaya, Manipur"
+],
+"a": 0,
+"ex": [
+"Correct. Only these four states have Sixth Schedule autonomous district councils.",
+"Manipur is not under the Sixth Schedule.",
+"Arunachal Pradesh and Manipur are not under it.",
+"Nagaland and Manipur are not under it."
+],
+"tip": "AMTM: Assam, Meghalaya, Tripura, Mizoram.",
+"img": null,
+"src": "HC 2022 Q30"
+},
+{
+"id": "hc22_031",
+"t": "cyber",
+"lv": 2,
+"q": "VIRUS stands for:",
+"o": [
+"Vital Information Resources Under Siege",
+"Virtual Information Resources Under Siege",
+"Vital Important Resources Under Siege",
+"Virtual Information Resorts Under Siege"
+],
+"a": 0,
+"ex": [
+"Correct. Vital Information Resources Under Siege.",
+"It is \"Vital\", not \"Virtual\".",
+"It is \"Information\", not \"Important\".",
+"It is \"Vital\" and \"Resources\"."
+],
+"tip": "A virus puts VITAL INFO under siege.",
+"img": null,
+"src": "HC 2022 Q31"
+},
+{
+"id": "hc22_032",
+"t": "polity",
+"lv": 2,
+"q": "Which Article contains the rule against double jeopardy (no punishment twice for the same offence)?",
+"o": [
+"Article 20(1)",
+"Article 20(2)",
+"Article 21(1)",
+"Article 21(2)"
+],
+"a": 1,
+"ex": [
+"20(1) bans punishing under a law made after the act (no ex post facto law).",
+"Correct. 20(2): no one can be prosecuted and punished twice for the same offence.",
+"Article 21 has no clause (1); it protects life and personal liberty.",
+"Article 21 has no clause (2)."
+],
+"tip": "20(1) old law, 20(2) twice, 20(3) no self-witness.",
+"img": null,
+"src": "HC 2022 Q32"
+},
+{
+"id": "hc22_033",
+"t": "courts",
+"lv": 2,
+"q": "The High Court with the largest number of benches in India (2022 paper):",
+"o": [
+"Delhi High Court",
+"Calcutta High Court",
+"Guwahati High Court",
+"Allahabad High Court"
+],
+"a": 2,
+"ex": [
+"Delhi High Court has no outside benches.",
+"Calcutta High Court has circuit benches at Port Blair and Jalpaiguri (two).",
+"Correct (exam answer). Guwahati HC has benches at Kohima, Aizawl and Itanagar. Since 2025 Bombay HC also has four.",
+"Allahabad High Court has one bench, at Lucknow."
+],
+"tip": "Guwahati serves four NE states, so it needs many benches.",
+"img": null,
+"src": "HC 2022 Q33",
+"rep": 2,
+"paperOnly": true
+},
+{
+"id": "hc22_034",
+"t": "geography",
+"lv": 2,
+"q": "The world's largest solar power park (2022 paper) is in:",
+"o": [
+"Madhya Pradesh",
+"Maharashtra",
+"Karnataka",
+"Rajasthan"
+],
+"a": 3,
+"ex": [
+"Rewa solar park in MP is large but not the largest.",
+"Maharashtra does not have the largest park.",
+"Pavagada in Karnataka was once the largest, but Bhadla overtook it.",
+"Correct (2022). Bhadla Solar Park in Jodhpur district, about 2,245 MW."
+],
+"tip": "Bhadla is in the hot Thar desert: most sunshine.",
+"img": null,
+"src": "HC 2022 Q34",
+"paperOnly": true
+},
+{
+"id": "hc22_035",
+"t": "courts",
+"lv": 2,
+"q": "The autobiography of Leila Seth, the first woman Chief Justice of a state High Court, is:",
+"o": [
+"From the Trenches",
+"On Balance",
+"Neither Roses nor Thorns",
+"Justice at Heart"
+],
+"a": 1,
+"ex": [
+"From the Trenches is not her book.",
+"Correct. Leila Seth wrote On Balance (2003); she was Chief Justice of Himachal Pradesh.",
+"Neither Roses nor Thorns is by Justice H R Khanna.",
+"Justice at Heart is not her book."
+],
+"tip": "A judge must keep things on balance.",
+"img": null,
+"src": "HC 2022 Q35",
+"rep": 2
+},
+{
+"id": "hc22_036",
+"t": "history",
+"lv": 2,
+"q": "Chor Minar is situated at:",
+"o": [
+"Hyderabad",
+"New Delhi",
+"Nagpur",
+"Ahmedabad"
+],
+"a": 1,
+"ex": [
+"Hyderabad has the Charminar, not the Chor Minar.",
+"Correct. Chor Minar (tower of thieves) is in Hauz Khas, Delhi, from Alauddin Khilji's time.",
+"Nagpur has no Chor Minar.",
+"Ahmedabad has the shaking minarets, not Chor Minar."
+],
+"tip": "Chor (thief) Minar in Delhi; Char (four) Minar in Hyderabad.",
+"img": null,
+"src": "HC 2022 Q36"
+},
+{
+"id": "hc22_037",
+"t": "courts",
+"lv": 2,
+"q": "The Allahabad High Court judge who set aside Indira Gandhi's election in 1975 was:",
+"o": [
+"Jagmohanlal Sinha",
+"Rajinder Sachar",
+"V R Krishna Iyer",
+"Y V Chandrachud"
+],
+"a": 0,
+"ex": [
+"Correct. Justice Jagmohanlal Sinha decided the Raj Narain case on 12 June 1975.",
+"Rajinder Sachar headed the Sachar Committee on Muslims (2006).",
+"V R Krishna Iyer, a Supreme Court judge, gave her a conditional stay.",
+"Y V Chandrachud later became the longest serving Chief Justice."
+],
+"tip": "Sinha's judgment led to the Emergency.",
+"img": null,
+"src": "HC 2022 Q37"
+},
+{
+"id": "hc22_038",
+"t": "science",
+"lv": 2,
+"q": "Which isotope can be used to find the age of groundwater?",
+"o": [
+"Uranium-235",
+"Thorium-232",
+"Potassium-40",
+"Carbon-14"
+],
+"a": 3,
+"ex": [
+"Uranium-235 is used as nuclear fuel.",
+"Thorium-232 is a nuclear fuel source, plentiful in Kerala sands.",
+"Potassium-40 dates very old rocks (millions of years).",
+"Correct. Carbon-14 in dissolved carbon helps date groundwater (tritium is also used)."
+],
+"tip": "Carbon dating: C-14 tells age.",
+"img": null,
+"src": "HC 2022 Q38"
+},
+{
+"id": "hc22_039",
+"t": "kerala",
+"lv": 2,
+"q": "The first Malayali to become Deputy Chairman of the Rajya Sabha was:",
+"o": [
+"C M Stephen",
+"A C Jose",
+"M M Jacob",
+"P J Kurien"
+],
+"a": 2,
+"ex": [
+"C M Stephen was Leader of Opposition in the Lok Sabha.",
+"A C Jose was a Speaker of the Kerala Assembly.",
+"Correct. M M Jacob was elected Deputy Chairman in 1986; later Governor of Meghalaya.",
+"P J Kurien was Deputy Chairman from 2012 to 2018, after Jacob."
+],
+"tip": "Jacob came first, Kurien came later.",
+"img": null,
+"src": "HC 2022 Q39"
+},
+{
+"id": "hc22_040",
+"t": "currentaffairs",
+"lv": 2,
+"q": "The party of Gabriel Boric, elected President of Chile in 2021:",
+"o": [
+"Social Democrat Radical Party",
+"Revolutionary Communist Party",
+"Revolutionary Workers Party",
+"Social Convergence Party"
+],
+"a": 3,
+"ex": [
+"A centre-left party of Chile, not Boric's.",
+"A small far-left party, not Boric's.",
+"Not his party; Boric came from the student movement.",
+"Correct. Boric belonged to Social Convergence (Convergencia Social)."
+],
+"tip": "Boric converged the left.",
+"img": null,
+"src": "HC 2022 Q40",
+"paperOnly": true
+},
+{
+"id": "hc22_041",
+"t": "ma_arith",
+"lv": 2,
+"q": "Five batsmen B1 to B5 averaged 38 runs. B4 scored 7 more than B5. B5 scored 8 less than B1. B2 scored as many as B4 and B5 together. B2 and B3 together scored 109. How many did B5 score?",
+"o": [
+"22",
+"24",
+"32",
+"28"
+],
+"a": 0,
+"ex": [
+"Correct. Total 190. B1 = B5+8, B4 = B5+7, B2+B3 = 109, so 3(B5) + 124 = 190 and B5 = 22.",
+"24 does not make the total 190.",
+"32 is too big.",
+"28 gives a total above 190."
+],
+"tip": "Write everything in terms of B5.",
+"img": null,
+"src": "HC 2022 Q41"
+},
+{
+"id": "hc22_042",
+"t": "ma_arith",
+"lv": 2,
+"q": "If x + 1/x = root 5, then x cubed + 1/x cubed is:",
+"o": [
+"10 root 5",
+"2 root 5",
+"5 root 5",
+"None of these"
+],
+"a": 1,
+"ex": [
+"10 root 5 is too big.",
+"Correct. a cubed + 1/a cubed = (a + 1/a) cubed - 3(a + 1/a) = 5 root 5 - 3 root 5 = 2 root 5.",
+"5 root 5 forgets to subtract 3 root 5.",
+"The answer is 2 root 5, which is listed."
+],
+"tip": "Cube formula: s cubed minus 3s.",
+"img": null,
+"src": "HC 2022 Q42"
+},
+{
+"id": "hc22_043",
+"t": "ma_arith",
+"lv": 2,
+"q": "Pipes A and B fill a tank in 24 and 32 minutes. Both are opened. After how long should A be closed so the tank fills in 20 minutes?",
+"o": [
+"9 minutes",
+"16 minutes",
+"24 minutes",
+"11 minutes"
+],
+"a": 0,
+"ex": [
+"Correct. B works all 20 minutes: 20/32 = 5/8. A must do 3/8, which takes 3/8 x 24 = 9 minutes.",
+"16 minutes would overfill the tank.",
+"24 minutes is A's full time.",
+"11 minutes is too long."
+],
+"tip": "Find what B does alone, A does the rest.",
+"img": null,
+"src": "HC 2022 Q43"
+},
+{
+"id": "hc22_044",
+"t": "ma_arith",
+"lv": 2,
+"q": "Compound interest on Rs 25,000 for 3 years at 2%, 4% and 5% in years 1, 2 and 3:",
+"o": [
+"Rs 2,846",
+"Rs 1,536",
+"Rs 3,942",
+"None of these"
+],
+"a": 0,
+"ex": [
+"Correct. 25000 x 1.02 x 1.04 x 1.05 = 27,846, so interest is 2,846.",
+"Rs 1,536 is too small; it is simple-interest style thinking.",
+"Rs 3,942 is too big for these low rates.",
+"2,846 is listed."
+],
+"tip": "Multiply year by year.",
+"img": null,
+"src": "HC 2022 Q44"
+},
+{
+"id": "hc22_045",
+"t": "ma_reason",
+"lv": 2,
+"q": "If - means \"less than\" and + means \"greater than\", then A + B + C does NOT imply:",
+"o": [
+"C - B - A",
+"B - A + C",
+"C - A + B",
+"B - A - C"
+],
+"a": 3,
+"ex": [
+"A > B > C, so C < B < A is true.",
+"B < A and A > C: true.",
+"C < A and A > B: true.",
+"Correct. B < A < C says A is less than C, which is false."
+],
+"tip": "First turn symbols into > and <.",
+"img": null,
+"src": "HC 2022 Q45"
+},
+{
+"id": "hc22_046",
+"t": "ma_reason",
+"lv": 2,
+"q": "A, B, C, D, E, F sit in a circle facing the centre. A faces B. B is to the right of E and left of C. A is to the left of F and right of D. If A and E swap places, who sits between A and C?",
+"o": [
+"D",
+"B",
+"E",
+"F"
+],
+"a": 1,
+"ex": [
+"D ends up next to E, not between A and C.",
+"Correct. Order around: A, D, C, B, E, F. After the swap E takes A's seat and A sits where E was, so B is between A and C.",
+"E moves to A's old seat.",
+"F is next to E after the swap."
+],
+"tip": "Draw the circle; facing centre, right is anticlockwise.",
+"img": null,
+"src": "HC 2022 Q46"
+},
+{
+"id": "hc22_047",
+"t": "ma_reason",
+"lv": 2,
+"q": "Find the wrong number: 1, 3, 10, 21, 64, 129, 389, 777",
+"o": [
+"21",
+"64",
+"389",
+"777"
+],
+"a": 2,
+"ex": [
+"21 = 10 x 2 + 1, correct.",
+"64 = 21 x 3 + 1, correct.",
+"Correct. It should be 129 x 3 + 1 = 388, not 389.",
+"777 = 388 x 2 + 1, fits the rule."
+],
+"tip": "Rule: x2+1, x3+1, again and again.",
+"img": null,
+"src": "HC 2022 Q47"
+},
+{
+"id": "hc22_048",
+"t": "ma_reason",
+"lv": 2,
+"q": "Find the missing term: DLFA, FLHA, HLJA, ___, LLNA",
+"o": [
+"LLMA",
+"KLLA",
+"JLLA",
+"KLMA"
+],
+"a": 2,
+"ex": [
+"First letter should be J.",
+"First letter should be J, not K.",
+"Correct. First letters D, F, H, J, L and third letters F, H, J, L, N.",
+"First letter should be J."
+],
+"tip": "Skip one letter each time.",
+"img": null,
+"src": "HC 2022 Q48"
+},
+{
+"id": "hc22_049",
+"t": "ma_arith",
+"lv": 2,
+"q": "The average of 9 numbers is x. The average of 3 of them is y and of the other 6 is z. Then:",
+"o": [
+"3x + 2z = y",
+"3x - y = 2z",
+"3x + 2y + z = 0",
+"x = 2z + 3y"
+],
+"a": 1,
+"ex": [
+"This has the wrong signs.",
+"Correct. 9x = 3y + 6z, divide by 3: 3x = y + 2z, so 3x - y = 2z.",
+"This can never be right with positive numbers.",
+"This is not the relation."
+],
+"tip": "Total = count x average.",
+"img": null,
+"src": "HC 2022 Q49"
+},
+{
+"id": "hc22_050",
+"t": "ma_arith",
+"lv": 2,
+"q": "Beena says: \"Reverse my age and you get Anna's age.\" The difference of their ages is 1/11 of their sum. Beena's age is:",
+"o": [
+"34",
+"45",
+"56",
+"23"
+],
+"a": 1,
+"ex": [
+"43 - 34 = 9 but the sum 77/11 = 7; no match.",
+"Correct. 54 - 45 = 9 and (54 + 45)/11 = 9. So the ages are 45 and 54.",
+"65 - 56 = 9 but 121/11 = 11; no match.",
+"32 and 23: 9 vs 55/11 = 5; no match."
+],
+"tip": "Test each option.",
+"img": null,
+"src": "HC 2022 Q50"
+},
+{
+"id": "hc22_051",
+"t": "en_legal",
+"lv": 2,
+"q": "The plural of \"magnum opus\" is:",
+"o": [
+"magna opuses",
+"magnum opera",
+"magnames opus",
+"magna opera"
+],
+"a": 3,
+"ex": [
+"Latin plurals do not take -es here.",
+"Both words must change, not one.",
+"Not a real word.",
+"Correct. Magnum becomes magna and opus becomes opera."
+],
+"tip": "Opus to opera, magnum to magna.",
+"img": null,
+"src": "HC 2022 Q51"
+},
+{
+"id": "hc22_052",
+"t": "en_grammar",
+"lv": 2,
+"q": "My wife went to ___ last week to speak to our son's teacher.",
+"o": [
+"school",
+"their school",
+"the school",
+"her school"
+],
+"a": 2,
+"ex": [
+"\"Go to school\" (no \"the\") means going to study.",
+"\"Their\" has no clear owner.",
+"Correct. She went to the building for another purpose, so we use \"the school\".",
+"It is the son's school, not hers."
+],
+"tip": "Go to school = study; go to the school = visit.",
+"img": null,
+"src": "HC 2022 Q52"
+},
+{
+"id": "hc22_053",
+"t": "en_grammar",
+"lv": 2,
+"q": "I don't remember ___ the electricity bill.",
+"o": [
+"to pay",
+"paying",
+"paying of",
+"paying in"
+],
+"a": 1,
+"ex": [
+"\"Remember to pay\" is about a future task; it does not fit here.",
+"Correct. \"Remember + -ing\" is about a past action: I have no memory of paying it.",
+"\"Paying of\" is wrong.",
+"\"Paying in\" means depositing money; wrong here."
+],
+"tip": "Remember doing = past; remember to do = future.",
+"img": null,
+"src": "HC 2022 Q53"
+},
+{
+"id": "hc22_054",
+"t": "en_vocab",
+"lv": 2,
+"q": "A \"conjuror\" is a person who:",
+"o": [
+"performs magic tricks",
+"sells illegal drugs",
+"has won a fight",
+"leads a convoy"
+],
+"a": 0,
+"ex": [
+"Correct. A conjuror is a magician.",
+"That is a drug dealer or peddler.",
+"That is a winner or victor.",
+"That is a convoy leader."
+],
+"tip": "Conjure = make appear like magic.",
+"img": null,
+"src": "HC 2022 Q54"
+},
+{
+"id": "hc22_055",
+"t": "en_idiom",
+"lv": 2,
+"q": "When someone \"pulls a person's leg\", it is a:",
+"o": [
+"joke",
+"act of harm",
+"act of love",
+"accident"
+],
+"a": 0,
+"ex": [
+"Correct. To pull someone's leg is to tease or joke.",
+"It is not meant to hurt.",
+"It is not about love.",
+"It is not an accident."
+],
+"tip": "Pulling a leg = playful teasing.",
+"img": null,
+"src": "HC 2022 Q55"
+},
+{
+"id": "hc22_056",
+"t": "en_grammar",
+"lv": 2,
+"q": "Amit always takes an umbrella ___ it rains.",
+"o": [
+"in fact",
+"in case",
+"in hope",
+"in fear"
+],
+"a": 1,
+"ex": [
+"\"In fact\" means actually.",
+"Correct. \"In case\" means as a safety step if something happens.",
+"Not used this way.",
+"Not used this way."
+],
+"tip": "In case = just to be safe.",
+"img": null,
+"src": "HC 2022 Q56"
+},
+{
+"id": "hc22_057",
+"t": "en_grammar",
+"lv": 2,
+"q": "Let's go ___ next week.",
+"o": [
+"for fishing",
+"to fish",
+"fishing",
+"of fishing"
+],
+"a": 2,
+"ex": [
+"We say \"go fishing\", not \"go for fishing\".",
+"\"Go to fish\" is not natural English.",
+"Correct. \"Go + -ing\" for activities: go fishing, go shopping.",
+"\"Of fishing\" is wrong."
+],
+"tip": "Go swimming, go fishing, go shopping.",
+"img": null,
+"src": "HC 2022 Q57"
+},
+{
+"id": "hc22_058",
+"t": "en_legal",
+"lv": 2,
+"q": "A \"forensic audit\" is an examination of:",
+"o": [
+"a dead person's financial records",
+"a murdered person's financial records",
+"the forensic department's financial records",
+"the financial records of any person or firm"
+],
+"a": 3,
+"ex": [
+"Forensic does not mean dead.",
+"It is not only about murder cases.",
+"It is not about the forensic department itself.",
+"Correct. A forensic audit checks the accounts of any person or firm to find fraud, for use in court."
+],
+"tip": "Forensic = fit for court.",
+"img": null,
+"src": "HC 2022 Q58"
+},
+{
+"id": "hc22_059",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"In fits and starts\" means:",
+"o": [
+"irregularly",
+"hard working",
+"consistently",
+"enthusiastically"
+],
+"a": 0,
+"ex": [
+"Correct. Doing something in short bursts, stopping and starting.",
+"Not about hard work.",
+"It means the opposite of consistently.",
+"Not about enthusiasm."
+],
+"tip": "Fits and starts = stop, go, stop, go.",
+"img": null,
+"src": "HC 2022 Q59"
+},
+{
+"id": "hc22_060",
+"t": "en_usage",
+"lv": 2,
+"q": "\"Whinny\" is the sound made by:",
+"o": [
+"Zebra",
+"Owl",
+"Rabbit",
+"Kangaroo"
+],
+"a": 0,
+"ex": [
+"Correct. Horses and their cousins like zebras whinny (neigh).",
+"Owls hoot or screech.",
+"Rabbits squeak or thump.",
+"Kangaroos grunt or chortle."
+],
+"tip": "Horse family = whinny.",
+"img": null,
+"src": "HC 2022 Q60"
+},
+{
+"id": "hc22_061",
+"t": "en_grammar",
+"lv": 2,
+"q": "Can you ___ the principles of quantum mechanics?",
+"o": [
+"explain for",
+"explain on",
+"explain with",
+"explain"
+],
+"a": 3,
+"ex": [
+"\"Explain\" does not take \"for\" here.",
+"\"Explain on\" is wrong.",
+"\"Explain with\" is wrong here.",
+"Correct. Explain takes a direct object: explain the principles."
+],
+"tip": "Explain something, not explain about it.",
+"img": null,
+"src": "HC 2022 Q61"
+},
+{
+"id": "hc22_062",
+"t": "en_grammar",
+"lv": 2,
+"q": "The match ended in a draw, ___?",
+"o": [
+"is it?",
+"isn't it?",
+"hadn't it?",
+"didn't it?"
+],
+"a": 3,
+"ex": [
+"The verb is past simple, not \"is\".",
+"The verb is past simple, not \"is\".",
+"There is no \"had\".",
+"Correct. \"Ended\" is past simple, so the tag is \"didn't it?\""
+],
+"tip": "Past simple positive = didn't ...?",
+"img": null,
+"src": "HC 2022 Q62",
+"rep": 3
+},
+{
+"id": "hc22_063",
+"t": "en_usage",
+"lv": 2,
+"q": "Your office head asks a latecomer, \"Do you know what time it is?\" The best reply is:",
+"o": [
+"Ten o'clock.",
+"Ten o'clock, madam.",
+"I'm sorry I'm late, madam.",
+"Yes, ma'am."
+],
+"a": 2,
+"ex": [
+"Too short; she is not really asking the time.",
+"Polite but misses the point.",
+"Correct. The question is a hint about being late, so apologise.",
+"Rude and unhelpful."
+],
+"tip": "Hear the meaning behind the words.",
+"img": null,
+"src": "HC 2022 Q63"
+},
+{
+"id": "hc22_064",
+"t": "en_vocab",
+"lv": 2,
+"q": "\"Tantamount\" means:",
+"o": [
+"equivalent",
+"unequal",
+"insufficient",
+"contemptuous"
+],
+"a": 0,
+"ex": [
+"Correct. Tantamount = equal in effect (Silence is tantamount to agreement).",
+"Opposite: tantamount means equal in effect.",
+"Insufficient means not enough.",
+"Contemptuous means showing scorn."
+],
+"tip": "Tanta-mount = same amount.",
+"img": null,
+"src": "HC 2022 Q64"
+},
+{
+"id": "hc22_065",
+"t": "en_idiom",
+"lv": 2,
+"q": "To have \"sticky fingers\" means to tend to:",
+"o": [
+"sweat",
+"steal",
+"scratch",
+"strike"
+],
+"a": 1,
+"ex": [
+"Not about sweat.",
+"Correct. Things \"stick\" to the fingers of a thief.",
+"Not about scratching.",
+"Not about hitting."
+],
+"tip": "Things stick to a thief's fingers.",
+"img": null,
+"src": "HC 2022 Q65"
+},
+{
+"id": "hc22_066",
+"t": "en_legal",
+"lv": 2,
+"q": "When a statement is \"impugned\":",
+"o": [
+"it is considered authentic",
+"it acquires the force of law",
+"its validity is challenged",
+"its validity is reinforced"
+],
+"a": 2,
+"ex": [
+"Opposite meaning.",
+"A bill passed and signed acquires the force of law; impugning does the opposite.",
+"Correct. To impugn is to question or challenge something as wrong.",
+"Opposite meaning."
+],
+"tip": "Impugn = to put in dispute. Common in court orders.",
+"img": null,
+"src": "HC 2022 Q66"
+},
+{
+"id": "hc22_067",
+"t": "en_vocab",
+"lv": 2,
+"q": "\"Quotidian\" refers to things that are:",
+"o": [
+"ordinary",
+"extraordinary",
+"surprising",
+"shocking"
+],
+"a": 0,
+"ex": [
+"Correct. Quotidian = daily, ordinary.",
+"Opposite: quotidian things are everyday.",
+"Surprising things are not quotidian.",
+"Shocking things are not quotidian."
+],
+"tip": "Quotidian = every day.",
+"img": null,
+"src": "HC 2022 Q67"
+},
+{
+"id": "hc22_068",
+"t": "en_vocab",
+"lv": 2,
+"q": "\"Underhand\" refers to something:",
+"o": [
+"secret",
+"under special delivery",
+"handwritten",
+"sent by messenger"
+],
+"a": 0,
+"ex": [
+"Correct. Underhand = done secretly and dishonestly.",
+"Special delivery is about post, not underhand.",
+"Handwritten means written by hand.",
+"Sent by messenger means delivered by hand."
+],
+"tip": "Under the hand = hidden.",
+"img": null,
+"src": "HC 2022 Q68"
+},
+{
+"id": "hc22_069",
+"t": "en_legal",
+"lv": 2,
+"q": "A \"mala fide\" action is done:",
+"o": [
+"in good faith",
+"in good times",
+"in bad times",
+"in bad faith"
+],
+"a": 3,
+"ex": [
+"That is bona fide.",
+"\"Good times\" has nothing to do with fide (faith).",
+"\"Bad times\" is wrong; mala fide is about bad intention.",
+"Correct. Mala fide = with bad intention."
+],
+"tip": "Mala = bad (as in malaria = bad air).",
+"img": null,
+"src": "HC 2022 Q69",
+"rep": 3
+},
+{
+"id": "hc22_070",
+"t": "en_idiom",
+"lv": 2,
+"q": "When you \"call it a day\", you have decided to:",
+"o": [
+"begin work",
+"stop work",
+"continue working",
+"resign"
+],
+"a": 1,
+"ex": [
+"Opposite: to call it a day is to stop.",
+"Correct. Call it a day = stop working for now.",
+"Opposite: you stop, not continue.",
+"Not resigning; just stopping for today."
+],
+"tip": "Say \"the day is over\".",
+"img": null,
+"src": "HC 2022 Q70"
+},
+{
+"id": "hc22_071",
+"t": "en_spell",
+"lv": 2,
+"q": "Pick the wrongly spelt word:",
+"o": [
+"Plentiful",
+"Margarine",
+"Conundrum",
+"Infringment"
+],
+"a": 3,
+"ex": [
+"Correctly spelt.",
+"Correctly spelt.",
+"Correctly spelt.",
+"Correct. The right spelling is \"infringement\" (infringe + ment)."
+],
+"tip": "Keep the e: infringe + ment.",
+"img": null,
+"src": "HC 2022 Q71"
+},
+{
+"id": "hc22_072",
+"t": "en_sentence",
+"lv": 2,
+"q": "Find the error: When / I came back / my bike was gone.",
+"o": [
+"Part 1",
+"Part 2",
+"Part 3",
+"No error"
+],
+"a": 3,
+"ex": [
+"No error here.",
+"No error here.",
+"No error here.",
+"Correct. The sentence is fine."
+],
+"tip": "Sometimes there is no error.",
+"img": null,
+"src": "HC 2022 Q72"
+},
+{
+"id": "hc22_073",
+"t": "en_oneword",
+"lv": 2,
+"q": "One who breaks images used in religious worship:",
+"o": [
+"Iconoclast",
+"Conformer",
+"Fugitive",
+"Atheist"
+],
+"a": 0,
+"ex": [
+"Correct. Icon (image) + clast (breaker).",
+"One who follows rules.",
+"One who runs from the law.",
+"One who does not believe in God."
+],
+"tip": "Icon-o-clast = image breaker.",
+"img": null,
+"src": "HC 2022 Q73"
+},
+{
+"id": "hc22_074",
+"t": "en_usage",
+"lv": 2,
+"q": "The word \"entrepreneur\" comes from:",
+"o": [
+"German",
+"French",
+"Arabic",
+"Italian"
+],
+"a": 1,
+"ex": [
+"German gives words like kindergarten.",
+"Correct. French entreprendre = to undertake.",
+"Arabic gives words like algebra.",
+"Italian gives words like piano."
+],
+"tip": "Entre... words often come from French.",
+"img": null,
+"src": "HC 2022 Q74"
+},
+{
+"id": "hc22_075",
+"t": "en_rare",
+"lv": 2,
+"q": "Catoptrophobia is the fear of:",
+"o": [
+"Insects",
+"Cats",
+"Mirrors",
+"Thunder"
+],
+"a": 2,
+"ex": [
+"That is entomophobia.",
+"That is ailurophobia.",
+"Correct. Catoptro- means mirror.",
+"That is brontophobia."
+],
+"tip": "Catoptro sounds like \"cat\" but means mirror.",
+"img": null,
+"src": "HC 2022 Q75",
+"rep": 3
+},
+{
+"id": "hc22_076",
+"t": "en_usage",
+"lv": 2,
+"q": "A baby marsupial (like a kangaroo) is called a:",
+"o": [
+"farrow",
+"joey",
+"eyas",
+"maggot"
+],
+"a": 1,
+"ex": [
+"A farrow is a litter of piglets.",
+"Correct. A baby kangaroo or koala is a joey.",
+"An eyas is a young hawk.",
+"A maggot is a fly larva."
+],
+"tip": "Joey jumps in the pouch.",
+"img": null,
+"src": "HC 2022 Q76"
+},
+{
+"id": "hc22_078",
+"t": "en_idiom",
+"lv": 2,
+"q": "A \"Daniel come to judgment\" is very:",
+"o": [
+"fair",
+"just",
+"wise",
+"foolish"
+],
+"a": 2,
+"ex": [
+"Close, but the phrase is about wisdom.",
+"Close, but the phrase is about wisdom.",
+"Correct. From Shakespeare's Merchant of Venice: a very wise judge.",
+"Opposite meaning."
+],
+"tip": "Daniel = wise young judge.",
+"img": null,
+"src": "HC 2022 Q78"
+},
+{
+"id": "hc22_079",
+"t": "en_legal",
+"lv": 2,
+"q": "The \"abettor\" of an offence ___ it.",
+"o": [
+"assists",
+"opposes",
+"magnifies",
+"reduces"
+],
+"a": 0,
+"ex": [
+"Correct. An abettor helps or encourages a crime.",
+"Opposite meaning.",
+"To magnify is to make bigger.",
+"To reduce is to make smaller."
+],
+"tip": "Abet = aid. Asked again in 2024.",
+"img": null,
+"src": "HC 2022 Q79",
+"rep": 2
+},
+{
+"id": "hc22_080",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"Take it with a pinch of salt\" means:",
+"o": [
+"dullness",
+"poverty",
+"doubt",
+"distaste"
+],
+"a": 2,
+"ex": [
+"Dullness is not the idea.",
+"Poverty is not the idea.",
+"Correct. Believe it only a little; be doubtful.",
+"Distaste means dislike, not doubt."
+],
+"tip": "A pinch of salt = a pinch of doubt.",
+"img": null,
+"src": "HC 2022 Q80"
+},
+{
+"id": "hc22_081",
+"t": "en_vocab",
+"lv": 2,
+"q": "A word similar in meaning to \"rabid\":",
+"o": [
+"Lethargic",
+"Virulent",
+"Apathetic",
+"Sane"
+],
+"a": 1,
+"ex": [
+"Lethargic = lazy; opposite feeling.",
+"Correct. Rabid = fierce, violent; virulent is close.",
+"Apathetic = not caring.",
+"Sane = calm and sensible."
+],
+"tip": "Rabid dog = fierce.",
+"img": null,
+"src": "HC 2022 Q81"
+},
+{
+"id": "hc22_082",
+"t": "en_spell",
+"lv": 2,
+"q": "Correct spellings: a) 1. Embarrassment 2. Embarassment 3. Embarasment 4. Embarassmant; b) 1. Comparitive 2. Comparative 3. Comparetive 4. Comparativ; c) 1. Pnemonia 2. Nuemonia 3. Pnuemonia 4. Pneumonia",
+"o": [
+"a-2, b-1, c-3",
+"a-1, b-2, c-4",
+"a-1, b-2, c-3",
+"a-2, b-3, c-4"
+],
+"a": 1,
+"ex": [
+"Embarrassment needs double r and double s.",
+"Correct. Embarrassment, Comparative, Pneumonia.",
+"Pnuemonia is wrong; it is Pneumonia.",
+"Embarassment and Comparetive are wrong."
+],
+"tip": "Embarrassment: double r, double s.",
+"img": null,
+"src": "HC 2022 Q82",
+"rep": 3
+},
+{
+"id": "hc22_083",
+"t": "en_vocab",
+"lv": 2,
+"q": "Antonym of \"novice\":",
+"o": [
+"Scholar",
+"Ignoramus",
+"Veteran",
+"Neophyte"
+],
+"a": 2,
+"ex": [
+"A scholar is learned, but not the exact opposite.",
+"Ignoramus = ignorant person.",
+"Correct. Novice = beginner; veteran = very experienced.",
+"Neophyte = a beginner (synonym)."
+],
+"tip": "Novice = new; veteran = very old hand.",
+"img": null,
+"src": "HC 2022 Q83"
+},
+{
+"id": "hc22_084",
+"t": "en_oneword",
+"lv": 2,
+"q": "A piece of writing full of praise:",
+"o": [
+"panegyric",
+"obloquy",
+"sermon",
+"necrology"
+],
+"a": 0,
+"ex": [
+"Correct. Panegyric = speech or writing of high praise.",
+"Obloquy = strong criticism.",
+"Sermon = religious talk.",
+"Necrology = notice of death."
+],
+"tip": "Pan (all) + egyric = praise to all.",
+"img": null,
+"src": "HC 2022 Q84"
+},
+{
+"id": "hc22_085",
+"t": "en_vocab",
+"lv": 2,
+"q": "Meaning of \"taciturn\":",
+"o": [
+"Garrulous",
+"Gregarious",
+"Communicative",
+"Reticent"
+],
+"a": 3,
+"ex": [
+"Garrulous = talks too much (opposite).",
+"Gregarious = likes company.",
+"Communicative = talks easily.",
+"Correct. Taciturn = reserved, says little."
+],
+"tip": "Taciturn: \"tacit\" = silent.",
+"img": null,
+"src": "HC 2022 Q85"
+},
+{
+"id": "hc22_086",
+"t": "ma_reason",
+"lv": 2,
+"q": "Choose the pair in which the words are related differently:",
+"o": [
+"Oil : Lamp",
+"Power : Machine",
+"Oxygen : Life",
+"Water : Tap"
+],
+"a": 3,
+"ex": [
+"Oil runs the lamp.",
+"Power runs the machine.",
+"Oxygen keeps life going.",
+"Correct. Water does not run the tap; the tap gives out water."
+],
+"tip": "Find the odd relation.",
+"img": null,
+"src": "HC 2022 Q86"
+},
+{
+"id": "hc22_087",
+"t": "en_grammar",
+"lv": 2,
+"q": "Identify the correct sentence:",
+"o": [
+"I know that you would pass.",
+"I have known that you would pass.",
+"I will know that you would pass.",
+"I knew that you would pass."
+],
+"a": 3,
+"ex": [
+"\"Would\" needs a past main verb.",
+"Wrong tense pairing.",
+"Wrong tense pairing.",
+"Correct. Past \"knew\" goes with \"would\"."
+],
+"tip": "Knew ... would; know ... will.",
+"img": null,
+"src": "HC 2022 Q87"
+},
+{
+"id": "hc22_088",
+"t": "en_legal",
+"lv": 2,
+"q": "To \"abjure\" means to:",
+"o": [
+"renounce",
+"repeal",
+"impound",
+"impeach"
+],
+"a": 0,
+"ex": [
+"Correct. Abjure = give up formally, usually under oath.",
+"Repeal = cancel a law.",
+"Impound = take into custody.",
+"Impeach = charge a high official."
+],
+"tip": "Ab-jure = swear away.",
+"img": null,
+"src": "HC 2022 Q88"
+},
+{
+"id": "hc22_089",
+"t": "en_legal",
+"lv": 2,
+"q": "A criminal who has \"absconded\" is in:",
+"o": [
+"custody",
+"court",
+"detention",
+"hiding"
+],
+"a": 3,
+"ex": [
+"Custody means held by police; he has escaped it.",
+"A person in court is facing trial, not hiding.",
+"Detention means being held; he ran away instead.",
+"Correct. Abscond = run away and hide."
+],
+"tip": "Abscond = run away.",
+"img": null,
+"src": "HC 2022 Q89"
+},
+{
+"id": "hc22_090",
+"t": "en_idiom",
+"lv": 2,
+"q": "\"It never saw the light of day\" suggests that:",
+"o": [
+"it was visible only at night",
+"it was suppressed from view",
+"it was not legible",
+"it was not allowed in court"
+],
+"a": 1,
+"ex": [
+"The phrase is not about day or night literally.",
+"Correct. It was never made public or never happened.",
+"Not legible means hard to read.",
+"Inadmissible in court is a different idea."
+],
+"tip": "Never saw light = never came out.",
+"img": null,
+"src": "HC 2022 Q90"
+},
+{
+"id": "hc22_091",
+"t": "en_sentence",
+"lv": 2,
+"q": "Arrange: When he ... 1. did not know 2. he was nervous and 3. heard the hue and cry 4. what to do",
+"o": [
+"3, 2, 1, 4",
+"1, 4, 3, 2",
+"3, 2, 4, 1",
+"1, 3, 2, 4"
+],
+"a": 0,
+"ex": [
+"Correct. When he heard the hue and cry, he was nervous and did not know what to do.",
+"Does not make sense.",
+"\"what to do did not know\" is wrong.",
+"Does not make sense."
+],
+"tip": "Find the verb right after \"When he\".",
+"img": null,
+"src": "HC 2022 Q91"
+},
+{
+"id": "hc22_092",
+"t": "en_vocab",
+"lv": 2,
+"q": "\"Resolute\" is a synonym of:",
+"o": [
+"Complacent",
+"Recalcitrant",
+"Determined",
+"Undecided"
+],
+"a": 2,
+"ex": [
+"Complacent = too self-satisfied.",
+"Recalcitrant = stubbornly disobedient.",
+"Correct. Resolute = firm, determined.",
+"Undecided is the opposite of resolute."
+],
+"tip": "Resolute = resolved.",
+"img": null,
+"src": "HC 2022 Q92"
+},
+{
+"id": "hc22_093",
+"t": "en_legal",
+"lv": 2,
+"q": "\"Earnest money\" is:",
+"o": [
+"hard-earned income",
+"ill-gotten gains",
+"inherited wealth",
+"money to confirm a contract"
+],
+"a": 3,
+"ex": [
+"Hard-earned income is money you work for.",
+"Ill-gotten gains is money got dishonestly.",
+"Inherited wealth comes from parents.",
+"Correct. Advance money paid to show you are serious about a deal."
+],
+"tip": "Earnest = serious.",
+"img": null,
+"src": "HC 2022 Q93"
+},
+{
+"id": "hc22_094",
+"t": "en_legal",
+"lv": 2,
+"q": "\"Perjury\" refers to:",
+"o": [
+"trial by a group of peers",
+"trial by a bench of judges",
+"testifying under oath",
+"false testimony under oath"
+],
+"a": 3,
+"ex": [
+"That is trial by jury.",
+"That is a bench trial.",
+"Telling the truth under oath is not perjury.",
+"Correct. Perjury = lying in court after taking an oath."
+],
+"tip": "Perjury = per (through) + jury lies.",
+"img": null,
+"src": "HC 2022 Q94"
+},
+{
+"id": "hc22_095",
+"t": "en_idiom",
+"lv": 2,
+"q": "To \"defray expenses\" is to:",
+"o": [
+"delay expenses",
+"deny expenses",
+"meet expenses",
+"fight expenses"
+],
+"a": 2,
+"ex": [
+"To delay is to put off.",
+"To deny is to refuse.",
+"Correct. Defray = pay the cost.",
+"To fight is to oppose."
+],
+"tip": "Defray = pay.",
+"img": null,
+"src": "HC 2022 Q95"
+},
+{
+"id": "hc22_096",
+"t": "en_oneword",
+"lv": 2,
+"q": "A disease affecting many people in a community at the same time:",
+"o": [
+"Endemic",
+"Pandemic",
+"Epidemic",
+"Sporadic"
+],
+"a": 2,
+"ex": [
+"Endemic = always present in a region.",
+"Pandemic = spreads across the world.",
+"Correct. Epidemic = sudden spread in one community.",
+"Sporadic = scattered cases."
+],
+"tip": "Epi (upon) demos (people).",
+"img": null,
+"src": "HC 2022 Q96"
+},
+{
+"id": "hc22_097",
+"t": "en_rare",
+"lv": 2,
+"q": "\"Mariticide\" refers to the killing of:",
+"o": [
+"Husband",
+"Mother",
+"Mariner",
+"Uncle"
+],
+"a": 0,
+"ex": [
+"Correct. Maritus = husband in Latin.",
+"Killing a mother is matricide.",
+"Not a word for this.",
+"Killing an uncle is avunculicide."
+],
+"tip": "Marital = husband and wife.",
+"img": null,
+"src": "HC 2022 Q97"
+},
+{
+"id": "hc22_098",
+"t": "en_vocab",
+"lv": 2,
+"q": "\"Pagination\" refers to:",
+"o": [
+"making a pageant",
+"page numbers in a publication",
+"display in a pager",
+"tearing pages"
+],
+"a": 1,
+"ex": [
+"A pageant is a show or parade.",
+"A pager is an old message device.",
+"Tearing pages is not pagination.",
+"Tearing pages out is not pagination."
+],
+"tip": "Page + nation = page numbers.",
+"img": null,
+"src": "HC 2022 Q98"
+},
+{
+"id": "hc22_099",
+"t": "en_legal",
+"lv": 2,
+"q": "\"Wrongful confinement\" is:",
+"o": [
+"illegal restraint",
+"illegitimate pregnancy",
+"illicit relationship",
+"ill-advised conduct"
+],
+"a": 0,
+"ex": [
+"Correct. Keeping someone shut in without legal right (IPC 340, now BNS).",
+"Illegitimate pregnancy has nothing to do with confinement here.",
+"An illicit relationship is not confinement.",
+"Ill-advised conduct means unwise behaviour."
+],
+"tip": "Confine = shut in.",
+"img": null,
+"src": "HC 2022 Q99"
+},
+{
+"id": "hc22_100",
+"t": "en_idiom",
+"lv": 2,
+"q": "How do you manage with so little to eat? The correct replacement for \"manage\" is:",
+"o": [
+"get by",
+"get on",
+"get over",
+"get off"
+],
+"a": 0,
+"ex": [
+"Correct. Get by = manage to survive.",
+"Get on = be friendly / progress.",
+"Get over = recover.",
+"Get off = leave a vehicle."
+],
+"tip": "Get by = just manage.",
+"img": null,
+"src": "HC 2022 Q100"
+}
+]
+}
