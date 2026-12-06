@@ -105,6 +105,13 @@
    "date": "2026-12-06",
    "file": "week-2026-12-06.json",
    "kind": "weekly"
+  },
+  {
+   "id": "daily-2026-12-07",
+   "title": "High Court daily · 7 Dec 2026",
+   "date": "2026-12-07",
+   "file": "daily-2026-12-07.json",
+   "kind": "daily"
   }
  ]
 }
