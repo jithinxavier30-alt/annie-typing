@@ -1,0 +1,754 @@
+{
+ "id": "week-2026-12-06",
+ "title": "Weekly pack · 6 Dec 2026",
+ "date": "2026-12-06",
+ "kind": "weekly",
+ "questions": [
+  {
+   "id": "w261206_01",
+   "t": "en_legal",
+   "lv": 2,
+   "q": "What does the Latin phrase 'sub judice' mean?",
+   "o": [
+    "Decided long ago",
+    "Under consideration by a court",
+    "Against the law",
+    "Without any fee"
+   ],
+   "a": 1,
+   "ex": [
+    "A matter decided long ago and final is 'res judicata', not sub judice.",
+    "Correct! Sub judice means a case is still before a court, so people should not comment in a way that affects it.",
+    "Something against the law is 'illegal' or 'ultra vires' when beyond legal power.",
+    "Work done without any fee is 'pro bono'."
+   ],
+   "tip": "Sub = under, judice = judge. Under the judge's eyes.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261206_02",
+   "t": "en_legal",
+   "lv": 2,
+   "q": "An 'ex parte' order is one passed by a court",
+   "o": [
+    "in the presence of both parties",
+    "in the absence of one party",
+    "by a full bench of judges",
+    "after a public vote"
+   ],
+   "a": 1,
+   "ex": [
+    "When both sides are heard, it is called 'inter partes'.",
+    "Correct! Ex parte means 'from one side only'. The court decides when the other party is not present.",
+    "A bench of three or more judges is called a full bench, not ex parte.",
+    "Courts never decide cases by public vote."
+   ],
+   "tip": "Ex = out. The other party is OUT of the room.",
+   "img": null,
+   "rep": 2,
+   "src": "HC style"
+  },
+  {
+   "id": "w261206_03",
+   "t": "en_legal",
+   "lv": 2,
+   "q": "A lawyer who is not part of a case but is asked to help the court is called",
+   "o": [
+    "Amicus curiae",
+    "Locus standi",
+    "Habeas corpus",
+    "Mens rea"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Amicus curiae means 'friend of the court'.",
+    "Locus standi means the right to bring a case to court.",
+    "Habeas corpus is a writ meaning 'you may have the body', used against illegal detention.",
+    "Mens rea means a guilty mind, the intention to commit a crime."
+   ],
+   "tip": "Amicus sounds like amigo, a friend.",
+   "img": null,
+   "rep": 2,
+   "src": "HC style"
+  },
+  {
+   "id": "w261206_04",
+   "t": "en_grammar",
+   "lv": 1,
+   "q": "Change into passive voice: The judge delivered the verdict.",
+   "o": [
+    "The verdict is delivered by the judge.",
+    "The verdict was delivered by the judge.",
+    "The verdict has been delivered by the judge.",
+    "The verdict was being delivered by the judge."
+   ],
+   "a": 1,
+   "ex": [
+    "'Is delivered' is simple present passive, but the sentence is in the past.",
+    "Correct! Simple past active (delivered) becomes 'was or were plus past participle'.",
+    "'Has been delivered' is present perfect passive, for 'has delivered'.",
+    "'Was being delivered' is past continuous passive, for 'was delivering'."
+   ],
+   "tip": "Past stays past: delivered becomes was delivered.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261206_05",
+   "t": "en_grammar",
+   "lv": 1,
+   "q": "Change into indirect speech: He said, \"I am tired.\"",
+   "o": [
+    "He said that I am tired.",
+    "He said that he is tired.",
+    "He said that he was tired.",
+    "He said that he had been tired."
+   ],
+   "a": 2,
+   "ex": [
+    "The pronoun I must change to he to match the speaker.",
+    "The tense must move back one step because the reporting verb 'said' is in the past.",
+    "Correct! I becomes he, and am becomes was.",
+    "'Had been' is used when the direct speech is in past or present perfect, like 'I was tired'."
+   ],
+   "tip": "Said in past? Push the tense one step back: am to was.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261206_06",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Choose the correct sentence.",
+   "o": [
+    "If I knew it, I would have come.",
+    "If I had known it, I would have come.",
+    "If I had known it, I will come.",
+    "If I know it, I would have come."
+   ],
+   "a": 1,
+   "ex": [
+    "Mixing 'knew' with 'would have come' breaks the third conditional pattern.",
+    "Correct! Third conditional: If plus had plus past participle, would have plus past participle.",
+    "'Will come' belongs to the first conditional, not with 'had known'.",
+    "'If I know' is present and cannot pair with 'would have come'."
+   ],
+   "tip": "Had and have go together, like twins.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261206_07",
+   "t": "en_grammar",
+   "lv": 1,
+   "q": "Choose the correct question tag: Let's go for a walk, ___?",
+   "o": [
+    "shan't we",
+    "shall we",
+    "will we",
+    "don't we"
+   ],
+   "a": 1,
+   "ex": [
+    "Let's sentences take a positive tag even though we often expect a negative one.",
+    "Correct! Let's ... always takes 'shall we?'.",
+    "'Will we' is not used with let's.",
+    "'Don't we' is a tag for sentences with 'we go', not 'let's go'."
+   ],
+   "tip": "Let's go, shall we? Like a polite invitation.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261206_08",
+   "t": "en_grammar",
+   "lv": 1,
+   "q": "Fill in the blank: He is ___ honest man.",
+   "o": [
+    "a",
+    "an",
+    "the",
+    "no article"
+   ],
+   "a": 1,
+   "ex": [
+    "'A' is used before a consonant sound, but the h in honest is silent.",
+    "Correct! Honest starts with a vowel sound 'on', so we use 'an'.",
+    "'The' is for a particular person already known, not here.",
+    "A singular countable noun like man needs an article."
+   ],
+   "tip": "Silent h, say an: an hour, an honest man.",
+   "img": null,
+   "rep": 2,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261206_09",
+   "t": "en_grammar",
+   "lv": 1,
+   "q": "Fill in the blank: He was accused ___ theft.",
+   "o": [
+    "for",
+    "with",
+    "of",
+    "on"
+   ],
+   "a": 2,
+   "ex": [
+    "We say 'blamed for' or 'arrested for', but not accused for.",
+    "We say 'charged with' a crime, but not accused with.",
+    "Correct! The fixed phrase is 'accused of'.",
+    "'On' is not used with accused."
+   ],
+   "tip": "Accused OF, charged WITH.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261206_10",
+   "t": "en_rare",
+   "lv": 2,
+   "q": "Acrophobia is the fear of",
+   "o": [
+    "water",
+    "heights",
+    "crowds",
+    "closed spaces"
+   ],
+   "a": 1,
+   "ex": [
+    "Fear of water is hydrophobia (aquaphobia).",
+    "Correct! Acro means top or high, as in acrobat.",
+    "Fear of crowds is demophobia or enochlophobia.",
+    "Fear of closed spaces is claustrophobia."
+   ],
+   "tip": "Acrobats work high up: acrophobia is fear of heights.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261206_11",
+   "t": "en_rare",
+   "lv": 2,
+   "q": "Killing of one's own brother is called",
+   "o": [
+    "Patricide",
+    "Regicide",
+    "Fratricide",
+    "Homicide"
+   ],
+   "a": 2,
+   "ex": [
+    "Patricide is killing one's father.",
+    "Regicide is killing a king.",
+    "Correct! Frater means brother in Latin, like fraternity.",
+    "Homicide is killing any human being."
+   ],
+   "tip": "Fraternity is a brotherhood, so fratricide is killing a brother.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261206_12",
+   "t": "en_idiom",
+   "lv": 2,
+   "q": "What does the idiom 'to bury the hatchet' mean?",
+   "o": [
+    "To hide a weapon",
+    "To make peace",
+    "To start a fight",
+    "To dig a well"
+   ],
+   "a": 1,
+   "ex": [
+    "It is not about real weapons. It is a figure of speech.",
+    "Correct! It means to end a quarrel and become friendly again.",
+    "Starting a fight is 'to pick a quarrel'.",
+    "It has nothing to do with digging."
+   ],
+   "tip": "Put the axe under the ground and stop fighting.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261206_13",
+   "t": "en_oneword",
+   "lv": 2,
+   "q": "One who cannot be corrected or reformed is",
+   "o": [
+    "Incurable",
+    "Incorrigible",
+    "Invincible",
+    "Indelible"
+   ],
+   "a": 1,
+   "ex": [
+    "Incurable is used for a disease that cannot be cured.",
+    "Correct! Incorrigible means a person whose bad habits cannot be corrected.",
+    "Invincible means one who cannot be defeated.",
+    "Indelible means a mark that cannot be erased, like election ink."
+   ],
+   "tip": "In plus corrig, like correct: cannot be corrected.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261206_14",
+   "t": "en_spell",
+   "lv": 1,
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "Acommodation",
+    "Accomodation",
+    "Accommodation",
+    "Acomodation"
+   ],
+   "a": 2,
+   "ex": [
+    "This has one c and one m. Both letters must be doubled.",
+    "This has two c's but only one m.",
+    "Correct! Accommodation has double c and double m.",
+    "This has only one c and one m."
+   ],
+   "tip": "It is big enough to accommodate two Cs and two Ms.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261206_15",
+   "t": "en_legal",
+   "lv": 2,
+   "q": "'Res judicata' means",
+   "o": [
+    "A matter already finally decided by a court",
+    "A case filed in public interest",
+    "A crime against the state",
+    "A judge's private opinion"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! A case finally decided cannot be filed again between the same parties on the same issue.",
+    "A case filed for the public good is a Public Interest Litigation (PIL).",
+    "A crime against the state is like sedition or treason, not res judicata.",
+    "A judge's remark not needed for the decision is 'obiter dicta'."
+   ],
+   "tip": "Res = thing, judicata = judged. The thing is already judged.",
+   "img": null,
+   "rep": 2,
+   "src": "HC style"
+  },
+  {
+   "id": "w261206_16",
+   "t": "kerala",
+   "lv": 2,
+   "q": "Which is the northernmost wildlife sanctuary in Kerala?",
+   "o": [
+    "Chinnar",
+    "Aralam",
+    "Peechi Vazhani",
+    "Neyyar"
+   ],
+   "a": 1,
+   "ex": [
+    "Chinnar is in Idukki district and is famous for the grizzled giant squirrel.",
+    "Correct! Aralam Wildlife Sanctuary is in Kannur district, in the north of Kerala.",
+    "Peechi Vazhani is in Thrissur district, in central Kerala.",
+    "Neyyar is in Thiruvananthapuram district, near the southern end of Kerala."
+   ],
+   "tip": "Aralam in the north, Neyyar near the south. A to N, top to bottom.",
+   "img": "Aralam Wildlife Sanctuary",
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261206_17",
+   "t": "kerala",
+   "lv": 2,
+   "q": "Kerala's first bird sanctuary, Thattekkad, is named after which famous bird expert?",
+   "o": [
+    "Salim Ali",
+    "Induchoodan",
+    "Madhav Gadgil",
+    "M. S. Swaminathan"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Thattekkad in Ernakulam district is called the Salim Ali Bird Sanctuary.",
+    "K. K. Neelakantan, known as Induchoodan, was a Kerala bird writer, but the sanctuary is not named after him.",
+    "Madhav Gadgil is an ecologist who led the Western Ghats Ecology Expert Panel.",
+    "M. S. Swaminathan is known as the father of the Green Revolution in India."
+   ],
+   "tip": "Thattekkad Talks to Salim: the Birdman of India.",
+   "img": "Thattekkad Bird Sanctuary",
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261206_18",
+   "t": "kerala",
+   "lv": 2,
+   "q": "Chinnar Wildlife Sanctuary in Idukki is famous for which animal?",
+   "o": [
+    "Lion tailed macaque",
+    "Grizzled giant squirrel",
+    "Nilgiri tahr",
+    "Great Indian hornbill"
+   ],
+   "a": 1,
+   "ex": [
+    "The lion tailed macaque is best known from Silent Valley.",
+    "Correct! Chinnar protects the grizzled giant squirrel and lies in a dry rain shadow area.",
+    "The Nilgiri tahr is the star of Eravikulam National Park.",
+    "The Great Indian hornbill is the state bird of Kerala, not Chinnar's special animal."
+   ],
+   "tip": "Chinnar Cheers for the Chubby grey squirrel.",
+   "img": "Chinnar Wildlife Sanctuary",
+   "rep": 2,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261206_19",
+   "t": "kerala",
+   "lv": 2,
+   "q": "Which bird sanctuary in the middle of Kochi city is called the 'lungs of Kochi'?",
+   "o": [
+    "Kumarakom",
+    "Mangalavanam",
+    "Kadalundi",
+    "Pakshipathalam"
+   ],
+   "a": 1,
+   "ex": [
+    "Kumarakom bird sanctuary is in Kottayam district, on the banks of Vembanad lake.",
+    "Correct! Mangalavanam in Ernakulam is a small mangrove area in Kochi city and is Kerala's smallest sanctuary.",
+    "Kadalundi bird sanctuary is near the border of Malappuram and Kozhikode.",
+    "Pakshipathalam is in Wayanad district, on the Brahmagiri hills."
+   ],
+   "tip": "Mangalavanam: Mangroves in the Middle of the city.",
+   "img": "Mangalavanam Bird Sanctuary",
+   "rep": 2,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261206_20",
+   "t": "courts",
+   "lv": 1,
+   "q": "The High Court of Kerala has jurisdiction over Kerala and which Union Territory?",
+   "o": [
+    "Puducherry",
+    "Andaman and Nicobar Islands",
+    "Lakshadweep",
+    "Dadra and Nagar Haveli"
+   ],
+   "a": 2,
+   "ex": [
+    "Puducherry comes under the Madras High Court.",
+    "Andaman and Nicobar Islands come under the Calcutta High Court.",
+    "Correct! Lakshadweep comes under the Kerala High Court at Ernakulam.",
+    "Dadra and Nagar Haveli comes under the Bombay High Court."
+   ],
+   "tip": "Kerala looks out to sea at Lakshadweep.",
+   "img": "High Court of Kerala",
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261206_21",
+   "t": "polity",
+   "lv": 1,
+   "q": "Under which Article can a High Court issue writs like habeas corpus and mandamus?",
+   "o": [
+    "Article 32",
+    "Article 136",
+    "Article 226",
+    "Article 368"
+   ],
+   "a": 2,
+   "ex": [
+    "Article 32 gives the Supreme Court the power to issue writs for Fundamental Rights.",
+    "Article 136 is about Special Leave Petitions to the Supreme Court.",
+    "Correct! Article 226 gives High Courts writ power, wider than Article 32 because it also covers other legal rights.",
+    "Article 368 is about the amendment of the Constitution."
+   ],
+   "tip": "High Court 226, Supreme Court 32. 2 plus 2 plus 6 is ten, bigger power.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261206_22",
+   "t": "newlaws",
+   "lv": 1,
+   "q": "The Bharatiya Nyaya Sanhita, 2023 replaced which law?",
+   "o": [
+    "Indian Evidence Act, 1872",
+    "Indian Penal Code, 1860",
+    "Code of Criminal Procedure, 1973",
+    "Information Technology Act, 2000"
+   ],
+   "a": 1,
+   "ex": [
+    "The Indian Evidence Act was replaced by the Bharatiya Sakshya Adhiniyam, 2023.",
+    "Correct! BNS replaced the IPC and came into force on 1 July 2024.",
+    "CrPC was replaced by the Bharatiya Nagarik Suraksha Sanhita, 2023.",
+    "The IT Act, 2000 is still in force."
+   ],
+   "tip": "Nyaya means justice, about crimes and punishment, so it took the Penal Code's place.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261206_23",
+   "t": "newlaws",
+   "lv": 1,
+   "q": "Which new law replaced the Indian Evidence Act, 1872?",
+   "o": [
+    "Bharatiya Nyaya Sanhita",
+    "Bharatiya Nagarik Suraksha Sanhita",
+    "Bharatiya Sakshya Adhiniyam",
+    "Digital Personal Data Protection Act"
+   ],
+   "a": 2,
+   "ex": [
+    "BNS replaced the Indian Penal Code.",
+    "BNSS replaced the Code of Criminal Procedure, 1973.",
+    "Correct! Sakshya means evidence or witness. BSA came into force on 1 July 2024.",
+    "The DPDP Act, 2023 is about protecting personal data, not evidence."
+   ],
+   "tip": "Sakshi is a witness, so Sakshya is about evidence.",
+   "img": null,
+   "rep": 2,
+   "src": "HC style"
+  },
+  {
+   "id": "w261206_24",
+   "t": "cyber",
+   "lv": 2,
+   "q": "Section 66A of the IT Act, 2000 was struck down by the Supreme Court in 2015 in which case?",
+   "o": [
+    "Shreya Singhal v. Union of India",
+    "Kesavananda Bharati v. State of Kerala",
+    "Maneka Gandhi v. Union of India",
+    "K. S. Puttaswamy v. Union of India"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! The court said Section 66A, about offensive online messages, was vague and violated free speech.",
+    "Kesavananda Bharati (1973) gave the basic structure doctrine.",
+    "Maneka Gandhi (1978) widened the meaning of personal liberty under Article 21.",
+    "Puttaswamy (2017) declared privacy a Fundamental Right."
+   ],
+   "tip": "Sixty six A met Shreya Singhal: Speech Saved.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261206_25",
+   "t": "science",
+   "lv": 1,
+   "q": "Brass is an alloy of",
+   "o": [
+    "Copper and tin",
+    "Copper and zinc",
+    "Iron and carbon",
+    "Lead and tin"
+   ],
+   "a": 1,
+   "ex": [
+    "Copper and tin make bronze.",
+    "Correct! Brass is copper plus zinc.",
+    "Iron and carbon make steel.",
+    "Lead and tin make solder."
+   ],
+   "tip": "Brass has Zing from Zinc. Bronze keeps the Tin.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261206_26",
+   "t": "ma_arith",
+   "lv": 1,
+   "q": "The average of 5 numbers is 24. When one number is removed, the average of the rest is 22. Which number was removed?",
+   "o": [
+    "30",
+    "32",
+    "34",
+    "26"
+   ],
+   "a": 1,
+   "ex": [
+    "30 would leave a total of 90, giving an average of 22.5, not 22.",
+    "Correct! Total of 5 is 5 x 24 = 120. Total of 4 is 4 x 22 = 88. Removed = 120 minus 88 = 32.",
+    "34 would leave 86, and 86 divided by 4 is 21.5.",
+    "26 would leave 94, and 94 divided by 4 is 23.5."
+   ],
+   "tip": "Old total minus new total = the one who left.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261206_27",
+   "t": "ma_arith",
+   "lv": 1,
+   "q": "What is the simple interest on Rs 5000 at 8 percent per year for 3 years?",
+   "o": [
+    "Rs 1000",
+    "Rs 1200",
+    "Rs 1250",
+    "Rs 1500"
+   ],
+   "a": 1,
+   "ex": [
+    "Rs 1000 is the interest for 2.5 years, not 3.",
+    "Correct! SI = P x R x T divided by 100 = 5000 x 8 x 3 divided by 100 = 1200.",
+    "Rs 1250 would need a rate of about 8.33 percent.",
+    "Rs 1500 would need 10 percent per year."
+   ],
+   "tip": "SI = PRT over 100. Think 'Pretty Rabbit Talks'.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261206_28",
+   "t": "ma_arith",
+   "lv": 2,
+   "q": "The price of sugar rises by 25 percent. By what percent should a family reduce its use so that its spending stays the same?",
+   "o": [
+    "25 percent",
+    "20 percent",
+    "15 percent",
+    "30 percent"
+   ],
+   "a": 1,
+   "ex": [
+    "Reducing by 25 percent would make spending fall below the old amount.",
+    "Correct! Reduction = 25 divided by 125, times 100 = 20 percent.",
+    "15 percent is too small to balance a 25 percent rise.",
+    "30 percent is more than needed."
+   ],
+   "tip": "Rise r? Cut r divided by (100 plus r), times 100.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261206_29",
+   "t": "ma_reason",
+   "lv": 1,
+   "q": "If CAT is written as DBU, how is DOG written in that code?",
+   "o": [
+    "EPH",
+    "CNF",
+    "EOH",
+    "DPH"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Each letter moves one step forward: D to E, O to P, G to H.",
+    "CNF moves each letter one step back, the opposite rule.",
+    "EOH keeps the middle letter O unchanged, which breaks the rule.",
+    "DPH keeps the first letter D unchanged."
+   ],
+   "tip": "Plus one for every letter, like climbing one step.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261206_30",
+   "t": "ma_reason",
+   "lv": 2,
+   "q": "Pointing to a boy, Meera said, 'He is the son of my father's only son.' How is the boy related to Meera?",
+   "o": [
+    "Brother",
+    "Son",
+    "Nephew",
+    "Cousin"
+   ],
+   "a": 2,
+   "ex": [
+    "Her father's only son is her brother, so the boy is not her brother but her brother's son.",
+    "He is not Meera's son. Meera is a woman, so she is not her father's son.",
+    "Correct! Father's only son = Meera's brother. The brother's son is Meera's nephew.",
+    "A cousin would be the child of her uncle or aunt."
+   ],
+   "tip": "Break the chain from the end: father's only son is brother, his son is nephew.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  }
+ ],
+ "series": [
+  {
+   "id": "keralayatra",
+   "chapters": [
+    {
+     "id": "ky4",
+     "level": 2,
+     "title": "Wings and Wild Trails",
+     "photo": "Thattekkad Bird Sanctuary",
+     "pages": [
+      "Uncle Babu's old green jeep climbed the hills of Kannur. Today we go to the far north, he said. They reached Aralam, the northernmost wildlife sanctuary of Kerala. Tall trees covered the slopes of the Western Ghats. Butterflies drifted across the road in hundreds, all flying the same way. Kannan tried to count them and gave up. Meera wrote in her notebook, Aralam, Kannur, the top of the map.",
+      "Next morning they drove south to Thattekkad in Ernakulam, Kerala's first bird sanctuary. It sits between the branches of the Periyar river. The famous bird man Salim Ali loved this forest, so it is also called the Salim Ali Bird Sanctuary. A guide pointed up. A bright Malabar trogon sat still on a branch. Kannan whispered, it looks like it is wearing a red shirt.",
+      "Then the jeep went up to Chinnar in Idukki. Here the land was dry and rocky, with cactus and thorny bushes. This is a rain shadow area, Uncle explained. The mountains stop the rain clouds. High on a tree, a big grey squirrel with a bushy tail stared at them. That is the grizzled giant squirrel, said Uncle. Chinnar was made to protect it.",
+      "On the way home they stopped in the middle of Kochi city. Among the buses and buildings was a small green patch of mangroves full of birds. This is Mangalavanam, said Uncle, the smallest sanctuary in Kerala and the lungs of Kochi. Meera closed her notebook. Kannan looked at a map and frowned. Uncle, why is there a High Court building just next door?"
+     ],
+     "card": {
+      "title": "Kerala Sanctuaries",
+      "facts": [
+       "Aralam, Kannur: northernmost wildlife sanctuary of Kerala",
+       "Thattekkad, Ernakulam: first bird sanctuary, named after Salim Ali",
+       "Chinnar, Idukki: grizzled giant squirrel, rain shadow area",
+       "Mangalavanam, Kochi: smallest sanctuary, lungs of Kochi"
+      ]
+     },
+     "qs": [
+      "w261206_16",
+      "w261206_17",
+      "w261206_18"
+     ]
+    }
+   ]
+  }
+ ],
+ "lines": [
+  "Sub judice means a case is still before a court.",
+  "An ex parte order is passed when one party is absent.",
+  "Amicus curiae means a friend of the court.",
+  "Article 226 gives High Courts the power to issue writs.",
+  "Aralam in Kannur is the northernmost sanctuary of Kerala.",
+  "Thattekkad is the first bird sanctuary of Kerala.",
+  "Brass is made of copper and zinc.",
+  "The Bharatiya Sakshya Adhiniyam replaced the Evidence Act."
+ ],
+ "words": [
+  "incorrigible",
+  "accommodation",
+  "fratricide",
+  "acrophobia",
+  "verdict",
+  "sanctuary",
+  "mangroves",
+  "jurisdiction",
+  "hatchet",
+  "evidence"
+ ],
+ "repeats": {}
+}
