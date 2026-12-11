@@ -1,0 +1,124 @@
+{
+ "id": "write-2026-12-12",
+ "title": "Writing practice · 12 Dec 2026",
+ "date": "2026-12-12",
+ "kind": "writing",
+ "writing": {
+  "date": "2026-12-12",
+  "title": "Antibiotics, consumer rights and Lok Adalats",
+  "mins": 60,
+  "precis": {
+   "passage": "When antibiotics were first used in the 1940s, they changed medicine for ever. Infections that once killed people within days, such as pneumonia or an infected wound, could now be cured with a few tablets. Doctors began to perform bigger operations, and mothers became safer during childbirth, because the danger of infection was under control. Yet these wonder drugs are slowly losing their power.\nThe reason is simple. Bacteria multiply very fast, and every time an antibiotic is used, a few of them survive because of small changes in their genes. These survivors multiply and pass on their strength, until the drug no longer works against them. This is called antibiotic resistance. It happens naturally, but human habits have made it much faster.\nMany people take antibiotics for a cold or a fever caused by a virus, even though antibiotics do nothing against viruses. Others buy them from a shop without a doctor's note, or stop the course as soon as they feel better, leaving the strongest bacteria alive. On farms, antibiotics are often given to healthy chickens and cattle to make them grow faster, and the drugs then reach soil and water.\nIf this goes on, simple infections may again become deadly, and operations may become risky. The answer lies with everyone. Doctors should prescribe antibiotics only when they are truly needed. Shops should not sell them without a prescription. Patients should finish the full course and never share leftover tablets. Clean hands, safe water and vaccines also help, because every infection prevented is one less reason to use an antibiotic.",
+   "target": 87,
+   "title": "Saving Our Medicines",
+   "model": "Antibiotics changed medicine by curing deadly infections and making operations and childbirth safer, but they are losing their power. Bacteria that survive a drug multiply and pass on their strength, causing antibiotic resistance. Human habits speed this up: using antibiotics for viral illness, buying them without prescription, stopping the course early, and feeding them to farm animals. Unless this changes, simple infections may turn deadly again. Doctors, shops and patients must use antibiotics carefully, and hygiene and vaccines can prevent infections.",
+   "points": [
+    "Antibiotics transformed medicine but are losing their power",
+    "Surviving bacteria multiply and cause antibiotic resistance",
+    "Misuse speeds it up: viral illness, no prescription, stopping early, farm use",
+    "Simple infections may become deadly again",
+    "Careful use by doctors, shops and patients, plus hygiene and vaccines, is the answer"
+   ]
+  },
+  "comp": {
+   "passage": "Every one of us is a consumer. When we buy a packet of rice, pay for a mobile recharge or book a train ticket online, we have rights that the law protects. In India these rights are set out in the Consumer Protection Act, 2019, which replaced the older law of 1986 and came into force in July 2020.\nThe Act gives the consumer six main rights. These include the right to be protected from goods and services that are dangerous to life, the right to be informed about the quality, quantity and price of a product, the right to choose, the right to be heard, the right to seek a remedy, and the right to consumer education.\nIf a consumer is cheated, for example by a faulty product, a false advertisement or poor service, he or she can file a complaint before a Consumer Disputes Redressal Commission. There are three levels of these commissions, at the district, state and national level, and the level depends on the value of the goods or services. A complaint should normally be filed within two years. The new law allows the complaint to be filed where the consumer lives, and even online through the e Daakhil portal, so that ordinary people need not travel far or always hire a lawyer.\nThe 2019 Act also brought new ideas. It set up a Central Consumer Protection Authority to act against unfair trade practices and misleading advertisements, and it can hold celebrities responsible for endorsing false claims. It covers buying on the internet, and it makes the maker or seller liable if a defective product causes harm. Disputes can also be settled through mediation.\nLaws alone cannot protect us. A consumer who keeps the bill, reads the label and speaks up when cheated makes these rights real.",
+   "questions": [
+    {
+     "q": "Which law protects consumers in India today, and when did it come into force?",
+     "points": [
+      "The Consumer Protection Act, 2019",
+      "It replaced the 1986 Act and came into force in July 2020"
+     ]
+    },
+    {
+     "q": "Give three examples from the passage of everyday acts that make us consumers.",
+     "points": [
+      "Buying a packet of rice, paying for a mobile recharge, booking a train ticket online"
+     ]
+    },
+    {
+     "q": "Name any four rights of a consumer mentioned in the passage.",
+     "points": [
+      "Any four of: safety from dangerous goods, to be informed, to choose, to be heard, to seek a remedy, consumer education"
+     ]
+    },
+    {
+     "q": "What does the right to be informed mean?",
+     "points": [
+      "The consumer must be told about the quality, quantity and price of a product"
+     ]
+    },
+    {
+     "q": "Where can a cheated consumer file a complaint?",
+     "points": [
+      "Before a Consumer Disputes Redressal Commission at district, state or national level",
+      "The level depends on the value of the goods or services"
+     ]
+    },
+    {
+     "q": "Within what time should a complaint normally be filed?",
+     "points": [
+      "Within two years"
+     ]
+    },
+    {
+     "q": "How has the 2019 Act made it easier for ordinary people to complain?",
+     "points": [
+      "Complaint can be filed where the consumer lives",
+      "It can be filed online through e Daakhil, so no long travel and no lawyer always needed"
+     ]
+    },
+    {
+     "q": "What is the role of the Central Consumer Protection Authority?",
+     "points": [
+      "It acts against unfair trade practices and misleading advertisements",
+      "It can hold celebrities responsible for endorsing false claims"
+     ]
+    },
+    {
+     "q": "Which two other new ideas did the 2019 Act bring, besides the Authority?",
+     "points": [
+      "It covers online buying (e-commerce)",
+      "Product liability for makers or sellers of defective goods, and settlement by mediation"
+     ]
+    },
+    {
+     "q": "What is the central idea of the passage?",
+     "points": [
+      "The Consumer Protection Act, 2019 gives consumers clear rights and easy ways to get justice",
+      "But these rights become real only when alert consumers keep bills, read labels and speak up"
+     ]
+    }
+   ]
+  },
+  "essays": [
+   {
+    "topic": "Lok Adalats: justice without delay",
+    "points": [
+     "Lok Adalat means people's court; settles cases by compromise",
+     "Statutory basis in the Legal Services Authorities Act, 1987; no court fee",
+     "Award is final and binding, no appeal; reduces pending cases",
+     "Helps the poor with motor accident claims, bank loans, family disputes"
+    ]
+   },
+   {
+    "topic": "Online fraud and how to stay safe",
+    "points": [
+     "Common tricks: fake calls, OTP fraud, fake job offers, 'digital arrest'",
+     "Never share OTP, PIN or passwords; check links before clicking",
+     "Report quickly on the 1930 helpline or cybercrime.gov.in",
+     "Awareness in families and schools is the best shield"
+    ]
+   },
+   {
+    "topic": "My experience of a visit to a hospital",
+    "points": [
+     "Why you went and what you first noticed",
+     "The work of doctors, nurses and staff you saw",
+     "A lesson about health, patience or kindness",
+     "What could make our hospitals better"
+    ]
+   }
+  ]
+ }
+}
