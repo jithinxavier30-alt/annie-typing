@@ -170,21 +170,21 @@
    "t": "en_grammar",
    "lv": 2,
    "src": "HC style",
-   "q": "Choose the correct question tag: Let's go for a walk, ___?",
+   "q": "Choose the correct question tag: Hardly anyone believed his story, ___?",
    "o": [
-    "shall we",
-    "will you",
-    "don't we",
-    "won't we"
+    "didn't they",
+    "did they",
+    "did he",
+    "didn't he"
    ],
-   "a": 0,
+   "a": 1,
    "ex": [
-    "Correct! 'Let's' (let us) is a suggestion that includes the speaker, so the tag is 'shall we'.",
-    "'Will you' is the tag for an order: Open the door, will you?",
-    "'Don't we' is the tag for a positive 'we' sentence in present simple.",
-    "'Won't we' is the tag for 'we will ...'."
+    "'Hardly' already makes the sentence negative, so the tag cannot be negative too.",
+    "Correct! 'Hardly' is a negative word, so the tag is positive, and 'anyone' takes 'they'.",
+    "'Anyone' takes 'they' in tags, not 'he'.",
+    "Both the negative form and 'he' are wrong here."
    ],
-   "tip": "Let's → shall we.",
+   "tip": "Hardly, scarcely, seldom = negative → positive tag.",
    "img": null,
    "rep": 0
   },
@@ -285,21 +285,21 @@
    "t": "en_grammar",
    "lv": 2,
    "src": "SSC style",
-   "q": "I ___ in Kochi since 2020.",
+   "q": "The advocate ___ for the client for three hours when the judge finally called the case.",
    "o": [
-    "live",
-    "am living",
-    "have been living",
-    "was living"
+    "waited",
+    "has been waiting",
+    "had been waiting",
+    "is waiting"
    ],
    "a": 2,
    "ex": [
-    "Simple present cannot go with 'since 2020'.",
-    "Present continuous does not show an action that started in the past.",
-    "Correct! An action that began in the past and is still going on takes present perfect continuous with since or for.",
-    "'Was living' shows a finished past action, not one still going on."
+    "Simple past does not show the long wait before another past action.",
+    "Present perfect continuous links to now, but this story is in the past.",
+    "Correct! Past perfect continuous shows an action going on for some time before another past action.",
+    "Present tense does not fit a past story."
    ],
-   "tip": "Since / for + still going on = have been + ing.",
+   "tip": "Long action before another past action = had been + ing.",
    "img": null,
    "rep": 0
   },
@@ -446,21 +446,21 @@
    "t": "en_grammar",
    "lv": 2,
    "src": "HC style",
-   "q": "Unless you work hard, you ___ fail.",
+   "q": "Choose the correct sentence.",
    "o": [
-    "will",
-    "will not",
-    "would",
-    "would not"
+    "Unless you do not apply, you will not get the post.",
+    "Unless you apply, you will not get the post.",
+    "Unless you will apply, you will not get the post.",
+    "Unless you applied, you will not get the post."
    ],
-   "a": 0,
+   "a": 1,
    "ex": [
-    "Correct! 'Unless' already means 'if not', so the main clause stays positive: you will fail.",
-    "'Will not' would give a double negative and the opposite meaning.",
-    "'Would' belongs to an imagined (second) conditional.",
-    "Wrong tense and double negative."
+    "'Unless' already means 'if not', so 'do not' makes a double negative.",
+    "Correct! Unless + present simple, main clause with will.",
+    "We do not use 'will' in the unless clause.",
+    "Past 'applied' does not match 'will' in the main clause."
    ],
-   "tip": "Unless = if not. Never add another not.",
+   "tip": "Unless = if not; no extra not, no will.",
    "img": null,
    "rep": 0
   },
@@ -2309,21 +2309,21 @@
    "t": "ma_arith",
    "lv": 2,
    "src": "SSC style",
-   "q": "The average of 5 numbers is 24. If one number is removed, the average of the rest is 22. The removed number is:",
+   "q": "The average age of 6 clerks is 30 years. When the officer's age is added, the average rises by 2 years. The officer's age is:",
    "o": [
-    "28",
-    "30",
     "32",
-    "34"
+    "38",
+    "44",
+    "46"
    ],
    "a": 2,
    "ex": [
-    "Total 120 minus 88 is not 28.",
-    "Check: 120 minus 88 is 32, not 30.",
-    "Correct! 5 x 24 = 120, 4 x 22 = 88, 120 - 88 = 32.",
-    "34 is too big."
+    "32 is the new average, not the officer's age.",
+    "38 adds only 8, but the total must rise by 14.",
+    "Correct! Old total 6 x 30 = 180; new total 7 x 32 = 224; 224 - 180 = 44.",
+    "46 is too big."
    ],
-   "tip": "Removed = old total - new total.",
+   "tip": "New total minus old total.",
    "img": null,
    "rep": 0
   },
@@ -2493,21 +2493,21 @@
    "t": "ma_arith",
    "lv": 2,
    "src": "HC style",
-   "q": "What is the remainder when 2 to the power 10 is divided by 7?",
+   "q": "What is the remainder when 3 to the power 20 is divided by 8?",
    "o": [
     "1",
-    "2",
-    "4",
-    "6"
+    "3",
+    "5",
+    "7"
    ],
-   "a": 1,
+   "a": 0,
    "ex": [
-    "1 is wrong: 2 cubed gives 1, but 10 = 9 + 1.",
-    "Correct! 2 cubed = 8 leaves 1, so 2 to 9 leaves 1, and 2 to 10 leaves 2. Check: 1024 = 7 x 146 + 2.",
-    "4 is wrong.",
-    "6 is wrong."
+    "Correct! 3 squared = 9 leaves 1 on division by 8, so 3 to 20 = (9) to 10 leaves 1.",
+    "3 is the remainder for odd powers of 3.",
+    "5 is wrong.",
+    "7 is wrong."
    ],
-   "tip": "Find the cycle: powers of 2 mod 7 repeat in 3.",
+   "tip": "Find a power that leaves 1.",
    "img": null,
    "rep": 0
   },
@@ -2539,21 +2539,21 @@
    "t": "ma_reason",
    "lv": 2,
    "src": "SSC style",
-   "q": "If COURT is coded as DPVSU, how is JUDGE coded?",
+   "q": "If BENCH is coded as YVMXS, how is CLERK coded? (each letter is replaced by its opposite letter: A-Z, B-Y)",
    "o": [
-    "KVEHF",
-    "KTEHF",
-    "IVEHF",
-    "KVEGF"
+    "XOVIP",
+    "XOVJP",
+    "XNVIP",
+    "WOVIP"
    ],
    "a": 0,
    "ex": [
-    "Correct! Each letter moves one step forward: J K, U V, D E, G H, E F.",
-    "U plus 1 is V, not T.",
-    "J plus 1 is K, not I.",
-    "G plus 1 is H, not G."
+    "Correct! C-X, L-O, E-V, R-I, K-P.",
+    "R pairs with I, not J.",
+    "L pairs with O, not N.",
+    "C pairs with X, not W."
    ],
-   "tip": "Every letter +1.",
+   "tip": "Opposite pairs add to 27: C(3)+X(24).",
    "img": null,
    "rep": 0
   },
@@ -2585,21 +2585,21 @@
    "t": "ma_reason",
    "lv": 2,
    "src": "SSC style",
-   "q": "Ravi walks 5 km north, turns right and walks 3 km, then turns right and walks 5 km. How far is he from the start?",
+   "q": "Meena walks 6 km east, turns left and walks 8 km. How far is she from the starting point?",
    "o": [
-    "3 km",
-    "5 km",
-    "8 km",
-    "13 km"
+    "10 km",
+    "12 km",
+    "14 km",
+    "2 km"
    ],
    "a": 0,
    "ex": [
-    "Correct! He comes back level with the start, 3 km to the east.",
-    "5 km is wrong.",
-    "8 km is wrong.",
-    "13 km is the total walk, not distance."
+    "Correct! East then north makes a right angle; square root of 36 + 64 = 10 km.",
+    "12 km is wrong.",
+    "14 km is the total walk.",
+    "2 km is the difference, not the distance."
    ],
-   "tip": "Draw it; north and south cancel.",
+   "tip": "Right angle: 6, 8, 10 triangle.",
    "img": null,
    "rep": 0
   },
@@ -2608,21 +2608,21 @@
    "t": "ma_reason",
    "lv": 2,
    "src": "HC style",
-   "q": "Statements: All judges are lawyers. Some lawyers are writers. Conclusions: I. Some judges are writers. II. Some writers are lawyers.",
+   "q": "Statements: No clerk is a judge. All judges are graduates. Conclusions: I. Some graduates are judges. II. No clerk is a graduate.",
    "o": [
     "Only I follows",
     "Only II follows",
     "Both follow",
     "Neither follows"
    ],
-   "a": 1,
+   "a": 0,
    "ex": [
-    "The writers may be lawyers who are not judges, so I is not sure.",
-    "Correct! 'Some lawyers are writers' converts to 'some writers are lawyers'.",
-    "I does not follow.",
-    "II follows."
+    "Correct! All judges are graduates, so some graduates are judges.",
+    "Clerks may still be graduates who are not judges, so II is not sure.",
+    "II does not follow.",
+    "I follows."
    ],
-   "tip": "Some A are B = some B are A.",
+   "tip": "All A are B gives Some B are A.",
    "img": null,
    "rep": 0
   },
