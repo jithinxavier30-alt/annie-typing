@@ -1,0 +1,759 @@
+{
+ "id": "week-2026-12-13",
+ "title": "Weekly pack · 13 Dec 2026",
+ "date": "2026-12-13",
+ "kind": "weekly",
+ "questions": [
+  {
+   "id": "w261213_01",
+   "t": "en_vocab",
+   "lv": 2,
+   "q": "Choose the synonym of 'propitious'.",
+   "o": [
+    "Hostile",
+    "Auspicious",
+    "Careless",
+    "Tiny"
+   ],
+   "a": 1,
+   "ex": [
+    "Hostile means unfriendly, which is nearly the opposite of propitious.",
+    "Correct! Propitious means favourable, giving a good sign, so auspicious is the synonym.",
+    "Careless means not paying attention. It has nothing to do with good signs.",
+    "Tiny means very small. It is about size, not luck."
+   ],
+   "tip": "Propitious sounds like a 'pro' for you. It is on your side.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_02",
+   "t": "en_vocab",
+   "lv": 2,
+   "q": "Choose the synonym of 'hapless'.",
+   "o": [
+    "Unfortunate",
+    "Cheerful",
+    "Brave",
+    "Greedy"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Hapless means unlucky. Hap is an old word for luck, and less means without it.",
+    "Cheerful means happy, the opposite feeling of a hapless person.",
+    "Brave means having courage. A brave person can still be lucky or unlucky.",
+    "Greedy means wanting too much. It is a different idea."
+   ],
+   "tip": "Hap less means luck less.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_03",
+   "t": "en_idiom",
+   "lv": 2,
+   "q": "What does the idiom 'to pull someone's leg' mean?",
+   "o": [
+    "To hurt someone",
+    "To help someone walk",
+    "To tease someone in fun",
+    "To stop someone from leaving"
+   ],
+   "a": 2,
+   "ex": [
+    "The idiom is not about real pain. To hurt someone is literal.",
+    "Helping someone walk is a literal action, not the idiom.",
+    "Correct! To pull someone's leg is to joke with them by saying something untrue for fun.",
+    "Stopping someone from leaving is 'to hold someone back'."
+   ],
+   "tip": "Leg pulling is playful, like a friend's prank.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_04",
+   "t": "en_idiom",
+   "lv": 2,
+   "q": "'She tied herself up in knots before the interview.' The idiom means she:",
+   "o": [
+    "dressed very neatly",
+    "became very confused and anxious",
+    "refused to attend",
+    "arrived very early"
+   ],
+   "a": 1,
+   "ex": [
+    "Dressing neatly is about clothes. The idiom has no link to dress.",
+    "Correct! To tie yourself in knots means to get very worried or confused.",
+    "Refusing to attend would be 'to back out'.",
+    "Arriving early has nothing to do with knots or worry."
+   ],
+   "tip": "A knotted mind cannot think straight.",
+   "img": null,
+   "rep": 1,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_05",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Choose the passive form: 'The police caught the thief.'",
+   "o": [
+    "The thief is caught by the police.",
+    "The thief was caught by the police.",
+    "The thief has been caught by the police.",
+    "The thief had caught the police."
+   ],
+   "a": 1,
+   "ex": [
+    "'Is caught' is simple present passive. The original is in the past.",
+    "Correct! Simple past active 'caught' becomes 'was caught' in the passive.",
+    "'Has been caught' is present perfect passive, a different tense.",
+    "This changes the meaning. The doer and the receiver are swapped wrongly."
+   ],
+   "tip": "Past active, was plus V3 in passive.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_06",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Choose the active form: 'The letter had been written by Ravi.'",
+   "o": [
+    "Ravi wrote the letter.",
+    "Ravi has written the letter.",
+    "Ravi had written the letter.",
+    "Ravi was writing the letter."
+   ],
+   "a": 2,
+   "ex": [
+    "'Wrote' is simple past. 'Had been written' is past perfect.",
+    "'Has written' is present perfect, not past perfect.",
+    "Correct! 'Had been plus V3' in passive comes from 'had plus V3' in active.",
+    "'Was writing' is past continuous, a different tense."
+   ],
+   "tip": "Had been in passive, just had in active.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_07",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Choose the indirect speech: He said, \"I am tired.\"",
+   "o": [
+    "He said that I am tired.",
+    "He said that he is tired.",
+    "He said that he was tired.",
+    "He says that he was tired."
+   ],
+   "a": 2,
+   "ex": [
+    "The pronoun 'I' must change to 'he' in indirect speech.",
+    "When the reporting verb is past, 'am' must change to 'was'.",
+    "Correct! 'I' becomes 'he' and 'am' becomes 'was' because 'said' is past.",
+    "The reporting verb 'said' must not be changed to 'says'."
+   ],
+   "tip": "Said in the past, so am goes back to was.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261213_08",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Choose the indirect speech: The guard said to us, \"Do not touch the alarm.\"",
+   "o": [
+    "The guard told us not to touch the alarm.",
+    "The guard told us do not touch the alarm.",
+    "The guard said us not to touch the alarm.",
+    "The guard asked that we do not touch the alarm."
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! A negative order becomes 'told plus object plus not to plus verb'.",
+    "'Do not' stays as a direct order. It must become 'not to'.",
+    "'Said us' is wrong. With an object we use 'told us'.",
+    "This keeps 'do not' and sounds like a request, not an order."
+   ],
+   "tip": "Orders turn into told ... not to.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_09",
+   "t": "en_usage",
+   "lv": 2,
+   "q": "Replace the underlined words: 'The boy FELL DOWN FROM the wall.'",
+   "o": [
+    "fell off",
+    "fell out",
+    "fell over",
+    "fell for"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! 'Fell off' means dropped from the top of something, like a wall or a bike.",
+    "'Fell out' means had a quarrel, or dropped out from inside something.",
+    "'Fell over' means fell to the ground from a standing position.",
+    "'Fell for' means was tricked by, or fell in love with."
+   ],
+   "tip": "Off the wall, off the bike, off the horse.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_10",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Find the part with an error: The list of items (A) / are on the table (B) / near the door (C) / No error (D)",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "ex": [
+    "'The list of items' is correct. The subject is 'list'.",
+    "Correct! The subject is 'list', which is singular, so it should be 'is on the table'.",
+    "'Near the door' is a correct phrase of place.",
+    "There is an error, in part B."
+   ],
+   "tip": "Look past 'of items'. The real subject is the list.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261213_11",
+   "t": "en_grammar",
+   "lv": 1,
+   "q": "Fill in the blank: She is good ___ mathematics.",
+   "o": [
+    "in",
+    "at",
+    "on",
+    "with"
+   ],
+   "a": 1,
+   "ex": [
+    "'Good in' is a common mistake. Standard English uses 'good at' for a skill.",
+    "Correct! We say good at a subject or a skill.",
+    "'Good on' is used for clothes, as in 'it looks good on you'.",
+    "'Good with' is used for people or tools, as in 'good with children'."
+   ],
+   "tip": "Good AT maths, bad AT spelling.",
+   "img": null,
+   "rep": 2,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261213_12",
+   "t": "en_vocab",
+   "lv": 2,
+   "q": "Choose the antonym of 'extravagance'.",
+   "o": [
+    "Luxury",
+    "Waste",
+    "Thrift",
+    "Display"
+   ],
+   "a": 2,
+   "ex": [
+    "Luxury is close in meaning to extravagance, not opposite.",
+    "Waste is a result of extravagance, so it is similar.",
+    "Correct! Thrift means careful use of money, the opposite of spending too much.",
+    "Display, as in a showy display, is close to extravagance."
+   ],
+   "tip": "Extra spending versus thrifty saving.",
+   "img": null,
+   "rep": 1,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_13",
+   "t": "en_legal",
+   "lv": 2,
+   "q": "What is an 'obiter dictum' in a judgment?",
+   "o": [
+    "The final order of the court",
+    "A remark made by a judge in passing, not binding",
+    "A written request to a higher court",
+    "A punishment given for contempt"
+   ],
+   "a": 1,
+   "ex": [
+    "The binding reason for a decision is the 'ratio decidendi'.",
+    "Correct! Obiter dictum means a thing said by the way. It can guide but does not bind other courts.",
+    "A request to a higher court is an appeal or a petition.",
+    "Punishment for disrespecting a court is under contempt of court law."
+   ],
+   "tip": "Obiter, by the way. Ratio, the real reason.",
+   "img": null,
+   "rep": 2,
+   "src": "HC style"
+  },
+  {
+   "id": "w261213_14",
+   "t": "en_oneword",
+   "lv": 2,
+   "q": "One word for: a long period of history marked by important events",
+   "o": [
+    "Episode",
+    "Epoch",
+    "Epilogue",
+    "Epitaph"
+   ],
+   "a": 1,
+   "ex": [
+    "An episode is one event or one part of a series.",
+    "Correct! An epoch is a particular period of time in history.",
+    "An epilogue is a section at the end of a book or play.",
+    "An epitaph is words written on a tombstone."
+   ],
+   "tip": "Epoch is a big chunk of history. Epitaph is on a grave.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_15",
+   "t": "en_spell",
+   "lv": 1,
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "Acommodation",
+    "Accomodation",
+    "Accommodation",
+    "Acommmodation"
+   ],
+   "a": 2,
+   "ex": [
+    "One c is missing. The word has double c.",
+    "One m is missing. The word has double m.",
+    "Correct! Accommodation has double c and double m.",
+    "There are three m's here, one too many."
+   ],
+   "tip": "Accommodation is big enough for two c's and two m's.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261213_16",
+   "t": "polity",
+   "lv": 2,
+   "q": "How many members of the Rajya Sabha are nominated by the President?",
+   "o": [
+    "2",
+    "10",
+    "12",
+    "14"
+   ],
+   "a": 2,
+   "ex": [
+    "2 Anglo Indian members were once nominated to the Lok Sabha. That was ended in 2020.",
+    "10 is not the number in Article 80.",
+    "Correct! Under Article 80 the President nominates 12 members with knowledge of art, literature, science or social service.",
+    "14 is the number of days the Rajya Sabha can hold a money bill."
+   ],
+   "tip": "12 nominated, out of a maximum of 250.",
+   "img": "Rajya Sabha",
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261213_17",
+   "t": "polity",
+   "lv": 2,
+   "q": "Within how many days must the Rajya Sabha return a Money Bill to the Lok Sabha?",
+   "o": [
+    "7 days",
+    "14 days",
+    "30 days",
+    "6 months"
+   ],
+   "a": 1,
+   "ex": [
+    "7 days is too short. It is not the rule in Article 109.",
+    "Correct! The Rajya Sabha can only hold a Money Bill for 14 days. After that it is deemed passed.",
+    "30 days is a common wrong guess. It is not in the Constitution for money bills.",
+    "6 months is the gap allowed between two sessions of Parliament."
+   ],
+   "tip": "Money waits only two weeks.",
+   "img": "Parliament of India",
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261213_18",
+   "t": "polity",
+   "lv": 2,
+   "q": "Who presides over a joint sitting of both Houses of Parliament?",
+   "o": [
+    "The President",
+    "The Vice President",
+    "The Speaker of the Lok Sabha",
+    "The Prime Minister"
+   ],
+   "a": 2,
+   "ex": [
+    "The President calls a joint sitting under Article 108 but does not preside over it.",
+    "The Vice President chairs the Rajya Sabha but not the joint sitting.",
+    "Correct! The Speaker of the Lok Sabha presides over a joint sitting.",
+    "The Prime Minister leads the government but never presides over the House."
+   ],
+   "tip": "Article 108, the Speaker holds the chair.",
+   "img": "Parliament of India",
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261213_19",
+   "t": "geography",
+   "lv": 2,
+   "q": "The Narmada river rises at:",
+   "o": [
+    "Mahabaleshwar",
+    "Amarkantak",
+    "Trimbakeshwar",
+    "Talakaveri"
+   ],
+   "a": 1,
+   "ex": [
+    "Mahabaleshwar in Maharashtra is the source of the Krishna.",
+    "Correct! The Narmada rises at Amarkantak in Madhya Pradesh and flows west to the Arabian Sea.",
+    "Trimbakeshwar near Nashik is the source of the Godavari.",
+    "Talakaveri in Karnataka is the source of the Kaveri."
+   ],
+   "tip": "Amar for Narmada, the river that flows west.",
+   "img": "Amarkantak",
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_20",
+   "t": "history",
+   "lv": 2,
+   "q": "In which year did the East India Company get the Diwani of Bengal, Bihar and Orissa?",
+   "o": [
+    "1757",
+    "1764",
+    "1765",
+    "1793"
+   ],
+   "a": 2,
+   "ex": [
+    "1757 is the Battle of Plassey.",
+    "1764 is the Battle of Buxar.",
+    "Correct! After Buxar, the Treaty of Allahabad in 1765 gave the Company the right to collect revenue, the Diwani.",
+    "1793 is the year of the Permanent Settlement by Cornwallis."
+   ],
+   "tip": "Plassey 57, Buxar 64, Diwani 65.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_21",
+   "t": "history",
+   "lv": 2,
+   "q": "The Mansabdari system was introduced by:",
+   "o": [
+    "Babur",
+    "Akbar",
+    "Jahangir",
+    "Aurangzeb"
+   ],
+   "a": 1,
+   "ex": [
+    "Babur founded the Mughal empire in 1526 but did not set up this system.",
+    "Correct! Akbar gave every officer a rank called mansab, which fixed his pay and number of horsemen.",
+    "Jahangir continued the system started by his father.",
+    "Aurangzeb ruled later and the system had problems in his time."
+   ],
+   "tip": "Akbar ranked his men. Mansab means rank.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_22",
+   "t": "history",
+   "lv": 2,
+   "q": "The city of Firozabad near Delhi was founded by:",
+   "o": [
+    "Alauddin Khalji",
+    "Muhammad bin Tughlaq",
+    "Firoz Shah Tughlaq",
+    "Sikandar Lodi"
+   ],
+   "a": 2,
+   "ex": [
+    "Alauddin Khalji built Siri and the Alai Darwaza.",
+    "Muhammad bin Tughlaq shifted the capital to Daulatabad.",
+    "Correct! Firoz Shah Tughlaq built many towns, including Firozabad, also called Feroz Shah Kotla.",
+    "Sikandar Lodi founded the city of Agra."
+   ],
+   "tip": "Firoz built Firozabad, his name on the gate.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_23",
+   "t": "science",
+   "lv": 1,
+   "q": "Night blindness is caused by the lack of:",
+   "o": [
+    "Vitamin A",
+    "Vitamin B1",
+    "Vitamin C",
+    "Vitamin D"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Vitamin A is needed by the eye to see in dim light.",
+    "Lack of vitamin B1 causes beriberi.",
+    "Lack of vitamin C causes scurvy.",
+    "Lack of vitamin D causes rickets in children."
+   ],
+   "tip": "A for eyes. Carrots help you see at night.",
+   "img": "Carrot",
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_24",
+   "t": "culture",
+   "lv": 2,
+   "q": "The Mahari temple dance tradition is linked to which classical dance?",
+   "o": [
+    "Kuchipudi",
+    "Odissi",
+    "Manipuri",
+    "Sattriya"
+   ],
+   "a": 1,
+   "ex": [
+    "Kuchipudi comes from a village in Andhra Pradesh.",
+    "Correct! Maharis were temple dancers of the Jagannath temple at Puri, and Odissi grew from their dance.",
+    "Manipuri comes from Manipur and is linked to the Raas Leela.",
+    "Sattriya comes from the monasteries of Assam."
+   ],
+   "tip": "Mahari of Puri, mother of Odissi.",
+   "img": "Jagannath Temple, Puri",
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_25",
+   "t": "polity",
+   "lv": 2,
+   "q": "Fundamental Duties are given in which Part of the Constitution?",
+   "o": [
+    "Part III",
+    "Part IV",
+    "Part IVA",
+    "Part V"
+   ],
+   "a": 2,
+   "ex": [
+    "Part III has the Fundamental Rights.",
+    "Part IV has the Directive Principles.",
+    "Correct! Part IVA, Article 51A, was added by the 42nd Amendment in 1976. Courts cannot enforce these duties directly.",
+    "Part V deals with the Union government."
+   ],
+   "tip": "Duties came after the Directives, so IV plus A.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_26",
+   "t": "ma_arith",
+   "lv": 2,
+   "q": "A price is raised by 20 percent and then lowered by 20 percent. The net change is:",
+   "o": [
+    "No change",
+    "4 percent increase",
+    "4 percent decrease",
+    "2 percent decrease"
+   ],
+   "a": 2,
+   "ex": [
+    "The two 20 percent changes are on different bases, so they do not cancel.",
+    "The final price is lower, not higher.",
+    "Correct! Net change = 20 minus 20 minus (20 x 20 / 100) = minus 4, so a 4 percent decrease.",
+    "2 percent is a wrong use of the formula."
+   ],
+   "tip": "Same up and down by x percent, always a loss of x squared by 100.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_27",
+   "t": "ma_arith",
+   "lv": 2,
+   "q": "A boat goes 15 km/h downstream and 9 km/h upstream. The speed of the stream is:",
+   "o": [
+    "3 km/h",
+    "6 km/h",
+    "12 km/h",
+    "4 km/h"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Stream speed = (15 minus 9) / 2 = 3 km/h.",
+    "6 is the difference, but you must divide it by 2.",
+    "12 km/h is the speed of the boat in still water, (15 + 9) / 2.",
+    "4 does not come from any correct formula here."
+   ],
+   "tip": "Boat is the half sum, stream is the half difference.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_28",
+   "t": "ma_arith",
+   "lv": 2,
+   "q": "A invests Rs 4000 for 12 months and B invests Rs 6000 for 6 months. Their profit ratio is:",
+   "o": [
+    "2 : 3",
+    "4 : 3",
+    "3 : 4",
+    "1 : 1"
+   ],
+   "a": 1,
+   "ex": [
+    "2 : 3 only compares money, not time.",
+    "Correct! 4000 x 12 = 48000 and 6000 x 6 = 36000, so 48 : 36 = 4 : 3.",
+    "This is the ratio turned upside down.",
+    "The money times months are not equal, so it is not 1 : 1."
+   ],
+   "tip": "Profit share is money times months.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_29",
+   "t": "ma_arith",
+   "lv": 2,
+   "q": "Each interior angle of a regular hexagon is:",
+   "o": [
+    "108 degrees",
+    "120 degrees",
+    "135 degrees",
+    "144 degrees"
+   ],
+   "a": 1,
+   "ex": [
+    "108 degrees is for a regular pentagon.",
+    "Correct! Interior angle = (6 minus 2) x 180 / 6 = 120 degrees.",
+    "135 degrees is for a regular octagon.",
+    "144 degrees is for a regular decagon."
+   ],
+   "tip": "Hexagon, honeycomb, 120.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261213_30",
+   "t": "ma_reason",
+   "lv": 2,
+   "q": "Ravi walks 5 km north, turns right and walks 3 km, then turns right and walks 5 km. Where is he now from the start?",
+   "o": [
+    "3 km west",
+    "3 km east",
+    "5 km south",
+    "8 km east"
+   ],
+   "a": 1,
+   "ex": [
+    "After the first right turn he faced east, so he is not west.",
+    "Correct! North 5, east 3, then south 5 brings him back level with the start, 3 km to the east.",
+    "The north and south walks cancel out, so he is not south.",
+    "8 km adds two different directions wrongly."
+   ],
+   "tip": "Draw it. Right from north is east.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  }
+ ],
+ "series": [
+  {
+   "id": "parliament",
+   "chapters": [
+    {
+     "id": "tp4",
+     "level": 2,
+     "title": "Two Houses, One Chair",
+     "photo": "Parliament of India",
+     "pages": [
+      "Meera came back to the old hall with Kannan. The brass lamp blinked and woke up. You brought a friend, it said. Good. Today I will tell you about the two Houses. The Lok Sabha is the House of the People. Its members are chosen by voters. The Rajya Sabha is the Council of States. Kannan asked, why two Houses? To think twice before making a law, the lamp smiled.",
+      "The Rajya Sabha can have at most 250 members, said the lamp. Of these, the President nominates 12 people who are famous in art, literature, science or social service. This is in Article 80. The Rajya Sabha never dissolves. One third of its members retire every two years. Kannan whispered, so it is always awake, just like you, lamp.",
+      "Now, money, said the lamp. A Money Bill can start only in the Lok Sabha. The Speaker decides if a bill is a Money Bill. The Rajya Sabha can keep it for only 14 days. After that, it is taken as passed. So the House of the People holds the purse, said Meera. Exactly, said the lamp, glowing brighter.",
+      "But what if the two Houses fight over an ordinary bill? asked Kannan. Then the President can call a joint sitting under Article 108, said the lamp. Both Houses sit together, and the Speaker of the Lok Sabha takes the chair. Suddenly the hall doors creaked. Someone is coming, hissed the lamp. Hide behind the big wooden chair, quick."
+     ],
+     "card": {
+      "title": "Two Houses of Parliament",
+      "facts": [
+       "Lok Sabha: House of the People. Rajya Sabha: Council of States",
+       "Rajya Sabha: max 250, 12 nominated by President (Article 80), permanent House",
+       "Money Bill: only in Lok Sabha, Speaker certifies, Rajya Sabha can hold 14 days",
+       "Joint sitting: Article 108, called by President, Speaker presides"
+      ]
+     },
+     "qs": [
+      "w261213_16",
+      "w261213_17",
+      "w261213_18"
+     ]
+    }
+   ]
+  }
+ ],
+ "lines": [
+  "The Narmada rises at Amarkantak and flows west into the Arabian Sea.",
+  "Akbar gave every officer a rank called a mansab.",
+  "The Company got the Diwani of Bengal in 1765 after the Battle of Buxar.",
+  "Lack of vitamin A causes night blindness.",
+  "The Rajya Sabha can hold a Money Bill for only 14 days.",
+  "The Speaker of the Lok Sabha presides over a joint sitting of Parliament.",
+  "An obiter dictum is a remark made by a judge in passing.",
+  "Fundamental Duties are in Part IVA, Article 51A, of the Constitution."
+ ],
+ "words": [
+  "propitious",
+  "hapless",
+  "thrift",
+  "epoch",
+  "obiter",
+  "amarkantak",
+  "mansab",
+  "diwani",
+  "firozabad",
+  "mahari"
+ ],
+ "repeats": {
+  "w261129_03": 2,
+  "d261210_096": 2,
+  "d261211_044": 2,
+  "h_tb1b": 2
+ }
+}
