@@ -170,21 +170,21 @@
    "t": "en_grammar",
    "lv": 2,
    "src": "PSC style",
-   "q": "Fill in the blank: Ten kilometres ______ a long distance to walk to court.",
+   "q": "Fill in the blank: The news of the two verdicts ______ spread quickly.",
    "o": [
-    "were",
-    "have been",
     "are",
-    "is"
+    "were",
+    "have",
+    "has"
    ],
    "a": 3,
    "ex": [
-    "Were is plural and past.",
-    "Have been is plural.",
-    "Are treats the kilometres one by one, but here it is one total distance.",
-    "Correct! A plural amount of distance, money or time seen as one whole takes a singular verb."
+    "Are is plural.",
+    "Were is plural.",
+    "Have is plural, but news is singular though it ends in s.",
+    "Correct! News is an uncountable noun and takes a singular verb."
    ],
-   "tip": "Ten kilometres, five hundred rupees, two hours: one amount, singular verb.",
+   "tip": "News, physics, mathematics: s at the end, but singular.",
    "img": null,
    "rep": 0
   },
