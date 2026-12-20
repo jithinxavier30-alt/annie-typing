@@ -1,0 +1,755 @@
+{
+ "id": "week-2026-12-20",
+ "title": "Weekly pack · 20 Dec 2026",
+ "date": "2026-12-20",
+ "kind": "weekly",
+ "questions": [
+  {
+   "id": "w261220_01",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Choose the passive form: 'Who wrote this letter?'",
+   "o": [
+    "Who was this letter written?",
+    "By whom was this letter written?",
+    "By whom this letter was written?",
+    "Who has written this letter by?"
+   ],
+   "a": 1,
+   "ex": [
+    "This drops 'by whom', so the doer is missing.",
+    "Correct! 'Who' becomes 'by whom' and the question keeps the order was + subject + past participle.",
+    "This is a statement order, not a question order. A question needs 'was' before the subject.",
+    "'By' cannot sit alone at the end with 'who'. This is broken grammar."
+   ],
+   "tip": "Who goes to By whom. Then was, then the thing, then written.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261220_02",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Change to indirect speech: He said, \"I am tired.\"",
+   "o": [
+    "He said that he is tired.",
+    "He said that I was tired.",
+    "He said that he was tired.",
+    "He told that he had been tired."
+   ],
+   "a": 2,
+   "ex": [
+    "Reporting verb 'said' is in past, so 'is' must change to 'was'.",
+    "'I' must change to 'he' because the speaker is he.",
+    "Correct! I becomes he, and am becomes was.",
+    "'Told' needs an object (told me), and 'am' becomes 'was', not 'had been'."
+   ],
+   "tip": "Past reporting verb pushes the tense one step back: am to was.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261220_03",
+   "t": "en_grammar",
+   "lv": 1,
+   "q": "Add the correct tag: Let's go for a walk, ___?",
+   "o": [
+    "shall we",
+    "will you",
+    "don't we",
+    "won't we"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! A sentence starting with Let's always takes the tag 'shall we'.",
+    "'Will you' is used for orders like 'Open the door, will you?'",
+    "'Don't we' is for statements with 'we do'. Let's is a suggestion.",
+    "'Won't we' is used with 'we will'. It is not used after Let's."
+   ],
+   "tip": "Let's ends with shall we. Both start with a soft s sound.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261220_04",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Fill in the blank: If I had known about the meeting, I ___ come.",
+   "o": [
+    "will",
+    "would",
+    "would have",
+    "had"
+   ],
+   "a": 2,
+   "ex": [
+    "'Will' is for the first conditional (If I know, I will come).",
+    "'Would' alone is for the second conditional (If I knew, I would come).",
+    "Correct! Had + past participle in the if part needs would have + past participle. This is the third conditional.",
+    "'Had come' cannot be the result part of a conditional."
+   ],
+   "tip": "Had in the if part, would have in the main part. Both are about the past.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261220_05",
+   "t": "en_grammar",
+   "lv": 1,
+   "q": "Choose the correct article: He is ___ honest man.",
+   "o": [
+    "a",
+    "an",
+    "the",
+    "no article"
+   ],
+   "a": 1,
+   "ex": [
+    "'A' is used before a consonant sound. Honest starts with a vowel sound because h is silent.",
+    "Correct! The h in honest is silent, so it begins with the sound o. Use 'an'.",
+    "'The' points to a known person. Here we only describe a man.",
+    "A singular countable noun like man needs an article."
+   ],
+   "tip": "Hour, honest, heir, honour. Silent h takes an.",
+   "img": null,
+   "rep": 2,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261220_06",
+   "t": "en_grammar",
+   "lv": 1,
+   "q": "Fill in the blank: My brother is senior ___ me.",
+   "o": [
+    "than",
+    "to",
+    "from",
+    "over"
+   ],
+   "a": 1,
+   "ex": [
+    "Senior, junior, superior and inferior never take 'than'.",
+    "Correct! Latin comparatives like senior and junior take 'to'.",
+    "'From' is used with different, not with senior.",
+    "'Over' is not used with senior in standard English."
+   ],
+   "tip": "Senior, junior, superior, inferior, prior. All go to 'to'.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261220_07",
+   "t": "en_legal",
+   "lv": 2,
+   "q": "What does 'sub judice' mean?",
+   "o": [
+    "A judge who is junior",
+    "A matter under consideration of a court",
+    "A case already decided",
+    "A judgment given in absence"
+   ],
+   "a": 1,
+   "ex": [
+    "A junior judge is not called sub judice. Sub means under, not junior here.",
+    "Correct! Sub judice means under judgment. Such a matter is still before a court, so people should not prejudge it.",
+    "A decided case is called res judicata, not sub judice.",
+    "A decision in someone's absence is called ex parte."
+   ],
+   "tip": "Sub means under. Judice means judge. Still under the judge.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261220_08",
+   "t": "en_legal",
+   "lv": 2,
+   "q": "In law, a 'caveat' is",
+   "o": [
+    "a formal notice asking a court not to pass an order without hearing the person",
+    "a final order of the Supreme Court",
+    "a promise to pay money",
+    "a kind of prison sentence"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! A caveat is a warning notice. In civil cases it is filed under Section 148A of the Code of Civil Procedure.",
+    "A final order is called a decree or judgment.",
+    "A written promise to pay is a promissory note.",
+    "A prison sentence is called imprisonment, not a caveat."
+   ],
+   "tip": "Caveat in Latin means let him beware. Court, beware, hear me first.",
+   "img": null,
+   "rep": 2,
+   "src": "HC style"
+  },
+  {
+   "id": "w261220_09",
+   "t": "en_legal",
+   "lv": 2,
+   "q": "'Ex parte' means",
+   "o": [
+    "by agreement of both sides",
+    "from one side, in the absence of the other party",
+    "after the case ends",
+    "by the order of the President"
+   ],
+   "a": 1,
+   "ex": [
+    "Agreement of both sides is a consent decree or compromise.",
+    "Correct! An ex parte order is made after hearing only one side, because the other side did not appear.",
+    "'After the fact' is ex post facto, not ex parte.",
+    "Presidential orders have nothing to do with this Latin term."
+   ],
+   "tip": "Ex means from, parte means party. From one party only.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261220_10",
+   "t": "en_rare",
+   "lv": 2,
+   "q": "'Acrophobia' is the fear of",
+   "o": [
+    "water",
+    "heights",
+    "open spaces",
+    "closed spaces"
+   ],
+   "a": 1,
+   "ex": [
+    "Fear of water is hydrophobia (aqua means water too).",
+    "Correct! Acro means top or high, as in acrobat. Acrophobia is fear of heights.",
+    "Fear of open or crowded places is agoraphobia.",
+    "Fear of closed spaces is claustrophobia."
+   ],
+   "tip": "An acrobat works high up. Acrophobia fears high places.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261220_11",
+   "t": "en_rare",
+   "lv": 2,
+   "q": "'Regicide' means the killing of",
+   "o": [
+    "a brother",
+    "a king",
+    "a father",
+    "oneself"
+   ],
+   "a": 1,
+   "ex": [
+    "Killing of a brother is fratricide.",
+    "Correct! Rex or regis means king, as in regal. Regicide is killing a king.",
+    "Killing of a father is patricide.",
+    "Killing oneself is called suicide."
+   ],
+   "tip": "Regal is royal. Regicide kills the royal.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261220_12",
+   "t": "en_idiom",
+   "lv": 1,
+   "q": "'To bury the hatchet' means",
+   "o": [
+    "to hide a weapon",
+    "to make peace",
+    "to start a fight",
+    "to work very hard"
+   ],
+   "a": 1,
+   "ex": [
+    "The idiom is not about real weapons. Its meaning is figurative.",
+    "Correct! It means to end a quarrel and become friends again.",
+    "Starting a fight is to pick a quarrel or cross swords.",
+    "Working hard is to burn the midnight oil."
+   ],
+   "tip": "Put the axe under the ground, and the fight is over.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261220_13",
+   "t": "en_oneword",
+   "lv": 1,
+   "q": "One word for 'a person who cannot be corrected':",
+   "o": [
+    "Invincible",
+    "Incorrigible",
+    "Inaudible",
+    "Inevitable"
+   ],
+   "a": 1,
+   "ex": [
+    "Invincible means one who cannot be defeated.",
+    "Correct! Incorrigible means a person whose bad habits cannot be corrected.",
+    "Inaudible means something that cannot be heard.",
+    "Inevitable means something that cannot be avoided."
+   ],
+   "tip": "In plus corrigible. Corrigible sounds like correctable.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261220_14",
+   "t": "en_spell",
+   "lv": 1,
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "Acommodation",
+    "Accomodation",
+    "Accommodation",
+    "Acomodation"
+   ],
+   "a": 2,
+   "ex": [
+    "This has only one c. The word needs two c's.",
+    "This has only one m. The word needs two m's.",
+    "Correct! Accommodation has double c and double m.",
+    "This misses both double letters."
+   ],
+   "tip": "Accommodation is big enough to hold two c's and two m's.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261220_15",
+   "t": "en_vocab",
+   "lv": 1,
+   "q": "Choose the correct collective noun: a ___ of lions.",
+   "o": [
+    "herd",
+    "pride",
+    "pack",
+    "flock"
+   ],
+   "a": 1,
+   "ex": [
+    "Herd is for cattle or elephants.",
+    "Correct! A group of lions is called a pride.",
+    "Pack is for wolves or dogs.",
+    "Flock is for sheep or birds."
+   ],
+   "tip": "The lion is a proud king, so lions make a pride.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261220_16",
+   "t": "science",
+   "lv": 2,
+   "q": "In the story, Meera's eye could see near things but not far ones. This defect, myopia, is corrected using a",
+   "o": [
+    "convex lens",
+    "concave lens",
+    "cylindrical lens",
+    "plane glass"
+   ],
+   "a": 1,
+   "ex": [
+    "A convex lens corrects hypermetropia, long sightedness.",
+    "Correct! In myopia the image forms in front of the retina. A concave lens spreads light and pushes the image back onto the retina.",
+    "A cylindrical lens corrects astigmatism.",
+    "Plane glass does not bend light enough to correct any defect."
+   ],
+   "tip": "My o pia, short sight. Concave caves in, and it helps the short sighted.",
+   "img": "Myopia",
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261220_17",
+   "t": "science",
+   "lv": 2,
+   "q": "The SI unit of the power of a lens is",
+   "o": [
+    "watt",
+    "dioptre",
+    "lux",
+    "candela"
+   ],
+   "a": 1,
+   "ex": [
+    "Watt is the unit of power in the sense of energy per second.",
+    "Correct! Power of a lens is 1 divided by focal length in metres, and its unit is the dioptre.",
+    "Lux is the unit of illuminance.",
+    "Candela is the unit of luminous intensity."
+   ],
+   "tip": "Dioptre for eyes. Doctor of eyes writes dioptre.",
+   "img": "Dioptre",
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261220_18",
+   "t": "science",
+   "lv": 2,
+   "q": "The sky looks blue mainly because of",
+   "o": [
+    "reflection of the sea",
+    "scattering of sunlight by air molecules",
+    "total internal reflection",
+    "refraction by clouds"
+   ],
+   "a": 1,
+   "ex": [
+    "The sky is blue even over deserts. It is not a reflection of the sea.",
+    "Correct! Short blue waves are scattered much more than red waves by tiny air molecules. This is Rayleigh scattering.",
+    "Total internal reflection explains sparkling diamonds and optical fibres.",
+    "Clouds look white because they scatter all colours equally."
+   ],
+   "tip": "Blue bounces about. Scattering makes the sky blue.",
+   "img": "Rayleigh scattering",
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261220_19",
+   "t": "courts",
+   "lv": 1,
+   "q": "The High Court of Kerala is located in",
+   "o": [
+    "Thiruvananthapuram",
+    "Kochi (Ernakulam)",
+    "Kozhikode",
+    "Thrissur"
+   ],
+   "a": 1,
+   "ex": [
+    "Thiruvananthapuram is the capital and has the Secretariat, but not the High Court.",
+    "Correct! The High Court of Kerala sits at Ernakulam in Kochi. It was set up on 1 November 1956.",
+    "Kozhikode has district courts but not the High Court.",
+    "Thrissur is called the cultural capital, not the seat of the High Court."
+   ],
+   "tip": "Capital in the south, court in Kochi.",
+   "img": "High Court of Kerala",
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261220_20",
+   "t": "polity",
+   "lv": 2,
+   "q": "Which Article lets High Courts issue writs?",
+   "o": [
+    "Article 32",
+    "Article 226",
+    "Article 136",
+    "Article 368"
+   ],
+   "a": 1,
+   "ex": [
+    "Article 32 lets the Supreme Court issue writs for fundamental rights.",
+    "Correct! Article 226 lets High Courts issue writs, and its power is wider than Article 32.",
+    "Article 136 is about special leave petitions to the Supreme Court.",
+    "Article 368 is about amending the Constitution."
+   ],
+   "tip": "226 is twice as big as some numbers. High Court writ power is wider.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261220_21",
+   "t": "newlaws",
+   "lv": 1,
+   "q": "The Bharatiya Nyaya Sanhita, 2023 replaced which law?",
+   "o": [
+    "Code of Criminal Procedure",
+    "Indian Penal Code",
+    "Indian Evidence Act",
+    "Code of Civil Procedure"
+   ],
+   "a": 1,
+   "ex": [
+    "CrPC was replaced by the Bharatiya Nagarik Suraksha Sanhita.",
+    "Correct! BNS replaced the Indian Penal Code, 1860, from 1 July 2024.",
+    "The Evidence Act was replaced by the Bharatiya Sakshya Adhiniyam.",
+    "The Code of Civil Procedure was not replaced."
+   ],
+   "tip": "Nyaya means justice, penal law. Suraksha is procedure, Sakshya is evidence.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261220_22",
+   "t": "kerala",
+   "lv": 2,
+   "q": "The Vaikom Satyagraha, for the right to use roads near the Vaikom temple, took place in",
+   "o": [
+    "1920 to 1921",
+    "1924 to 1925",
+    "1931 to 1932",
+    "1936 to 1937"
+   ],
+   "a": 1,
+   "ex": [
+    "1920 to 1921 was the Non Cooperation Movement period.",
+    "Correct! It began on 30 March 1924 and ended in November 1925.",
+    "1931 to 1932 was the Guruvayur Satyagraha.",
+    "1936 was the year of the Temple Entry Proclamation in Travancore."
+   ],
+   "tip": "Vaikom 24, Guruvayur 31, Temple Entry 36.",
+   "img": "Vaikom",
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261220_23",
+   "t": "polity",
+   "lv": 1,
+   "q": "The right to life and personal liberty is given in",
+   "o": [
+    "Article 14",
+    "Article 19",
+    "Article 21",
+    "Article 32"
+   ],
+   "a": 2,
+   "ex": [
+    "Article 14 gives equality before law.",
+    "Article 19 gives six freedoms like speech and movement.",
+    "Correct! Article 21 says no one shall lose life or personal liberty except by procedure established by law.",
+    "Article 32 is the right to constitutional remedies."
+   ],
+   "tip": "21 is the age of a young life. Article 21 protects life.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261220_24",
+   "t": "cyber",
+   "lv": 2,
+   "q": "Section 66A of the IT Act, 2000 was struck down by the Supreme Court in",
+   "o": [
+    "Puttaswamy case",
+    "Shreya Singhal case",
+    "Vishaka case",
+    "Kesavananda Bharati case"
+   ],
+   "a": 1,
+   "ex": [
+    "The Puttaswamy case (2017) declared privacy a fundamental right.",
+    "Correct! In Shreya Singhal v Union of India (2015) the court struck down Section 66A for harming free speech.",
+    "The Vishaka case (1997) gave guidelines on sexual harassment at work.",
+    "Kesavananda Bharati (1973) gave the basic structure doctrine."
+   ],
+   "tip": "Shreya spoke freely online, so 66A had to go.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261220_25",
+   "t": "geography",
+   "lv": 1,
+   "q": "The longest river in Kerala is",
+   "o": [
+    "Bharathapuzha",
+    "Pamba",
+    "Periyar",
+    "Chaliyar"
+   ],
+   "a": 2,
+   "ex": [
+    "Bharathapuzha is the second longest and is called the Nila.",
+    "Pamba is the third longest and flows past Sabarimala.",
+    "Correct! Periyar is the longest at about 244 km and is called the lifeline of Kerala.",
+    "Chaliyar flows in the Malappuram and Kozhikode area."
+   ],
+   "tip": "Periyar, the periya or big river.",
+   "img": "Periyar River",
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261220_26",
+   "t": "ma_arith",
+   "lv": 1,
+   "q": "What is the average of the first 10 natural numbers?",
+   "o": [
+    "5",
+    "5.5",
+    "6",
+    "10"
+   ],
+   "a": 1,
+   "ex": [
+    "5 would be right only for an odd count around 5.",
+    "Correct! Sum is 10 times 11 by 2, which is 55. 55 divided by 10 is 5.5.",
+    "6 is too high. Check the sum again.",
+    "10 is the largest number, not the average."
+   ],
+   "tip": "Average of 1 to n is n plus 1 by 2.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261220_27",
+   "t": "ma_arith",
+   "lv": 2,
+   "q": "A price is increased by 20% and then decreased by 20%. The net change is",
+   "o": [
+    "no change",
+    "4% increase",
+    "4% decrease",
+    "2% decrease"
+   ],
+   "a": 2,
+   "ex": [
+    "The second 20% is taken on a bigger number, so it is not zero.",
+    "The net is a fall, not a rise.",
+    "Correct! Use a plus b plus ab by 100: 20 minus 20 minus 400 by 100 gives minus 4. So a 4% decrease.",
+    "The formula gives 4, not 2."
+   ],
+   "tip": "Same percent up and down always gives a loss of x squared by 100.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261220_28",
+   "t": "ma_arith",
+   "lv": 2,
+   "q": "Difference between compound and simple interest on Rs 5000 for 2 years at 10% per year is",
+   "o": [
+    "Rs 25",
+    "Rs 50",
+    "Rs 100",
+    "Rs 500"
+   ],
+   "a": 1,
+   "ex": [
+    "25 is too small. Check P times r squared.",
+    "Correct! For 2 years, difference is P times r by 100 squared: 5000 times 0.01 is Rs 50.",
+    "Rs 100 is double the right answer.",
+    "Rs 500 is one year's simple interest."
+   ],
+   "tip": "Two year gap equals P r r by 10000.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261220_29",
+   "t": "ma_arith",
+   "lv": 2,
+   "q": "A can do a work in 10 days and B in 15 days. Together they finish it in",
+   "o": [
+    "5 days",
+    "6 days",
+    "12.5 days",
+    "25 days"
+   ],
+   "a": 1,
+   "ex": [
+    "5 days is too fast. They do 1 by 6 of the work each day.",
+    "Correct! One day work is 1 by 10 plus 1 by 15, which is 1 by 6. So 6 days.",
+    "12.5 is the average of 10 and 15. Working together must be faster than either.",
+    "25 is just the sum of the days, which is wrong."
+   ],
+   "tip": "Together time is product by sum: 150 by 25 is 6.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261220_30",
+   "t": "ma_reason",
+   "lv": 1,
+   "q": "Find the next number: 2, 6, 12, 20, 30, ?",
+   "o": [
+    "40",
+    "42",
+    "44",
+    "36"
+   ],
+   "a": 1,
+   "ex": [
+    "The gaps are 4, 6, 8, 10, so the next gap is 12, not 10.",
+    "Correct! The numbers are 1x2, 2x3, 3x4, 4x5, 5x6, so next is 6x7 which is 42.",
+    "44 adds 14, which skips a step.",
+    "36 adds only 6. The gaps keep growing."
+   ],
+   "tip": "n times n plus 1. Look for neighbours multiplied.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  }
+ ],
+ "series": [
+  {
+   "id": "lab",
+   "chapters": [
+    {
+     "id": "lw4",
+     "level": 2,
+     "title": "The Broken Lens",
+     "photo": "Lens",
+     "pages": [
+      "Kannan dropped Aunt Leela's reading glasses, and one lens cracked. Oh no, he said. Aunt Leela only smiled. Every accident is a lesson here, she said. She held up two lenses. This one is thick in the middle. It is a convex lens. This one is thin in the middle. It is a concave lens. Meera squinted at the clock far away. I can read my book, she said, but the clock looks blurred.",
+      "Aunt Leela nodded. That is myopia, or short sight. Your eye makes the image in front of the retina. A concave lens spreads the light a little and moves the image back onto the retina. People with long sight, called hypermetropia, wear convex lenses instead. Meera looked through the concave lens. The clock became sharp. Kannan clapped. So a lens is like a helper for the eye, he said.",
+      "How do we tell how strong a lens is? asked Meera. We measure its power, said Aunt Leela. Power is one divided by the focal length in metres. The unit is the dioptre. A concave lens has a minus power, and a convex lens has a plus power. Your doctor might write minus one point five. Kannan picked up the cracked lens. Then this broken one has lost its power, he joked.",
+      "They walked to the window. Why is the sky blue? asked Kannan. Sunlight has all colours, said Aunt Leela. Tiny air molecules scatter blue light much more than red light. That is called scattering. An Indian scientist, C V Raman, studied how light scatters and won the Nobel Prize in 1930. Suddenly the lab lights flickered. Something in the dark cupboard began to glow green."
+     ],
+     "card": {
+      "title": "Lenses and Light",
+      "facts": [
+       "Myopia (short sight): concave lens; hypermetropia (long sight): convex lens",
+       "Power of lens P = 1/f (in metres); unit: dioptre",
+       "Concave lens: negative power; convex lens: positive power",
+       "Sky is blue due to scattering of light (Rayleigh scattering)",
+       "C.V. Raman: Nobel Prize in Physics 1930"
+      ]
+     },
+     "qs": [
+      "w261220_16",
+      "w261220_17",
+      "w261220_18"
+     ]
+    }
+   ]
+  }
+ ],
+ "lines": [
+  "A concave lens corrects short sight, and a convex lens corrects long sight.",
+  "The power of a lens is measured in dioptres.",
+  "The sky looks blue because air scatters blue light the most.",
+  "The High Court of Kerala sits at Ernakulam in Kochi.",
+  "Article 226 lets a High Court issue writs.",
+  "The Bharatiya Nyaya Sanhita replaced the Indian Penal Code in 2024.",
+  "The Vaikom Satyagraha began on 30 March 1924.",
+  "A matter before a court is said to be sub judice."
+ ],
+ "words": [
+  "incorrigible",
+  "accommodation",
+  "regicide",
+  "acrophobia",
+  "caveat",
+  "dioptre",
+  "concave",
+  "myopia",
+  "scattering",
+  "hatchet"
+ ],
+ "repeats": {}
+}

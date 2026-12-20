@@ -224,6 +224,13 @@
    "date": "2026-12-20",
    "file": "daily-2026-12-20.json",
    "kind": "daily"
+  },
+  {
+   "id": "week-2026-12-20",
+   "title": "Weekly pack · 20 Dec 2026",
+   "date": "2026-12-20",
+   "file": "week-2026-12-20.json",
+   "kind": "weekly"
   }
  ]
 }
