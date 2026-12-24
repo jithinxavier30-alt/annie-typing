@@ -1,0 +1,2675 @@
+{
+ "id": "daily-2026-12-25",
+ "title": "High Court daily · 25 Dec 2026",
+ "date": "2026-12-25",
+ "kind": "daily",
+ "questions": [
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Change into passive voice: Are they building a new bridge over the river?",
+   "o": [
+    "Are a new bridge being built over the river by them?",
+    "Is a new bridge built over the river by them?",
+    "Was a new bridge being built over the river by them?",
+    "Is a new bridge being built over the river by them?"
+   ],
+   "a": 3,
+   "ex": [
+    "Bridge is singular, so the helping verb is is, not are.",
+    "This drops being, so it becomes present simple.",
+    "Was changes the tense to past.",
+    "Correct! Present continuous passive is is or are plus being plus past participle, and bridge is singular."
+   ],
+   "tip": "Continuous passive needs being.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_001"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Change into indirect speech: He said, \"I may go to Kochi.\"",
+   "o": [
+    "He said that I might go to Kochi.",
+    "He said that he might go to Kochi.",
+    "He said that he may go to Kochi.",
+    "He told that he might go to Kochi."
+   ],
+   "a": 1,
+   "ex": [
+    "I must change to he, to match the speaker.",
+    "Correct! May changes to might when the reporting verb is in the past, and I becomes he.",
+    "May must change to might after said.",
+    "Told needs an object, like told me; said that is correct here."
+   ],
+   "tip": "Past reporting verb: may becomes might, can becomes could.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_002"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Change into indirect speech: He said to me, \"Do you know her?\"",
+   "o": [
+    "He asked me that did I know her.",
+    "He said to me if I know her.",
+    "He asked me if I knew her.",
+    "He asked me do I know her."
+   ],
+   "a": 2,
+   "ex": [
+    "That is not used with if questions, and did must go.",
+    "Said to must change to asked for a question, and the tense must go back.",
+    "Correct! Said to becomes asked, the question becomes if plus statement order, and know becomes knew.",
+    "Question word order cannot stay in indirect speech."
+   ],
+   "tip": "Yes or no question, use if or whether.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_003"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Fill in: I would rather you ___ home now.",
+   "o": [
+    "go",
+    "will go",
+    "went",
+    "had gone"
+   ],
+   "a": 2,
+   "ex": [
+    "Go is used when the subject is the same, like I would rather go.",
+    "Will go is not used after would rather.",
+    "Correct! Would rather plus another subject takes the past simple for a present wish.",
+    "Had gone is for a past wish, like I would rather you had gone yesterday."
+   ],
+   "tip": "Would rather you did. Past form, present meaning.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_004"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Fill in the correct preposition: He insisted ___ seeing the judge in person.",
+   "o": [
+    "for",
+    "at",
+    "to",
+    "on"
+   ],
+   "a": 3,
+   "ex": [
+    "Insist for is a common Indian English error.",
+    "At does not follow insist.",
+    "To would need a base verb, and insist to is not standard.",
+    "Correct! Insist takes on, and on is followed by a gerund, seeing."
+   ],
+   "tip": "Insist on, depend on, rely on.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_005"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Add the correct question tag: Everyone was happy at the function, ___?",
+   "o": [
+    "wasn't he",
+    "were they",
+    "wasn't it",
+    "weren't they"
+   ],
+   "a": 3,
+   "ex": [
+    "Everyone does not take he in tags.",
+    "The sentence is positive, so the tag must be negative.",
+    "It is not used for people.",
+    "Correct! Everyone takes they in the tag, so was becomes weren't they."
+   ],
+   "tip": "Everyone, someone, nobody take they.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_006"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Fill in: The scissors that I bought yesterday ___ very sharp.",
+   "o": [
+    "are",
+    "was",
+    "has been",
+    "is"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Scissors, trousers and spectacles are always plural, so they take are.",
+    "Was is singular and past.",
+    "Has been is singular.",
+    "Is is singular. A pair of scissors is would be correct."
+   ],
+   "tip": "Two blades, plural verb. A pair of, singular.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_007"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Fill in the article: Kerala lies on ___ west coast of India.",
+   "o": [
+    "the",
+    "an",
+    "a",
+    "no article"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! A known, one of a kind direction or coast takes the.",
+    "An needs a vowel sound.",
+    "A means any one coast, but India has one west coast.",
+    "A coast named like this needs the."
+   ],
+   "tip": "The north, the west coast. Unique place, use the.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_008"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Fill in the article: He became ___ MLA in 2021.",
+   "o": [
+    "no article",
+    "an",
+    "a",
+    "the"
+   ],
+   "a": 1,
+   "ex": [
+    "A singular countable noun needs an article.",
+    "Correct! MLA is read as em el ay, which starts with a vowel sound.",
+    "A needs a consonant sound, but M is said em.",
+    "The would point to one MLA already known."
+   ],
+   "tip": "Say the letter. M is em, so an MLA.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_009"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Fill in the correct preposition: The judge was accused ___ bias.",
+   "o": [
+    "of",
+    "about",
+    "with",
+    "for"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Accused takes of. Accused of theft, accused of bias.",
+    "About does not follow accused.",
+    "Charged with is correct, accused with is not.",
+    "Charged with or blamed for, but not accused for."
+   ],
+   "tip": "Accused of, charged with.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_010"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Fill in the correct preposition: He has been ill ___ Monday.",
+   "o": [
+    "for",
+    "since",
+    "by",
+    "from"
+   ],
+   "a": 1,
+   "ex": [
+    "For is used with a period of time, like three days.",
+    "Correct! Since is used with a point of time, like Monday or 2020.",
+    "By means not later than, it does not fit has been.",
+    "From needs to, like from Monday to Friday."
+   ],
+   "tip": "Since for a point, for for a period.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_011"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Identify the kind of sentence: What a beautiful city Kochi is!",
+   "o": [
+    "Imperative",
+    "Exclamatory",
+    "Interrogative",
+    "Assertive"
+   ],
+   "a": 1,
+   "ex": [
+    "An imperative sentence gives an order or request.",
+    "Correct! It expresses strong feeling and starts with what a.",
+    "An interrogative sentence asks a question.",
+    "An assertive sentence just states a fact."
+   ],
+   "tip": "What a or How plus feeling equals exclamatory.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_012"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In the sentence I know that he is innocent, the clause that he is innocent is a",
+   "o": [
+    "adverb clause",
+    "adjective clause",
+    "main clause",
+    "noun clause"
+   ],
+   "a": 3,
+   "ex": [
+    "An adverb clause tells when, why or how, like because he came.",
+    "An adjective clause describes a noun, like the man who came.",
+    "It cannot stand alone here; I know is the main clause.",
+    "Correct! It is the object of know, so it works like a noun."
+   ],
+   "tip": "Ask what? I know what? A noun clause answers.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_013"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Spot the error: One of my friends (A) / are living (B) / in Thrissur (C) / No error (D)",
+   "o": [
+    "D",
+    "A",
+    "C",
+    "B"
+   ],
+   "a": 3,
+   "ex": [
+    "There is an error in part B.",
+    "One of my friends is the correct form of the subject.",
+    "In Thrissur is correct.",
+    "Correct! One of takes a singular verb, so it should be is living."
+   ],
+   "tip": "One of plus plural noun plus singular verb.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_014"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Choose the correct punctuation.",
+   "o": [
+    "The court, however refused bail.",
+    "The court, however, refused bail.",
+    "The court however, refused bail.",
+    "The court however refused, bail."
+   ],
+   "a": 1,
+   "ex": [
+    "One comma is missing after however.",
+    "Correct! A word like however in the middle is closed off by two commas.",
+    "One comma is missing before however.",
+    "The comma before bail splits the verb from its object."
+   ],
+   "tip": "However in the middle gets a comma on both sides.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_015"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Fill in: No sooner had the bell rung ___ the students ran out.",
+   "o": [
+    "that",
+    "when",
+    "than",
+    "then"
+   ],
+   "a": 2,
+   "ex": [
+    "That does not pair with no sooner.",
+    "When pairs with hardly and scarcely.",
+    "Correct! No sooner always pairs with than.",
+    "Then is a time word, not a linker here."
+   ],
+   "tip": "No sooner, than. Both have n.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_016"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Choose the correct sentence.",
+   "o": [
+    "Each of the boys has a book.",
+    "Each of the boys have a book.",
+    "Each of the boys have books.",
+    "Each of the boy has a book."
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Each is singular, so it takes has, and of the is followed by a plural noun.",
+    "Have is plural and does not agree with each.",
+    "The verb have is still wrong with each.",
+    "After each of we need a plural noun, boys."
+   ],
+   "tip": "Each and every are singular.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_017"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Change into passive voice: Let him do the work.",
+   "o": [
+    "Let him be done the work.",
+    "Let the work is done by him.",
+    "Let the work be done by him.",
+    "The work be done by him."
+   ],
+   "a": 2,
+   "ex": [
+    "Him should be the doer, not the receiver.",
+    "Is cannot follow let; we use be.",
+    "Correct! Let plus object plus be plus past participle.",
+    "Let must stay at the start."
+   ],
+   "tip": "Let ... be done.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_018"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Choose the correct degree: Gold is ___ than silver.",
+   "o": [
+    "costlier",
+    "costliest",
+    "most costly",
+    "more costlier"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Two things compared take the comparative, costlier.",
+    "Costliest is superlative, used for three or more.",
+    "Most costly is superlative too.",
+    "Never use more with an er word. That is a double comparative."
+   ],
+   "tip": "Never more plus er together.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_019"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Fill in: A number of lawyers ___ present in the court hall.",
+   "o": [
+    "were",
+    "has been",
+    "is",
+    "was"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! A number of means many, so it takes a plural verb.",
+    "Has been is singular.",
+    "Is is singular and the tense is wrong.",
+    "Was is singular. The number of takes the singular."
+   ],
+   "tip": "A number of, plural. The number of, singular.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_020"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The Latin phrase status quo ante means",
+   "o": [
+    "a temporary order",
+    "the present state of things",
+    "a final judgment",
+    "the state of things as it was before"
+   ],
+   "a": 3,
+   "ex": [
+    "A temporary order is an interim order.",
+    "The present state is just status quo, without ante.",
+    "A final judgment ends a case; status quo ante is about position.",
+    "Correct! Ante means before. Courts may order a return to how things were earlier."
+   ],
+   "tip": "Ante equals before, like ante meridiem, a.m.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_021"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Alter ego means",
+   "o": [
+    "a second self, a very close friend or other side of a person",
+    "a legal guardian",
+    "an altered document",
+    "a change of opinion"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Alter means other and ego means I, so another I.",
+    "A guardian for a case is a guardian ad litem.",
+    "An altered document is a forgery or interpolation, not alter ego.",
+    "A change of opinion is a volte face."
+   ],
+   "tip": "Alter is other, ego is I. Other I.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_022"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A post mortem examination is done",
+   "o": [
+    "before marriage",
+    "before trial",
+    "after death",
+    "after arrest"
+   ],
+   "a": 2,
+   "ex": [
+    "This is not related to death at all.",
+    "Before trial is pre trial.",
+    "Correct! Post means after and mortem means death.",
+    "After arrest is post arrest, not post mortem."
+   ],
+   "tip": "Post means after. Post mortem, after death.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_023"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Vice versa means",
+   "o": [
+    "the other way round",
+    "by voice",
+    "in place of a vice president",
+    "the next in line"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! It means the order is reversed.",
+    "By voice is viva voce.",
+    "Vice in vice president means deputy, a different use.",
+    "Next in line is successor."
+   ],
+   "tip": "Viva voce is an oral exam. Vice versa is reverse.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_024"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A person who has run away to avoid arrest or a court order is called an",
+   "o": [
+    "abettor",
+    "approver",
+    "absconder",
+    "accomplice"
+   ],
+   "a": 2,
+   "ex": [
+    "An abettor helps or encourages another to commit an offence.",
+    "An approver is an accomplice who turns witness for the State.",
+    "Correct! An absconder hides or runs away to avoid the law.",
+    "An accomplice takes part in a crime with others."
+   ],
+   "tip": "Abscond means run away secretly.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_025"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Mala fide means",
+   "o": [
+    "by mistake",
+    "in bad faith",
+    "in good faith",
+    "without delay"
+   ],
+   "a": 1,
+   "ex": [
+    "By mistake is bona fide error, not mala fide.",
+    "Correct! Mala means bad. A mala fide act has a dishonest motive.",
+    "Good faith is bona fide, the opposite.",
+    "Without delay is forthwith."
+   ],
+   "tip": "Mala bad, bona good.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_026"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Ex gratia payment means a payment made",
+   "o": [
+    "as a favour, without legal obligation",
+    "as a penalty",
+    "as tax",
+    "under a court decree"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Ex gratia means out of grace, not because the law requires it.",
+    "A penalty is a punishment by law.",
+    "Tax is compulsory.",
+    "Decree payment is a legal duty."
+   ],
+   "tip": "Gratia is grace. Payment by grace.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_027"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "De novo trial means",
+   "o": [
+    "a fresh trial from the beginning",
+    "a short trial",
+    "a trial in a closed room",
+    "a trial without the accused"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! De novo means anew, from the start.",
+    "A short trial is a summary trial.",
+    "A closed room trial is in camera.",
+    "Trial without the accused is trial in absentia."
+   ],
+   "tip": "Novo is new. De novo, start new.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_028"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The court ordered the correction to have effect nunc pro tunc. This means",
+   "o": [
+    "for a short time",
+    "from now onwards only",
+    "without hearing both sides",
+    "now for then, with effect from an earlier date"
+   ],
+   "a": 3,
+   "ex": [
+    "A short time is pro tem.",
+    "From now onwards only is prospective effect, the opposite.",
+    "Without hearing the other side is ex parte.",
+    "Correct! Nunc pro tunc means now for then, so the order works backward to the earlier date."
+   ],
+   "tip": "Nunc is now, tunc is then.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_029"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "When both parties are equally at fault, the Latin phrase used is",
+   "o": [
+    "in limine",
+    "in absentia",
+    "in pari delicto",
+    "inter se"
+   ],
+   "a": 2,
+   "ex": [
+    "In limine means at the threshold, at the start of a case.",
+    "In absentia means in someone's absence.",
+    "Correct! Pari means equal and delicto means fault.",
+    "Inter se means between themselves."
+   ],
+   "tip": "Pari like par, equal.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_030"
+  },
+  {
+   "t": "en_rare",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Pogonophobia is the fear of",
+   "o": [
+    "paper",
+    "pigs",
+    "bridges",
+    "beards"
+   ],
+   "a": 3,
+   "ex": [
+    "Fear of paper is papyrophobia.",
+    "Fear of pigs is swinophobia.",
+    "Fear of bridges is gephyrophobia.",
+    "Correct! Pogon means beard in Greek."
+   ],
+   "tip": "Pogo stick has a long beard, a silly link.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_031"
+  },
+  {
+   "t": "en_rare",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The killing of one's own mother is called",
+   "o": [
+    "patricide",
+    "matricide",
+    "fratricide",
+    "homicide"
+   ],
+   "a": 1,
+   "ex": [
+    "Patricide is killing one's father.",
+    "Correct! Mater means mother.",
+    "Fratricide is killing one's brother.",
+    "Homicide is killing any human being."
+   ],
+   "tip": "Mater mother, pater father, frater brother.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_032"
+  },
+  {
+   "t": "en_rare",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Gephyrophobia is the fear of",
+   "o": [
+    "old people",
+    "crossing bridges",
+    "germs",
+    "the sea"
+   ],
+   "a": 1,
+   "ex": [
+    "Fear of old people is gerontophobia.",
+    "Correct! Gephyra means bridge in Greek.",
+    "Fear of germs is mysophobia or germophobia.",
+    "Fear of the sea is thalassophobia."
+   ],
+   "tip": "Gephyra, bridge. Both have a long stretch.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_033"
+  },
+  {
+   "t": "en_rare",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The killing of one's own child is called",
+   "o": [
+    "genocide",
+    "filicide",
+    "fratricide",
+    "regicide"
+   ],
+   "a": 1,
+   "ex": [
+    "Genocide is killing a whole people or group.",
+    "Correct! Filius means son or child.",
+    "Fratricide is killing one's brother.",
+    "Regicide is killing a king."
+   ],
+   "tip": "Filial means of a child.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_034"
+  },
+  {
+   "t": "en_rare",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Bibliomania is",
+   "o": [
+    "love of travel",
+    "fear of the Bible",
+    "a passion for collecting books",
+    "dislike of reading"
+   ],
+   "a": 2,
+   "ex": [
+    "Love of travel is dromomania or wanderlust.",
+    "Fear of books is bibliophobia.",
+    "Correct! Biblio means book.",
+    "Dislike of reading is not mania."
+   ],
+   "tip": "Library, biblio, book.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_035"
+  },
+  {
+   "t": "en_rare",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A person who hates or distrusts all mankind is a",
+   "o": [
+    "philanthropist",
+    "misanthrope",
+    "misogynist",
+    "anthropologist"
+   ],
+   "a": 1,
+   "ex": [
+    "A philanthropist loves people and gives money for their good.",
+    "Correct! Mis means hate and anthropos means man.",
+    "A misogynist hates women.",
+    "An anthropologist studies human societies."
+   ],
+   "tip": "Phil loves, mis hates.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_036"
+  },
+  {
+   "t": "en_idiom",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Meaning of the idiom: to hit the sack",
+   "o": [
+    "to go to bed",
+    "to lose a job",
+    "to attack someone",
+    "to work hard"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Sack here is a bed. It means going to sleep.",
+    "Losing a job is getting the sack.",
+    "Attack is not the meaning.",
+    "Working hard is burning the midnight oil."
+   ],
+   "tip": "Hit the sack, hit the bed.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_037"
+  },
+  {
+   "t": "en_idiom",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Choose the correct phrasal verb: Thieves ___ the house last night.",
+   "o": [
+    "broke into",
+    "broke out",
+    "broke up",
+    "broke down"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Break into means enter by force.",
+    "Break out means start suddenly, like a war or fire.",
+    "Break up means end a relationship or meeting.",
+    "Break down means stop working or lose control of feelings."
+   ],
+   "tip": "Into means inside. Break into, force inside.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_038"
+  },
+  {
+   "t": "en_idiom",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Meaning of the idiom: to eat humble pie",
+   "o": [
+    "to admit a mistake and apologise",
+    "to boast about oneself",
+    "to eat simple food",
+    "to live in poverty"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! A person who was wrong humbly accepts it.",
+    "Boasting is to blow one's own trumpet, the opposite.",
+    "It is not about food.",
+    "Poverty is to live from hand to mouth."
+   ],
+   "tip": "Humble pie, swallow your pride.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_039"
+  },
+  {
+   "t": "en_idiom",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Meaning of the idiom: to keep the wolf from the door",
+   "o": [
+    "to avoid enemies",
+    "to stay away from danger",
+    "to earn just enough to avoid hunger",
+    "to guard the house"
+   ],
+   "a": 2,
+   "ex": [
+    "Not about enemies.",
+    "Not general danger, it is about basic needs.",
+    "Correct! The wolf stands for hunger and poverty.",
+    "Guarding the house is the literal meaning, not the idiom."
+   ],
+   "tip": "Wolf equals hunger.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_040"
+  },
+  {
+   "t": "en_idiom",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Meaning of the phrasal verb: to set aside a judgment",
+   "o": [
+    "to cancel it",
+    "to delay it",
+    "to read it out",
+    "to write it"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! A higher court sets aside a lower court's order, which cancels it.",
+    "Delay is adjourn or stay.",
+    "Reading out is pronouncing.",
+    "Writing is to deliver or pen a judgment."
+   ],
+   "tip": "Set aside, put it away, no effect.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_041"
+  },
+  {
+   "t": "en_oneword",
+   "lv": 2,
+   "src": "HC style",
+   "q": "One word for: a place where dead bodies are kept for identification",
+   "o": [
+    "cemetery",
+    "crematorium",
+    "mortuary prayer",
+    "morgue"
+   ],
+   "a": 3,
+   "ex": [
+    "A cemetery is where the dead are buried.",
+    "A crematorium is where bodies are burnt.",
+    "Mortuary prayer is not one word and not a place.",
+    "Correct! A morgue keeps bodies until they are identified or claimed."
+   ],
+   "tip": "Morgue before, cemetery after.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_042"
+  },
+  {
+   "t": "en_oneword",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "One word for: handwriting that cannot be read",
+   "o": [
+    "illiterate",
+    "illegal",
+    "illegible",
+    "illicit"
+   ],
+   "a": 2,
+   "ex": [
+    "Illiterate means not able to read or write.",
+    "Illegal means against the law.",
+    "Correct! Legible means readable, so illegible means not readable.",
+    "Illicit means forbidden, like illicit liquor."
+   ],
+   "tip": "Legible, readable. Illegible, unreadable.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_043"
+  },
+  {
+   "t": "en_oneword",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "One word for: a government by the people, through elected representatives",
+   "o": [
+    "autocracy",
+    "oligarchy",
+    "theocracy",
+    "democracy"
+   ],
+   "a": 3,
+   "ex": [
+    "Autocracy is rule by one person with full power.",
+    "Oligarchy is rule by a small group.",
+    "Theocracy is rule by religious leaders.",
+    "Correct! Demos means people."
+   ],
+   "tip": "Demos people, kratos rule.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_044"
+  },
+  {
+   "t": "en_spell",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "Prononciation",
+    "Pronounciation",
+    "Pronunciation",
+    "Pronunciasion"
+   ],
+   "a": 2,
+   "ex": [
+    "The first part is pronun, not pronon.",
+    "Pronounciation keeps the o from pronounce, a very common mistake.",
+    "Correct! The verb is pronounce, but the noun drops the o: pronunciation.",
+    "It ends in tion, not sion."
+   ],
+   "tip": "Pronounce the noun with no o after n u.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_045"
+  },
+  {
+   "t": "en_spell",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "Detterent",
+    "Deterent",
+    "Deterrant",
+    "Deterrent"
+   ],
+   "a": 3,
+   "ex": [
+    "The t is not doubled.",
+    "One r is missing.",
+    "It ends in ent, not ant.",
+    "Correct! Double r and ent at the end. Punishment acts as a deterrent."
+   ],
+   "tip": "Deter, double r, deterrent.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_046"
+  },
+  {
+   "t": "en_usage",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Choose the polite reply when someone thanks you.",
+   "o": [
+    "Thank you too much.",
+    "You are welcome.",
+    "It is okay, no problem for me.",
+    "Mention not ever."
+   ],
+   "a": 1,
+   "ex": [
+    "Too much is wrong; it is thank you very much.",
+    "Correct! You are welcome is the standard polite reply.",
+    "This sounds careless and unpolished.",
+    "Mention not ever is not natural English."
+   ],
+   "tip": "Thanks, reply You are welcome.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_047"
+  },
+  {
+   "t": "en_usage",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Choose the correct homophone: The ___ of the trial was fair.",
+   "o": [
+    "course",
+    "coarse",
+    "corse",
+    "cause"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Course means the path or progress of something.",
+    "Coarse means rough, like coarse cloth.",
+    "Corse is not a standard modern word.",
+    "Cause means a reason, a different meaning."
+   ],
+   "tip": "Coarse is rough like sand, course is path.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_048"
+  },
+  {
+   "t": "en_sentence",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Arrange into a sentence: P. was adjourned  Q. the hearing  R. due to  S. the lawyer's absence",
+   "o": [
+    "QPRS",
+    "QRPS",
+    "SPQR",
+    "PQRS"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! The hearing was adjourned due to the lawyer's absence.",
+    "Due to cannot come before the verb here.",
+    "The sentence cannot begin with the lawyer's absence was adjourned.",
+    "It cannot start with was adjourned."
+   ],
+   "tip": "Find the subject first, then the verb.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_049"
+  },
+  {
+   "t": "en_vocab",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Choose the synonym of CANDID.",
+   "o": [
+    "cunning",
+    "frank",
+    "shy",
+    "careless"
+   ],
+   "a": 1,
+   "ex": [
+    "Cunning means clever in a dishonest way, nearly the opposite.",
+    "Correct! A candid person speaks openly and honestly.",
+    "Shy is quiet and reserved.",
+    "Careless means without care."
+   ],
+   "tip": "Candid camera shows the real thing.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_050"
+  },
+  {
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In December 2026, the National Policy for Rare Diseases, 2021 was expanded to cover how many diseases?",
+   "o": [
+    "68",
+    "50",
+    "75",
+    "63"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Five diseases were added on 22 December 2026, taking the list to 68.",
+    "50 is the lakh rupee support limit, not the disease count.",
+    "75 is wrong.",
+    "63 was the count before the five were added."
+   ],
+   "tip": "63 plus 5 equals 68.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_051"
+  },
+  {
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under the National Policy for Rare Diseases, financial help of up to how much is given per patient (as of December 2026)?",
+   "o": [
+    "50 lakh rupees",
+    "20 lakh rupees",
+    "5 lakh rupees",
+    "1 crore rupees"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! The limit was raised to 50 lakh rupees in 2022, paid through Centres of Excellence.",
+    "20 lakh was the older limit for some groups before 2022.",
+    "5 lakh is the yearly Ayushman Bharat PMJAY family cover.",
+    "1 crore is wrong."
+   ],
+   "tip": "Rare disease, rare big amount, 50 lakh.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_052"
+  },
+  {
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Who was named for the Indira Gandhi Prize for Peace, Disarmament and Development 2026?",
+   "o": [
+    "Sudha Murty",
+    "Ratan Tata",
+    "Azim Premji",
+    "Kailash Satyarthi"
+   ],
+   "a": 2,
+   "ex": [
+    "Sudha Murty is a writer and Rajya Sabha member, not the 2026 winner.",
+    "Ratan Tata died in 2024 and was not named.",
+    "Correct! The Wipro founder was honoured in December 2026 for ethical business and philanthropy.",
+    "Kailash Satyarthi won the Nobel Peace Prize in 2014."
+   ],
+   "tip": "Wipro to Peace Prize. Premji.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_053"
+  },
+  {
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The HTT 40 basic trainer aircraft inducted by the Indian Air Force in December 2026 is named",
+   "o": [
+    "Kiran",
+    "Dhruv",
+    "Tejas",
+    "Ankur"
+   ],
+   "a": 3,
+   "ex": [
+    "Kiran is the older HAL jet trainer.",
+    "Dhruv is HAL's Advanced Light Helicopter.",
+    "Tejas is the Light Combat Aircraft.",
+    "Correct! HTT 40 was named Ankur and inducted at Air Force Station Tambaram on 22 December 2026."
+   ],
+   "tip": "Ankur means a sprout, a new beginning for new pilots.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_054"
+  },
+  {
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The HTT 40 Ankur trainer was formally inducted in December 2026 at which Air Force Station?",
+   "o": [
+    "Dundigal",
+    "Yelahanka",
+    "Hindan",
+    "Tambaram"
+   ],
+   "a": 3,
+   "ex": [
+    "Dundigal near Hyderabad has the Air Force Academy.",
+    "Yelahanka in Bengaluru hosts Aero India.",
+    "Hindan near Ghaziabad is a large base but not this one.",
+    "Correct! Tambaram near Chennai hosted the induction on 22 December 2026."
+   ],
+   "tip": "Tambaram in Tamil Nadu. T for Trainer.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_055"
+  },
+  {
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "In December 2026, which new optional cover was explained for the PM Fasal Bima Yojana, notified by States?",
+   "o": [
+    "Fertiliser price rise",
+    "Crop loss due to wild animal attacks",
+    "Farm machinery theft",
+    "Cattle death cover"
+   ],
+   "a": 1,
+   "ex": [
+    "Price changes are not insured under PMFBY.",
+    "Correct! States can add wild animal attack cover, at their own cost, assessed farm by farm.",
+    "Machinery theft is not part of PMFBY.",
+    "Cattle insurance is a separate livestock scheme."
+   ],
+   "tip": "Elephants and wild boar damage crops, so a new add on.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_056"
+  },
+  {
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Under PM Fasal Bima Yojana, a farmer pays what premium for kharif food and oilseed crops?",
+   "o": [
+    "10 percent",
+    "1.5 percent",
+    "5 percent",
+    "2 percent"
+   ],
+   "a": 3,
+   "ex": [
+    "10 percent is too high and is not a PMFBY rate.",
+    "1.5 percent is for rabi crops.",
+    "5 percent is for commercial and horticultural crops.",
+    "Correct! Kharif is 2 percent of the sum insured."
+   ],
+   "tip": "Kharif 2, Rabi 1.5, Commercial 5.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_057"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under Article 235 of the Constitution, control over district courts and courts subordinate to them is vested in the",
+   "o": [
+    "State Government",
+    "Governor",
+    "High Court",
+    "Supreme Court"
+   ],
+   "a": 2,
+   "ex": [
+    "The State Government has no control over judges, to keep courts independent.",
+    "The Governor appoints district judges under Article 233, but control is with the High Court.",
+    "Correct! Article 235 gives the High Court control, including postings and promotions of judicial officers below district judge.",
+    "The Supreme Court does not control subordinate courts directly."
+   ],
+   "tip": "235, the High Court controls the courts below.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_058"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under Article 142, the Supreme Court can",
+   "o": [
+    "pass any order needed to do complete justice",
+    "appoint the Chief Election Commissioner",
+    "declare a national emergency",
+    "remove a High Court judge"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Article 142 lets the Supreme Court do complete justice in any case before it.",
+    "The CEC is appointed by the President.",
+    "Emergency is declared by the President under Article 352.",
+    "Removal of judges is done by Parliament under Article 124 and 217."
+   ],
+   "tip": "142, complete justice. Think of a full circle.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_059"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under Article 139A, the Supreme Court can",
+   "o": [
+    "transfer cases between High Courts or to itself",
+    "issue writs only for fundamental rights",
+    "appoint High Court judges",
+    "give advice to the President"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! When the same question of law is pending in different High Courts, the Supreme Court can transfer them.",
+    "Writs for fundamental rights come under Article 32.",
+    "Judges are appointed by the President under Article 217.",
+    "Advice to the President is under Article 143."
+   ],
+   "tip": "139A, A for across courts transfer.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_060"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under Article 127, when there is no quorum of Supreme Court judges, the Chief Justice of India can appoint a High Court judge as",
+   "o": [
+    "an acting Chief Justice",
+    "an additional judge",
+    "an ad hoc judge",
+    "a retired judge"
+   ],
+   "a": 2,
+   "ex": [
+    "Acting Chief Justice of India is under Article 126.",
+    "Additional judges are for High Courts, under Article 224.",
+    "Correct! Article 127 provides for ad hoc judges, with the President's consent and after consulting the High Court Chief Justice.",
+    "Retired judges sitting in the Supreme Court is under Article 128."
+   ],
+   "tip": "126 acting, 127 ad hoc, 128 retired.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_061"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The salaries of High Court judges are charged on the",
+   "o": [
+    "Public Account of the State",
+    "Contingency Fund of India",
+    "Consolidated Fund of the State",
+    "Consolidated Fund of India"
+   ],
+   "a": 2,
+   "ex": [
+    "The Public Account holds money like provident fund, not judges' salaries.",
+    "The Contingency Fund is for urgent unforeseen spending.",
+    "Correct! Salaries are charged on the State fund, while pensions are charged on the Consolidated Fund of India.",
+    "The Consolidated Fund of India pays their pension, not salary."
+   ],
+   "tip": "Salary from State, pension from India.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_062"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Separation of the judiciary from the executive in public services of the State is a Directive Principle under Article",
+   "o": [
+    "44",
+    "48A",
+    "39A",
+    "50"
+   ],
+   "a": 3,
+   "ex": [
+    "44 is the Uniform Civil Code.",
+    "48A is protection of environment, forests and wildlife.",
+    "39A is equal justice and free legal aid.",
+    "Correct! Article 50 asks the State to separate courts from the executive."
+   ],
+   "tip": "Fifty fifty, two separate halves.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_063"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under Article 228, a High Court can withdraw a case from a subordinate court when",
+   "o": [
+    "the parties are rich",
+    "it involves a substantial question of interpreting the Constitution",
+    "the State Government asks",
+    "the case is very old"
+   ],
+   "a": 1,
+   "ex": [
+    "Wealth is not a ground.",
+    "Correct! The High Court can then decide the case itself or decide the question and send it back.",
+    "The Government cannot ask for this under Article 228.",
+    "Age of a case is not the ground under this Article."
+   ],
+   "tip": "228, Constitution question goes up.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_064"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Special Leave Petition to the Supreme Court against any judgment of any court or tribunal comes under Article",
+   "o": [
+    "136",
+    "134",
+    "226",
+    "32"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Article 136 is a wide discretionary power, except for armed forces tribunals.",
+    "134 is appeal in criminal matters.",
+    "226 is writ power of High Courts.",
+    "32 is writs for fundamental rights."
+   ],
+   "tip": "136, Special Leave. Think 1 3 6, S L P.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_065"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under Article 76, the Attorney General of India must be qualified to be appointed as a",
+   "o": [
+    "Chief Election Commissioner",
+    "Judge of a High Court",
+    "Member of Parliament",
+    "Judge of the Supreme Court"
+   ],
+   "a": 3,
+   "ex": [
+    "CEC qualification is not the standard.",
+    "The Advocate General needs High Court judge qualifications.",
+    "He need not be an MP, but can speak in Parliament without vote.",
+    "Correct! The Attorney General needs the qualifications of a Supreme Court judge."
+   ],
+   "tip": "AG of India, SC judge level. AG of State, HC judge level.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_066"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Under the Legal Services Authorities Act, 1987, an award of a Lok Adalat is",
+   "o": [
+    "valid only for one year",
+    "appealable to the High Court",
+    "final and no appeal lies against it",
+    "only a suggestion"
+   ],
+   "a": 2,
+   "ex": [
+    "There is no one year limit on an award.",
+    "No appeal lies, but a party may file a writ only on limited grounds.",
+    "Correct! It is treated as a civil court decree and is final.",
+    "It is binding, not just advice."
+   ],
+   "tip": "Lok Adalat, settled for good.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_067"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under the BNS, cruelty to a woman by her husband or his relatives, old IPC 498A, is in Section",
+   "o": [
+    "85",
+    "80",
+    "69",
+    "74"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Section 85 BNS, with Section 86 defining cruelty.",
+    "80 is dowry death.",
+    "69 is sexual intercourse by deceitful means.",
+    "74 is assault to outrage a woman's modesty."
+   ],
+   "tip": "498A becomes 85.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_068"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Dowry death, old IPC Section 304B, is in which section of the BNS?",
+   "o": [
+    "103",
+    "80",
+    "85",
+    "124"
+   ],
+   "a": 1,
+   "ex": [
+    "103 is murder.",
+    "Correct! Section 80 BNS covers dowry death within seven years of marriage.",
+    "85 is cruelty by husband.",
+    "124 is acid attack."
+   ],
+   "tip": "304B becomes 80.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_069"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Which section of the BNS, about acts endangering sovereignty, unity and integrity of India, is seen as replacing sedition?",
+   "o": [
+    "147",
+    "124A",
+    "113",
+    "152"
+   ],
+   "a": 3,
+   "ex": [
+    "147 is waging war against the Government of India.",
+    "124A was sedition in the IPC.",
+    "113 is terrorist act.",
+    "Correct! Section 152 BNS replaces old Section 124A in spirit, with new wording."
+   ],
+   "tip": "124A gone, 152 in.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_070"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Under the BNS, the word gender in Section 2 also includes",
+   "o": [
+    "minors",
+    "only female",
+    "only male",
+    "transgender"
+   ],
+   "a": 3,
+   "ex": [
+    "Minor relates to age, not gender.",
+    "Female is included, but it is not the new addition.",
+    "Male is included, but it is not the new addition.",
+    "Correct! BNS Section 2(10) brings transgender persons into the meaning of gender."
+   ],
+   "tip": "New law, new inclusion.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_071"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under the BNSS, arrest without warrant by police is mainly provided in Section",
+   "o": [
+    "50",
+    "41",
+    "35",
+    "22"
+   ],
+   "a": 2,
+   "ex": [
+    "50 is not this provision.",
+    "41 was the CrPC section for this.",
+    "Correct! Section 35 BNSS covers when police may arrest without a warrant.",
+    "22 is not this provision."
+   ],
+   "tip": "CrPC 41 becomes BNSS 35.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_072"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under BNS Section 106(1), causing death by negligence by a registered medical practitioner while doing a medical procedure can be punished with up to",
+   "o": [
+    "2 years",
+    "5 years",
+    "10 years",
+    "7 years"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! For doctors the maximum is two years, a lower limit than for others.",
+    "5 years is the maximum for others under Section 106(1).",
+    "10 years is under 106(2), for hit and run.",
+    "7 years is wrong."
+   ],
+   "tip": "Doctor 2, others 5.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_073"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Which section of the BNSS asks every State to prepare and notify a witness protection scheme?",
+   "o": [
+    "173",
+    "530",
+    "398",
+    "35"
+   ],
+   "a": 2,
+   "ex": [
+    "173 is information in cognizable cases.",
+    "530 is electronic mode of trials.",
+    "Correct! Section 398 BNSS deals with the witness protection scheme.",
+    "35 is arrest without warrant."
+   ],
+   "tip": "Witnesses need a shield, 398.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_074"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In which year did BNS, BNSS and BSA come into force?",
+   "o": [
+    "2022",
+    "2025",
+    "2023",
+    "2024"
+   ],
+   "a": 3,
+   "ex": [
+    "2022 is wrong.",
+    "2025 is wrong.",
+    "2023 is when Parliament passed them.",
+    "Correct! All three came into force on 1 July 2024."
+   ],
+   "tip": "Passed 2023, in force 1 July 2024.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_075"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under the Bharatiya Sakshya Adhiniyam, the definition of document includes",
+   "o": [
+    "electronic and digital records",
+    "only paper",
+    "only registered deeds",
+    "only stamped papers"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Section 2 BSA treats electronic and digital records as documents.",
+    "Paper is only one form now.",
+    "Registration is under the Registration Act.",
+    "Stamping is about stamp duty, not the meaning of document."
+   ],
+   "tip": "Email and SMS are documents now.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_076"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Sasthamkotta Lake, the largest freshwater lake in Kerala, is in which district?",
+   "o": [
+    "Kottayam",
+    "Alappuzha",
+    "Thrissur",
+    "Kollam"
+   ],
+   "a": 3,
+   "ex": [
+    "Kottayam borders Vembanad.",
+    "Alappuzha has Vembanad, a brackish lake.",
+    "Thrissur has Kole wetlands.",
+    "Correct! Sasthamkotta is in Kollam and is a Ramsar site."
+   ],
+   "tip": "Kollam has Ashtamudi and Sasthamkotta.",
+   "img": "Sasthamkotta Lake",
+   "rep": 0,
+   "id": "d261225_077"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Pallivasal, the first hydroelectric project in Kerala, is in which district?",
+   "o": [
+    "Wayanad",
+    "Palakkad",
+    "Pathanamthitta",
+    "Idukki"
+   ],
+   "a": 3,
+   "ex": [
+    "Wayanad has Banasura Sagar.",
+    "Palakkad has Malampuzha dam for irrigation.",
+    "Pathanamthitta has the Sabarigiri project.",
+    "Correct! Pallivasal near Munnar started in 1940."
+   ],
+   "tip": "Idukki, Kerala's power house.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_078"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Who led the Kallumala samaram, the stone necklace protest of 1915 at Perinad?",
+   "o": [
+    "Vaikunda Swamikal",
+    "Sree Narayana Guru",
+    "Chattampi Swamikal",
+    "Ayyankali"
+   ],
+   "a": 3,
+   "ex": [
+    "Vaikunda Swamikal founded Samathwa Samajam.",
+    "Sree Narayana Guru led the Aruvippuram consecration in 1888.",
+    "Chattampi Swamikal wrote Vedadhikara Nirupanam.",
+    "Correct! Ayyankali urged Pulaya women to throw away stone necklaces, a mark of caste."
+   ],
+   "tip": "Kallu mala, stone necklace, Ayyankali at Perinad, Kollam.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_079"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Saint Kuriakose Elias Chavara is known for starting",
+   "o": [
+    "the Sadhu Jana Paripalana Sangham",
+    "schools attached to churches, Pallikkoodam",
+    "the Nair Service Society",
+    "the SNDP Yogam"
+   ],
+   "a": 1,
+   "ex": [
+    "SJPS was founded by Ayyankali in 1907.",
+    "Correct! He asked for a school beside every church, spreading education.",
+    "NSS was founded by Mannathu Padmanabhan in 1914.",
+    "SNDP Yogam was founded in 1903 with Sree Narayana Guru as president."
+   ],
+   "tip": "Palli plus koodam, church plus school.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_080"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Kerala was formed on",
+   "o": [
+    "26 January 1950",
+    "15 August 1947",
+    "1 November 1956",
+    "1 July 1949"
+   ],
+   "a": 2,
+   "ex": [
+    "26 January 1950 is when the Constitution came into force.",
+    "15 August 1947 is Independence Day.",
+    "Correct! The States Reorganisation Act joined Malabar with Travancore Cochin.",
+    "1 July 1949 is when Travancore Cochin was formed."
+   ],
+   "tip": "Kerala Piravi, 1 November.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_081"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The Idamalayar dam is built on a tributary of which river?",
+   "o": [
+    "Chaliyar",
+    "Pamba",
+    "Periyar",
+    "Bharathapuzha"
+   ],
+   "a": 2,
+   "ex": [
+    "Chaliyar flows through Malappuram and Kozhikode.",
+    "Pamba flows through Pathanamthitta.",
+    "Correct! Idamalayar is a tributary of the Periyar, in Ernakulam district.",
+    "Bharathapuzha flows through Palakkad and Thrissur."
+   ],
+   "tip": "Periyar, longest river, many dams.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_082"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The state fish of Kerala, the karimeen, is known in English as",
+   "o": [
+    "mackerel",
+    "sardine",
+    "pearl spot",
+    "seer fish"
+   ],
+   "a": 2,
+   "ex": [
+    "Mackerel is ayala.",
+    "Sardine is mathi or chaala.",
+    "Correct! Karimeen, the green chromide or pearl spot, was declared state fish in 2010.",
+    "Seer fish is neymeen."
+   ],
+   "tip": "Kari meen, spots shine like pearls.",
+   "img": "Green chromide",
+   "rep": 0,
+   "id": "d261225_083"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The Kuttanad region of Kerala is famous for",
+   "o": [
+    "farming below sea level",
+    "sandalwood forests",
+    "coffee estates",
+    "tea gardens"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Kuttanad farmers grow paddy below sea level.",
+    "Sandalwood grows in Marayur.",
+    "Coffee grows in Wayanad.",
+    "Tea grows in Munnar."
+   ],
+   "tip": "Kuttanad, rice bowl of Kerala.",
+   "img": "Kuttanad",
+   "rep": 0,
+   "id": "d261225_084"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Under Article 360, which emergency can the President declare?",
+   "o": [
+    "President's Rule",
+    "Financial emergency",
+    "National emergency",
+    "War emergency"
+   ],
+   "a": 1,
+   "ex": [
+    "President's Rule in a State is Article 356.",
+    "Correct! Article 360 is financial emergency, never used so far.",
+    "National emergency is Article 352.",
+    "War is covered under Article 352."
+   ],
+   "tip": "352 national, 356 state, 360 financial.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_085"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Abolition of untouchability is in Article",
+   "o": [
+    "18",
+    "17",
+    "23",
+    "15"
+   ],
+   "a": 1,
+   "ex": [
+    "18 abolishes titles.",
+    "Correct! Article 17 abolishes untouchability and makes its practice an offence.",
+    "23 bans human trafficking and forced labour.",
+    "15 bans discrimination on grounds of religion, race, caste, sex, place of birth."
+   ],
+   "tip": "17, untouchability. 18, titles.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_086"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Article 18 of the Constitution",
+   "o": [
+    "protects minorities",
+    "abolishes titles except military and academic distinctions",
+    "gives freedom of religion",
+    "abolishes untouchability"
+   ],
+   "a": 1,
+   "ex": [
+    "Minority rights are Articles 29 and 30.",
+    "Correct! The State cannot confer titles, except military or academic ones.",
+    "Freedom of religion is Articles 25 to 28.",
+    "Untouchability is Article 17."
+   ],
+   "tip": "18, no Sir, no Rai Bahadur.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_087"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the Lok Sabha is provided in Article",
+   "o": [
+    "334",
+    "330",
+    "338",
+    "332"
+   ],
+   "a": 1,
+   "ex": [
+    "334 is about the time limit of such reservation.",
+    "Correct! Article 330 is for the House of the People.",
+    "338 is the National Commission for Scheduled Castes.",
+    "332 is for State Legislative Assemblies."
+   ],
+   "tip": "330 Lok Sabha, 332 Assemblies.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_088"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The Governor can reserve a State Bill for the President's consideration under Article",
+   "o": [
+    "201",
+    "163",
+    "200",
+    "161"
+   ],
+   "a": 2,
+   "ex": [
+    "Article 201 says what the President does with a reserved Bill.",
+    "Article 163 is the Council of Ministers aiding the Governor.",
+    "Correct! Article 200 lists the Governor's options on a Bill, including reserving it.",
+    "Article 161 is the Governor's pardoning power."
+   ],
+   "tip": "200, Governor's choice. 201, President's choice.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_089"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The State Election Commission, which conducts panchayat elections, is in Article",
+   "o": [
+    "243",
+    "324",
+    "243ZA",
+    "243K"
+   ],
+   "a": 3,
+   "ex": [
+    "243 gives definitions for Part IX.",
+    "324 is the Election Commission of India for Parliament and Assemblies.",
+    "243ZA covers municipal elections.",
+    "Correct! 243K covers panchayat elections by the State Election Commission."
+   ],
+   "tip": "K for Kerala gram panchayat, a memory hook.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_090"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The 73rd Constitutional Amendment is about",
+   "o": [
+    "Anti defection",
+    "Right to education",
+    "Panchayati Raj",
+    "Municipalities"
+   ],
+   "a": 2,
+   "ex": [
+    "Anti defection came with the 52nd Amendment, 1985.",
+    "Right to education came with the 86th Amendment, 2002.",
+    "Correct! It added Part IX and the Eleventh Schedule, in force from 1993.",
+    "Municipalities came with the 74th Amendment."
+   ],
+   "tip": "73 villages, 74 towns.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_091"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under Article 361, the President and Governors",
+   "o": [
+    "can be arrested only by the CBI",
+    "are not answerable to any court for the exercise of their official powers",
+    "must appear before the Supreme Court once a year",
+    "can dismiss judges"
+   ],
+   "a": 1,
+   "ex": [
+    "No criminal case can be started against them during their term.",
+    "Correct! Article 361 gives this personal immunity during their term of office.",
+    "There is no such duty.",
+    "Judges are removed only by Parliament."
+   ],
+   "tip": "361, immunity shield.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_092"
+  },
+  {
+   "t": "cyber",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Which body is the national nodal agency for cyber security incidents under Section 70B of the IT Act?",
+   "o": [
+    "C DAC",
+    "CERT In",
+    "NIC",
+    "UIDAI"
+   ],
+   "a": 1,
+   "ex": [
+    "C DAC makes supercomputers like PARAM.",
+    "Correct! CERT In handles cyber incidents and issues alerts.",
+    "NIC builds government IT systems.",
+    "UIDAI runs Aadhaar."
+   ],
+   "tip": "Computer Emergency Response Team, India.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_093"
+  },
+  {
+   "t": "cyber",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Section 72 of the IT Act, 2000 punishes",
+   "o": [
+    "sending offensive messages",
+    "breach of confidentiality and privacy by a person given access to data",
+    "identity theft",
+    "cyber terrorism"
+   ],
+   "a": 1,
+   "ex": [
+    "Section 66A on offensive messages was struck down in Shreya Singhal, 2015.",
+    "Correct! A person who gets access to records under the Act and leaks them is punished.",
+    "Identity theft is Section 66C.",
+    "Cyber terrorism is Section 66F."
+   ],
+   "tip": "72, keep secrets.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_094"
+  },
+  {
+   "t": "cyber",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "A fraud where a criminal uses a fake text message to steal data is called",
+   "o": [
+    "smishing",
+    "spoofing",
+    "pharming",
+    "vishing"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! SMS plus phishing equals smishing.",
+    "Spoofing is faking an identity like an email address.",
+    "Pharming sends users to fake websites by changing DNS.",
+    "Vishing is voice phishing by phone call."
+   ],
+   "tip": "SMS, smishing. Voice, vishing.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_095"
+  },
+  {
+   "t": "cyber",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "A program that secretly records every key you press to steal passwords is a",
+   "o": [
+    "patch",
+    "keylogger",
+    "cookie",
+    "firewall"
+   ],
+   "a": 1,
+   "ex": [
+    "A patch is an update that fixes a bug.",
+    "Correct! Keylogger logs keys.",
+    "A cookie is a small file a website stores in your browser.",
+    "A firewall blocks unwanted network traffic."
+   ],
+   "tip": "Key plus logger.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_096"
+  },
+  {
+   "t": "science",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The chemical name of vitamin C is",
+   "o": [
+    "ascorbic acid",
+    "citric acid",
+    "retinol",
+    "calciferol"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Lack of vitamin C causes scurvy.",
+    "Citric acid is found in lemons but is not vitamin C.",
+    "Retinol is vitamin A.",
+    "Calciferol is vitamin D."
+   ],
+   "tip": "A scorbic, against scurvy.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_097"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The Thenmala dam, also called the Parappar dam, is built across which river?",
+   "o": [
+    "Kallada",
+    "Ithikkara",
+    "Pamba",
+    "Achankovil"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! The Kallada river flows into Ashtamudi Lake in Kollam.",
+    "Ithikkara flows into Paravur lake in Kollam but has no Thenmala dam.",
+    "Pamba has dams of the Sabarigiri project.",
+    "Achankovil joins the Pamba in Alappuzha."
+   ],
+   "tip": "Kallada into Ashtamudi, both in Kollam.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_098"
+  },
+  {
+   "t": "history",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The Battle of Plassey, 1757, was fought between the British and",
+   "o": [
+    "Siraj ud Daulah",
+    "Shah Alam II",
+    "Tipu Sultan",
+    "Mir Qasim"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Robert Clive won, helped by Mir Jafar's betrayal.",
+    "Shah Alam II was the Mughal emperor at Buxar.",
+    "Tipu fought the Anglo Mysore Wars.",
+    "Mir Qasim fought at Buxar in 1764."
+   ],
+   "tip": "Plassey 1757, Siraj. Buxar 1764, three rulers.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_099"
+  },
+  {
+   "t": "history",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Which Act first separated the legislative and executive functions of the Governor General's Council?",
+   "o": [
+    "Regulating Act of 1773",
+    "Pitt's India Act of 1784",
+    "Charter Act of 1853",
+    "Government of India Act of 1858"
+   ],
+   "a": 2,
+   "ex": [
+    "The 1773 Act made the Governor of Bengal the Governor General.",
+    "The 1784 Act created the Board of Control.",
+    "Correct! The 1853 Act created a separate Legislative Council and open competition for civil services.",
+    "The 1858 Act ended Company rule."
+   ],
+   "tip": "1853, last Charter Act, law separated.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_100"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The average of six consecutive even numbers is 25. The largest of them is",
+   "o": [
+    "35",
+    "30",
+    "32",
+    "28"
+   ],
+   "a": 1,
+   "ex": [
+    "35 is odd, so it cannot be in the list.",
+    "Correct! The middle value 25 lies between the 3rd and 4th, which are 24 and 26. So the numbers are 20 to 30.",
+    "32 is one step too far.",
+    "28 is the fifth number."
+   ],
+   "tip": "Average sits in the middle.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_101"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "An article bought for 400 rupees is sold at a profit of 15 percent. The selling price is",
+   "o": [
+    "450 rupees",
+    "460 rupees",
+    "480 rupees",
+    "415 rupees"
+   ],
+   "a": 1,
+   "ex": [
+    "450 is a profit of 12.5 percent.",
+    "Correct! 15 percent of 400 is 60, so 400 plus 60 is 460.",
+    "480 is a profit of 20 percent.",
+    "415 adds 15 rupees, not 15 percent."
+   ],
+   "tip": "SP equals CP times 115 by 100.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_102"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A shopkeeper marks goods 20 percent above cost and gives a 10 percent discount. His profit percent is",
+   "o": [
+    "10",
+    "12",
+    "8",
+    "2"
+   ],
+   "a": 2,
+   "ex": [
+    "10 is just 20 minus 10, a trap.",
+    "12 is wrong.",
+    "Correct! 120 times 90 by 100 is 108, so profit is 8 percent.",
+    "2 is wrong."
+   ],
+   "tip": "Net equals a plus b plus ab by 100. 20 minus 10 minus 2 is 8.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_103"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "At what rate of simple interest will a sum become three times itself in 10 years?",
+   "o": [
+    "20 percent",
+    "15 percent",
+    "10 percent",
+    "30 percent"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Interest is 2 times the principal. 200 equals R times 10, so R is 20.",
+    "15 percent is wrong.",
+    "10 percent only doubles the sum in 10 years.",
+    "30 counts the whole amount, not the interest."
+   ],
+   "tip": "Triple means interest is 2P.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_104"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The difference between compound and simple interest on 5,000 rupees at 4 percent for 2 years is",
+   "o": [
+    "40 rupees",
+    "4 rupees",
+    "8 rupees",
+    "16 rupees"
+   ],
+   "a": 2,
+   "ex": [
+    "40 is wrong.",
+    "4 halves it.",
+    "Correct! Difference equals P times r by 100 squared. 5000 times 0.0016 is 8.",
+    "16 doubles the right value."
+   ],
+   "tip": "For 2 years, D equals P r square by 10000.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_105"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A and B together can finish a work in 6 days. A alone can do it in 10 days. B alone can do it in",
+   "o": [
+    "15 days",
+    "12 days",
+    "4 days",
+    "16 days"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! 1 by 6 minus 1 by 10 equals 1 by 15.",
+    "12 is wrong.",
+    "4 is 10 minus 6, a trap.",
+    "16 is 10 plus 6."
+   ],
+   "tip": "B equals product by difference, 60 by 4.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_106"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Two numbers are in the ratio 3 : 5 and their sum is 64. The larger number is",
+   "o": [
+    "45",
+    "32",
+    "24",
+    "40"
+   ],
+   "a": 3,
+   "ex": [
+    "45 is not a multiple of 8.",
+    "32 is half of 64.",
+    "24 is the smaller number.",
+    "Correct! 3 plus 5 is 8 parts. 64 by 8 is 8. Larger is 5 times 8, 40."
+   ],
+   "tip": "Sum by total parts, then multiply.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_107"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Two trains 120 m and 180 m long run in opposite directions at 40 km per hour and 50 km per hour. How long will they take to cross each other?",
+   "o": [
+    "15 seconds",
+    "108 seconds",
+    "10 seconds",
+    "12 seconds"
+   ],
+   "a": 3,
+   "ex": [
+    "15 seconds is wrong.",
+    "108 forgets to change units.",
+    "10 seconds is wrong.",
+    "Correct! Relative speed is 90 km per hour, which is 25 m per second. 300 by 25 is 12."
+   ],
+   "tip": "Opposite, add speeds. Add lengths too.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_108"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A father is three times as old as his son. After 15 years, he will be twice as old as his son. The father's present age is",
+   "o": [
+    "45 years",
+    "30 years",
+    "60 years",
+    "40 years"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Son x, father 3x. 3x plus 15 equals 2 times x plus 15, so x is 15 and father is 45.",
+    "30 is twice the son's age, not three times.",
+    "60 is wrong.",
+    "40 is not a multiple of 3 times 15."
+   ],
+   "tip": "Make the equation, then check by putting the answer back.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_109"
+  },
+  {
+   "t": "ma_reason",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Find the next number: 2, 5, 10, 17, 26, ?",
+   "o": [
+    "35",
+    "37",
+    "38",
+    "36"
+   ],
+   "a": 1,
+   "ex": [
+    "35 adds 9 instead of 11.",
+    "Correct! These are n squared plus 1. 6 squared plus 1 is 37.",
+    "38 is wrong.",
+    "36 is 6 squared without the 1."
+   ],
+   "tip": "Gaps 3, 5, 7, 9, 11.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_110"
+  },
+  {
+   "t": "ma_reason",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "If CAT is coded as 24 by adding letter positions, what is the code for DOG?",
+   "o": [
+    "26",
+    "25",
+    "27",
+    "24"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! D 4 plus O 15 plus G 7 equals 26.",
+    "25 is one short.",
+    "27 is one more.",
+    "24 is the code of CAT."
+   ],
+   "tip": "A 1, E 5, J 10, O 15, T 20.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_111"
+  },
+  {
+   "t": "ma_reason",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "A is B's brother. C is A's mother. D is C's father. How is D related to B?",
+   "o": [
+    "Grandfather",
+    "Uncle",
+    "Great grandfather",
+    "Father"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! C is mother of both A and B, and D is C's father, so D is B's maternal grandfather.",
+    "An uncle is a parent's brother.",
+    "Great grandfather is one more generation up.",
+    "B's father is C's husband, not D."
+   ],
+   "tip": "Mother's father is grandfather.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_112"
+  },
+  {
+   "t": "ma_reason",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Ravi walks 4 km north, turns right and walks 3 km. How far is he from the start?",
+   "o": [
+    "6 km",
+    "7 km",
+    "1 km",
+    "5 km"
+   ],
+   "a": 3,
+   "ex": [
+    "6 km is wrong.",
+    "7 km is total distance walked, not displacement.",
+    "1 km is 4 minus 3, wrong.",
+    "Correct! Right of north is east. 3, 4, 5 right triangle gives 5 km."
+   ],
+   "tip": "3, 4, 5 triangle.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_113"
+  },
+  {
+   "t": "ma_reason",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Statements: No cat is a dog. All dogs are pets. Conclusions: I. Some pets are not cats. II. No pet is a cat.",
+   "o": [
+    "Both follow",
+    "Only I follows",
+    "Only II follows",
+    "Neither follows"
+   ],
+   "a": 1,
+   "ex": [
+    "II does not follow.",
+    "Correct! The pets that are dogs are surely not cats.",
+    "Some pets other than dogs may be cats, so II is not certain.",
+    "I follows."
+   ],
+   "tip": "No A is B, all B are C, gives some C are not A.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_114"
+  },
+  {
+   "t": "ma_reason",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "In a row of 40 students, Meera is 15th from the left. What is her position from the right?",
+   "o": [
+    "27th",
+    "26th",
+    "25th",
+    "24th"
+   ],
+   "a": 1,
+   "ex": [
+    "27 adds 2.",
+    "Correct! Total plus 1 minus given position. 41 minus 15 is 26.",
+    "25 forgets to add 1.",
+    "24 is wrong."
+   ],
+   "tip": "Left plus right equals total plus 1.",
+   "img": null,
+   "rep": 0,
+   "id": "d261225_115"
+  }
+ ],
+ "lines": [
+  "Article 235 gives the High Court control over subordinate courts.",
+  "The Bharatiya Nyaya Sanhita has 358 sections.",
+  "Section 63 of the Sakshya Adhiniyam replaced Section 65B.",
+  "Sasthamkotta in Kollam is the largest freshwater lake in Kerala.",
+  "Pallivasal near Munnar was the first hydel project in Kerala.",
+  "In December 2026, the rare disease list grew to 68 diseases.",
+  "The HTT 40 trainer Ankur joined the Air Force at Tambaram.",
+  "Mala fide means bad faith, and bona fide means good faith."
+ ],
+ "words": [
+  "absconder",
+  "jurisprudence",
+  "accommodation",
+  "glossophobia",
+  "matricide",
+  "dipsomania",
+  "ordinance",
+  "ransomware",
+  "smishing",
+  "eyewitness"
+ ]
+}
