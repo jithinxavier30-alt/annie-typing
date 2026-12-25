@@ -266,6 +266,13 @@
    "date": "2026-12-25",
    "file": "daily-2026-12-25.json",
    "kind": "daily"
+  },
+  {
+   "id": "write-2026-12-26",
+   "title": "Writing practice · 26 Dec 2026",
+   "date": "2026-12-26",
+   "file": "write-2026-12-26.json",
+   "kind": "writing"
   }
  ]
 }
