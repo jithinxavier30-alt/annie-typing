@@ -1,0 +1,757 @@
+{
+ "id": "week-2026-12-27",
+ "title": "Weekly pack · 27 Dec 2026",
+ "date": "2026-12-27",
+ "kind": "weekly",
+ "questions": [
+  {
+   "id": "w261227_01",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Change into passive voice: 'They are building a new bridge.'",
+   "o": [
+    "A new bridge is built by them.",
+    "A new bridge is being built by them.",
+    "A new bridge has been built by them.",
+    "A new bridge was being built by them."
+   ],
+   "a": 1,
+   "ex": [
+    "'Is built' is simple present. The sentence is present continuous, so we need 'being'.",
+    "Correct! Present continuous active (are building) becomes is or are + being + past participle.",
+    "'Has been built' is present perfect passive. It means the work is finished.",
+    "'Was being built' is past continuous. The original is in the present."
+   ],
+   "tip": "ING in active means BEING in passive.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261227_02",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Change into indirect speech: He said, 'I am tired.'",
+   "o": [
+    "He said that I am tired.",
+    "He said that he was tired.",
+    "He said that he is tired.",
+    "He told that he was tired."
+   ],
+   "a": 1,
+   "ex": [
+    "The pronoun must change from I to he, and the tense must go back.",
+    "Correct! Reporting verb in past, so am becomes was, and I becomes he.",
+    "The tense must shift back from is to was because 'said' is in the past.",
+    "'Told' needs an object, like 'told me'. 'He told that' is wrong."
+   ],
+   "tip": "Said in the past pushes the verb one step back. Am goes to was.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261227_03",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Choose the correct question tag: 'Let us go for a walk, ___?'",
+   "o": [
+    "shall we",
+    "will you",
+    "don't we",
+    "won't we"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! 'Let us' or 'let's' always takes the tag 'shall we'.",
+    "'Will you' is the tag for 'Let me' or orders like 'Open the door'.",
+    "'Don't we' is used after statements with the plain verb 'we go'.",
+    "'Won't we' follows 'we will', not 'let us'."
+   ],
+   "tip": "Let US, SHALL WE. Us and we go together.",
+   "img": null,
+   "rep": 2,
+   "src": "HC style"
+  },
+  {
+   "id": "w261227_04",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Fill in the blank: 'If I ___ a bird, I would fly to you.'",
+   "o": [
+    "am",
+    "was",
+    "were",
+    "had been"
+   ],
+   "a": 2,
+   "ex": [
+    "'Am' is for real present facts, not an imaginary wish.",
+    "'Was' is used in speech, but exams follow the rule of 'were' for imaginary situations.",
+    "Correct! In unreal second conditional sentences, 'were' is used for all persons.",
+    "'Had been' would need 'would have flown' in the third conditional."
+   ],
+   "tip": "If I were a bird. Dreams always wear WERE.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261227_05",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Fill in the blank: 'He is good ___ mathematics.'",
+   "o": [
+    "in",
+    "at",
+    "on",
+    "with"
+   ],
+   "a": 1,
+   "ex": [
+    "'Good in' is a common error. Exams expect 'good at' for skill.",
+    "Correct! We are good at or bad at a skill or subject.",
+    "'On' is not used with 'good' for skill.",
+    "'Good with' is used for people or tools, as in good with children."
+   ],
+   "tip": "Good AT, bad AT. Skill sits AT the top.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261227_06",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Spot the error: 'Each of the boys (A) / have done (B) / his homework (C) / No error (D)'",
+   "o": [
+    "Each of the boys",
+    "have done",
+    "his homework",
+    "No error"
+   ],
+   "a": 1,
+   "ex": [
+    "'Each of the boys' is correct. The subject is 'each'.",
+    "Correct! 'Each' is singular, so the verb must be 'has done'.",
+    "'His' is correct because it agrees with singular 'each'.",
+    "There is an error in part B."
+   ],
+   "tip": "EACH is one, so it HAS.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261227_07",
+   "t": "en_grammar",
+   "lv": 2,
+   "q": "Choose the correct article: 'He is ___ honest man.'",
+   "o": [
+    "a",
+    "an",
+    "the",
+    "no article"
+   ],
+   "a": 1,
+   "ex": [
+    "'A' is used before a consonant sound. Honest starts with a vowel sound.",
+    "Correct! The h in honest is silent, so it starts with the vowel sound 'o'. We use 'an'.",
+    "'The' would point to a particular man already known.",
+    "A singular countable noun needs an article here."
+   ],
+   "tip": "Listen, not look. Honest sounds like onest, so AN.",
+   "img": null,
+   "rep": 2,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261227_08",
+   "t": "en_legal",
+   "lv": 2,
+   "q": "What does 'sub judice' mean?",
+   "o": [
+    "A case already decided",
+    "A matter under consideration by a court",
+    "A judge who is absent",
+    "An order from a higher court"
+   ],
+   "a": 1,
+   "ex": [
+    "A decided case is 'res judicata', meaning a thing already judged.",
+    "Correct! Sub judice means under a judge. Such a matter is still pending before a court.",
+    "This is not the meaning. Sub means under, judice means a judge.",
+    "An order from a higher court to a lower court could be a writ, not sub judice."
+   ],
+   "tip": "SUB is under, like a submarine under water. Sub judice is under the judge.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261227_09",
+   "t": "en_legal",
+   "lv": 2,
+   "q": "What is the meaning of 'bona fide'?",
+   "o": [
+    "In bad faith",
+    "In good faith, genuine",
+    "By force",
+    "Without a lawyer"
+   ],
+   "a": 1,
+   "ex": [
+    "In bad faith is 'mala fide'. Mala means bad.",
+    "Correct! Bona fide means in good faith, real and honest.",
+    "By force is 'vi et armis' in old legal Latin, not bona fide.",
+    "Without a lawyer is not the meaning."
+   ],
+   "tip": "BONA sounds like bonus, something good. Bona fide is good faith.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261227_10",
+   "t": "en_legal",
+   "lv": 2,
+   "q": "A person who helps or encourages another to commit a crime is called",
+   "o": [
+    "an abettor",
+    "an arbiter",
+    "an advocate",
+    "an appellant"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! An abettor aids or instigates the crime. Abetment is a crime under the BNS.",
+    "An arbiter or arbitrator settles a dispute outside court.",
+    "An advocate argues a case for a client.",
+    "An appellant files an appeal in a higher court."
+   ],
+   "tip": "ABETtor makes a BET on the crime, he backs it.",
+   "img": null,
+   "rep": 2,
+   "src": "HC style"
+  },
+  {
+   "id": "w261227_11",
+   "t": "en_rare",
+   "lv": 2,
+   "q": "Fear of heights is called",
+   "o": [
+    "Hydrophobia",
+    "Acrophobia",
+    "Claustrophobia",
+    "Agoraphobia"
+   ],
+   "a": 1,
+   "ex": [
+    "Hydrophobia is fear of water. Hydro means water.",
+    "Correct! Acro means high or top, like acrobat. Acrophobia is fear of heights.",
+    "Claustrophobia is fear of closed spaces.",
+    "Agoraphobia is fear of open or crowded places. Agora was a market place."
+   ],
+   "tip": "ACROBATS climb high. ACROphobia is fear of high places.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261227_12",
+   "t": "en_oneword",
+   "lv": 2,
+   "q": "One word for 'a person who cannot be corrected'",
+   "o": [
+    "Incorrigible",
+    "Invincible",
+    "Indelible",
+    "Inevitable"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Incorrigible means one who cannot be corrected or reformed.",
+    "Invincible means one who cannot be defeated.",
+    "Indelible means something that cannot be erased, like the ink used in elections.",
+    "Inevitable means something that cannot be avoided."
+   ],
+   "tip": "In + CORRIGE (correct) + ible. Cannot be corrected.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261227_13",
+   "t": "en_idiom",
+   "lv": 2,
+   "q": "What does the idiom 'to burn the midnight oil' mean?",
+   "o": [
+    "To waste money",
+    "To work or study late into the night",
+    "To cause a fire",
+    "To make someone angry"
+   ],
+   "a": 1,
+   "ex": [
+    "Wasting money is 'to burn a hole in one's pocket'.",
+    "Correct! It means to work or study till very late at night.",
+    "The idiom is not about a real fire.",
+    "Making someone angry is 'to add fuel to the fire'."
+   ],
+   "tip": "Old lamps burned oil at midnight while students studied.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261227_14",
+   "t": "en_vocab",
+   "lv": 2,
+   "q": "Choose the synonym of 'BENEVOLENT'.",
+   "o": [
+    "Cruel",
+    "Kind",
+    "Lazy",
+    "Proud"
+   ],
+   "a": 1,
+   "ex": [
+    "Cruel is the opposite, an antonym.",
+    "Correct! Benevolent means kind and wanting to do good. Bene means good.",
+    "Lazy has no link with bene, good.",
+    "Proud is not the meaning."
+   ],
+   "tip": "BENE is good, like benefit. A benevolent man does good.",
+   "img": null,
+   "rep": 2,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261227_15",
+   "t": "en_spell",
+   "lv": 2,
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "Accommodation",
+    "Acommodation",
+    "Accomodation",
+    "Acomodation"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Accommodation has double c and double m.",
+    "This has only one c.",
+    "This has only one m.",
+    "This has one c and one m."
+   ],
+   "tip": "Accommodation is a big room, it fits two Cs and two Ms.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261227_16",
+   "t": "polity",
+   "lv": 2,
+   "q": "Which Article of the Constitution deals with the Right to Constitutional Remedies?",
+   "o": [
+    "Article 21",
+    "Article 32",
+    "Article 226",
+    "Article 14"
+   ],
+   "a": 1,
+   "ex": [
+    "Article 21 protects life and personal liberty.",
+    "Correct! Article 32 lets a person go directly to the Supreme Court for fundamental rights. Ambedkar called it the heart and soul of the Constitution.",
+    "Article 226 gives writ power to High Courts, and it is wider than Article 32.",
+    "Article 14 gives equality before law."
+   ],
+   "tip": "32 teeth guard the body. Article 32 guards your rights.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261227_17",
+   "t": "polity",
+   "lv": 2,
+   "q": "The Kerala High Court is located in which city?",
+   "o": [
+    "Thiruvananthapuram",
+    "Kochi",
+    "Kozhikode",
+    "Thrissur"
+   ],
+   "a": 1,
+   "ex": [
+    "Thiruvananthapuram is the state capital, but the High Court is not there.",
+    "Correct! The High Court of Kerala sits at Ernakulam in Kochi. It also has jurisdiction over Lakshadweep.",
+    "Kozhikode does not have a High Court bench.",
+    "Thrissur is the cultural capital of Kerala."
+   ],
+   "tip": "Capital is south, Court is in Kochi, the commercial capital.",
+   "img": "High Court of Kerala",
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261227_18",
+   "t": "newlaws",
+   "lv": 2,
+   "q": "The Bharatiya Nyaya Sanhita, 2023 replaced which law?",
+   "o": [
+    "Code of Criminal Procedure, 1973",
+    "Indian Evidence Act, 1872",
+    "Indian Penal Code, 1860",
+    "Information Technology Act, 2000"
+   ],
+   "a": 2,
+   "ex": [
+    "The CrPC was replaced by the Bharatiya Nagarik Suraksha Sanhita.",
+    "The Evidence Act was replaced by the Bharatiya Sakshya Adhiniyam.",
+    "Correct! BNS replaced the IPC. The three new laws came into force on 1 July 2024.",
+    "The IT Act was not replaced by these laws."
+   ],
+   "tip": "Nyaya is justice, about crimes. Sakshya is evidence. Suraksha is procedure.",
+   "img": null,
+   "rep": 3,
+   "src": "HC style"
+  },
+  {
+   "id": "w261227_19",
+   "t": "kerala",
+   "lv": 2,
+   "q": "Who led the Vaikom Satyagraha's famous march, the Savarna Jatha, in 1924?",
+   "o": [
+    "Mannathu Padmanabhan",
+    "K Kelappan",
+    "A K Gopalan",
+    "Chattampi Swamikal"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Mannathu Padmanabhan led the Savarna Jatha from Vaikom to Thiruvananthapuram in support of the satyagraha.",
+    "K Kelappan led the Guruvayur Satyagraha of 1931 to 1932.",
+    "A K Gopalan was a volunteer captain at Guruvayur.",
+    "Chattampi Swamikal was a social reformer who wrote Vedadhikara Nirupanam."
+   ],
+   "tip": "Mannathu Marched. M and M.",
+   "img": "Vaikom Mahadeva Temple",
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261227_20",
+   "t": "science",
+   "lv": 2,
+   "q": "Which gas is mostly found in LPG?",
+   "o": [
+    "Methane",
+    "Butane",
+    "Hydrogen",
+    "Ethane"
+   ],
+   "a": 1,
+   "ex": [
+    "Methane is the main gas in CNG and biogas.",
+    "Correct! LPG is mainly butane and propane.",
+    "Hydrogen is not stored as LPG.",
+    "Ethane is only a small part of natural gas."
+   ],
+   "tip": "LPG, Liquid Propane and Butane. CNG, Can be Natural Methane.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261227_21",
+   "t": "science",
+   "lv": 2,
+   "q": "Deficiency of which vitamin causes scurvy?",
+   "o": [
+    "Vitamin A",
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "a": 1,
+   "ex": [
+    "Vitamin A deficiency causes night blindness.",
+    "Correct! Lack of vitamin C causes scurvy, with bleeding gums.",
+    "Vitamin D deficiency causes rickets.",
+    "Vitamin K is needed for blood clotting."
+   ],
+   "tip": "C for scurvy, C for citrus fruits.",
+   "img": null,
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261227_22",
+   "t": "history",
+   "lv": 2,
+   "q": "Who founded the Arya Samaj in 1875?",
+   "o": [
+    "Raja Ram Mohan Roy",
+    "Swami Dayananda Saraswati",
+    "Swami Vivekananda",
+    "Jyotiba Phule"
+   ],
+   "a": 1,
+   "ex": [
+    "Raja Ram Mohan Roy founded the Brahmo Samaj in 1828.",
+    "Correct! Swami Dayananda Saraswati founded the Arya Samaj in Bombay in 1875. He gave the call Go back to the Vedas.",
+    "Swami Vivekananda founded the Ramakrishna Mission in 1897.",
+    "Jyotiba Phule founded the Satyashodhak Samaj in 1873."
+   ],
+   "tip": "Arya Samaj, back to the Vedas, said Dayananda.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261227_23",
+   "t": "geography",
+   "lv": 2,
+   "q": "What is the highest peak in South India?",
+   "o": [
+    "Doddabetta",
+    "Anamudi",
+    "Agasthyamala",
+    "Mahendragiri"
+   ],
+   "a": 1,
+   "ex": [
+    "Doddabetta is the highest peak of the Nilgiris, in Tamil Nadu.",
+    "Correct! Anamudi, about 2695 metres, in Idukki district, Kerala, is the highest peak south of the Himalayas.",
+    "Agasthyamala is a peak near Thiruvananthapuram, much lower.",
+    "Mahendragiri is a peak in the Eastern Ghats region."
+   ],
+   "tip": "ANA is elephant. Anamudi looks like an elephant head.",
+   "img": "Anamudi",
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261227_24",
+   "t": "geography",
+   "lv": 2,
+   "q": "The Palakkad Gap lies between which two hill ranges?",
+   "o": [
+    "Nilgiri Hills and Anaimalai Hills",
+    "Cardamom Hills and Agasthyamala",
+    "Nilgiri Hills and Shevaroy Hills",
+    "Anaimalai Hills and Palani Hills"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! The Palakkad Gap is the wide break between the Nilgiris in the north and the Anaimalai Hills in the south.",
+    "Cardamom Hills and Agasthyamala are further south. The Shencottah Gap is near them.",
+    "The Shevaroy Hills are in the Eastern Ghats.",
+    "Anaimalai and Palani Hills are joined, with no big gap between them."
+   ],
+   "tip": "N for North, Nilgiris. A for Anaimalai below.",
+   "img": "Palakkad Gap",
+   "rep": 2,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261227_25",
+   "t": "geography",
+   "lv": 2,
+   "q": "Silent Valley National Park is in which district of Kerala?",
+   "o": [
+    "Wayanad",
+    "Palakkad",
+    "Idukki",
+    "Kannur"
+   ],
+   "a": 1,
+   "ex": [
+    "Wayanad has the Wayanad Wildlife Sanctuary.",
+    "Correct! Silent Valley National Park is in Palakkad district. A people's movement saved it from a dam project, and it became a national park in 1984.",
+    "Idukki has Eravikulam National Park, home of the Nilgiri tahr.",
+    "Kannur has the Aralam Wildlife Sanctuary."
+   ],
+   "tip": "Silent Valley and Palakkad Gap, both in Palakkad.",
+   "img": "Silent Valley National Park",
+   "rep": 3,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261227_26",
+   "t": "ma_arith",
+   "lv": 2,
+   "q": "A price is raised by 20 percent and then reduced by 20 percent. What is the net change?",
+   "o": [
+    "No change",
+    "4 percent decrease",
+    "4 percent increase",
+    "2 percent decrease"
+   ],
+   "a": 1,
+   "ex": [
+    "Not zero, because the 20 percent cut is on a bigger number.",
+    "Correct! Net change = 20 minus 20 minus 20 times 20 by 100 = minus 4. So a 4 percent decrease.",
+    "An increase is not possible when the same rate is added and then cut.",
+    "Two percent is a guess. Use the formula a plus b plus ab by 100."
+   ],
+   "tip": "Same up and same down always gives a loss of x squared by 100.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261227_27",
+   "t": "ma_arith",
+   "lv": 2,
+   "q": "A can do a work in 10 days and B in 15 days. Together, in how many days will they finish it?",
+   "o": [
+    "5",
+    "6",
+    "8",
+    "12"
+   ],
+   "a": 1,
+   "ex": [
+    "Five is too fast. Each day they do only one sixth.",
+    "Correct! One tenth plus one fifteenth = 5 by 30 = 1 by 6. So 6 days.",
+    "Eight days is wrong because their joint rate is one sixth.",
+    "Twelve days is the average, not the joint time."
+   ],
+   "tip": "Together time = product by sum = 150 by 25 = 6.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261227_28",
+   "t": "ma_arith",
+   "lv": 2,
+   "q": "What is the simple interest on Rs 5000 at 8 percent per year for 3 years?",
+   "o": [
+    "Rs 1000",
+    "Rs 1200",
+    "Rs 1500",
+    "Rs 800"
+   ],
+   "a": 1,
+   "ex": [
+    "Rs 1000 would be for 2.5 years.",
+    "Correct! SI = P times R times T by 100 = 5000 times 8 times 3 by 100 = 1200.",
+    "Rs 1500 would need 10 percent.",
+    "Rs 800 would be for 2 years."
+   ],
+   "tip": "SI is PRT by 100. Peter Reads Ten books.",
+   "img": null,
+   "rep": 2,
+   "src": "PSC style"
+  },
+  {
+   "id": "w261227_29",
+   "t": "ma_reason",
+   "lv": 2,
+   "q": "Pointing to a man, Rani said, 'He is the son of my father's only son.' How is the man related to Rani?",
+   "o": [
+    "Brother",
+    "Nephew",
+    "Son",
+    "Cousin"
+   ],
+   "a": 1,
+   "ex": [
+    "Rani's father's only son is Rani's brother, not the man himself.",
+    "Correct! Father's only son is Rani's brother. His son is Rani's nephew.",
+    "He would be her son only if she said 'my son'.",
+    "A cousin is a child of an uncle or aunt."
+   ],
+   "tip": "Break it from the end. Father's only son equals brother. Brother's son equals nephew.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  },
+  {
+   "id": "w261227_30",
+   "t": "ma_reason",
+   "lv": 2,
+   "q": "Find the next number: 2, 6, 12, 20, 30, ?",
+   "o": [
+    "40",
+    "42",
+    "36",
+    "44"
+   ],
+   "a": 1,
+   "ex": [
+    "Forty breaks the pattern of growing gaps.",
+    "Correct! Gaps are 4, 6, 8, 10, so next gap is 12. 30 plus 12 = 42. These are n times n plus 1.",
+    "Thirty six adds only 6.",
+    "Forty four adds 14, skipping 12."
+   ],
+   "tip": "1x2, 2x3, 3x4, 4x5, 5x6, 6x7 = 42.",
+   "img": null,
+   "rep": 3,
+   "src": "SSC style"
+  }
+ ],
+ "series": [
+  {
+   "id": "mapkite",
+   "chapters": [
+    {
+     "id": "mk4",
+     "level": 2,
+     "title": "The Door in the Hills",
+     "photo": "Western Ghats",
+     "pages": [
+      "The red map kite pulled Meera and Kannan south over Kerala. Below them, a long green wall of hills ran from north to south. These are the Western Ghats, said the kite in its paper voice. They are older than the Himalayas. In 2012 UNESCO made them a World Heritage Site because so many rare plants and animals live here. Kannan held the string tight. Where are we going? he asked.",
+      "The kite flew over tea gardens near Munnar in Idukki. A great rock rose above the clouds. That is Anamudi, said the kite. It is about 2695 metres high, the highest peak in South India. Ana means elephant, and the top looks like an elephant's head. Meera looked down at the grassy slopes. Look, wild goats, she said. Those are Nilgiri tahr, said the kite. Eravikulam National Park keeps them safe.",
+      "Then the kite swooped north. Suddenly the green wall broke open, as if someone had cut a door in it. This is the Palakkad Gap, said the kite. It lies between the Nilgiri Hills and the Anaimalai Hills. Warm winds and trains pass through it from Tamil Nadu into Kerala. Kannan felt the wind push the kite. So the mountains have a door, he laughed. Just like your house, said Meera.",
+      "Near the gap was a quiet forest. No cicadas sang there, people said, so it was named Silent Valley. Long ago a dam was planned here, said the kite. Poets, scientists and ordinary people fought to save it. In 1984 it became a national park. Meera listened. Something was moving in the tall trees. A black monkey with a silver mane peeped out. Then the kite string began to slip from Kannan's hand."
+     ],
+     "card": {
+      "title": "Western Ghats of Kerala",
+      "facts": [
+       "Western Ghats became a UNESCO World Heritage Site in 2012.",
+       "Anamudi in Idukki, about 2695 m, is the highest peak in South India.",
+       "Eravikulam National Park protects the Nilgiri tahr.",
+       "The Palakkad Gap lies between the Nilgiri and Anaimalai Hills.",
+       "Silent Valley in Palakkad became a national park in 1984."
+      ]
+     },
+     "qs": [
+      "w261227_23",
+      "w261227_24",
+      "w261227_25"
+     ]
+    }
+   ]
+  }
+ ],
+ "lines": [
+  "Article 32 lets a citizen go straight to the Supreme Court.",
+  "The High Court of Kerala sits at Ernakulam in Kochi.",
+  "Sub judice means a matter still before a court.",
+  "Anamudi is the highest peak in South India.",
+  "The Palakkad Gap lies between the Nilgiri and Anaimalai Hills.",
+  "Silent Valley became a national park in 1984.",
+  "Swami Dayananda Saraswati founded the Arya Samaj in 1875.",
+  "Lack of vitamin C causes scurvy."
+ ],
+ "words": [
+  "abettor",
+  "incorrigible",
+  "acrophobia",
+  "benevolent",
+  "accommodation",
+  "judice",
+  "anamudi",
+  "satyagraha",
+  "scurvy",
+  "butane"
+ ],
+ "repeats": {
+  "w261220_01": 4
+ }
+}
