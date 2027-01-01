@@ -336,6 +336,13 @@
    "date": "2027-01-01",
    "file": "daily-2027-01-01.json",
    "kind": "daily"
+  },
+  {
+   "id": "write-2027-01-02",
+   "title": "Writing practice · 2 Jan 2027",
+   "date": "2027-01-02",
+   "file": "write-2027-01-02.json",
+   "kind": "writing"
   }
  ]
 }

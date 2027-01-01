@@ -1,0 +1,124 @@
+{
+ "id": "write-2027-01-02",
+ "title": "Writing practice · 2 Jan 2027",
+ "date": "2027-01-02",
+ "kind": "writing",
+ "writing": {
+  "date": "2027-01-02",
+  "title": "Clean air, the Domestic Violence Act and e-courts",
+  "mins": 60,
+  "precis": {
+   "passage": "Every time we breathe, we take in about half a litre of air. For most of history, people did not worry about what that air contained. Today, in many towns and cities, the air carries tiny particles of dust, smoke and chemicals that are far too small to see. These particles come from vehicle exhaust, factories, burning of crop waste, construction sites and even the fires we use for cooking in some homes.\nThe smallest particles are the most dangerous. They travel deep into the lungs and can even pass into the blood. Doctors have linked polluted air to asthma, lung disease, heart attacks and strokes. Children are hit hardest, because their lungs are still growing and they breathe faster than adults. Old people and those who already have an illness also suffer more. Studies show that dirty air shortens the lives of millions of people around the world every year, making it one of the biggest threats to public health.\nThe harm does not stop with health. Polluted air reduces the amount of work people can do, keeps children away from school on bad days and damages crops by blocking sunlight. It also costs the government large sums in hospital care.\nYet air pollution is not a problem without answers. Cleaner fuels, better public transport, electric vehicles and strict checks on factory smoke can make a real difference. Farmers can be helped with machines that turn crop waste into useful products instead of burning it. Planting trees along roads traps some of the dust. Each of us can also help by walking or cycling for short trips, sharing vehicles and never burning waste in the open.\nClean air is not a luxury. It is a basic need, just like clean water and safe food, and protecting it is the duty of everyone.",
+   "target": 101,
+   "title": "Clean Air for All",
+   "model": "Air pollution, caused by vehicles, factories, crop burning, construction and cooking fires, fills the air with tiny particles that enter the lungs and blood. It causes asthma, heart disease and strokes, harms children and the old most, and shortens millions of lives. It also lowers work output, keeps children from school, damages crops and raises health costs. Cleaner fuels, public transport, electric vehicles, factory checks, better use of crop waste, trees and simple personal habits can reduce it. Clean air is a basic need that everyone must protect.",
+   "points": [
+    "Air pollution comes from vehicles, factories, crop burning, construction and cooking fires.",
+    "Tiny particles enter the lungs and blood and cause asthma, heart disease and strokes.",
+    "Children, old people and the sick suffer most; millions of lives are shortened.",
+    "Pollution also lowers work, keeps children from school, harms crops and costs money.",
+    "Cleaner fuels, transport, factory checks, trees and personal habits can reduce it.",
+    "Clean air is a basic need and everyone's duty to protect."
+   ]
+  },
+  "comp": {
+   "passage": "Violence against women does not always happen on the street. Very often it happens inside the home, at the hands of a husband or other relatives. For a long time such abuse was treated as a private family matter. To change this, Parliament passed the Protection of Women from Domestic Violence Act in 2005. It came into force on 26 October 2006.\nThe Act gives a wide meaning to domestic violence. It is not limited to beating. It also covers sexual abuse, insults and threats that hurt a woman's mind, which the law calls verbal and emotional abuse, and economic abuse, such as taking away her salary or refusing her money for basic needs. The Act protects not only wives but also women in a relationship like marriage, as well as mothers, sisters, daughters and widows living in a shared household.\nA woman facing such violence, or any person on her behalf, can approach a Magistrate. The law also provides Protection Officers, who help her prepare a report called a domestic incident report, and service providers who give shelter, medical help and legal advice. The Magistrate can pass a protection order that stops the abuser from committing violence or contacting her. One of the most important features of the Act is the right to reside. A woman cannot be thrown out of the shared household, whether or not she owns any share in it. The Magistrate can also order monetary relief, temporary custody of children and compensation.\nThe Act is mainly a civil law. Its aim is to give quick relief and safety to the woman rather than only to punish. However, if the abuser disobeys a protection order, it becomes an offence and he can be sent to jail.\nA law alone cannot end domestic violence. Society must also learn that every woman has the right to live with dignity and without fear in her own home.",
+   "questions": [
+    {
+     "q": "Why was domestic violence not dealt with properly for a long time?",
+     "points": [
+      "It was treated as a private family matter."
+     ]
+    },
+    {
+     "q": "When was the Act passed and when did it come into force?",
+     "points": [
+      "Passed in 2005.",
+      "Came into force on 26 October 2006."
+     ]
+    },
+    {
+     "q": "Name the kinds of abuse covered by the Act.",
+     "points": [
+      "Physical, sexual, verbal and emotional, and economic abuse."
+     ]
+    },
+    {
+     "q": "Give one example of economic abuse from the passage.",
+     "points": [
+      "Taking away her salary or refusing her money for basic needs."
+     ]
+    },
+    {
+     "q": "Besides wives, which women does the Act protect?",
+     "points": [
+      "Women in a relationship like marriage, and mothers, sisters, daughters and widows in a shared household."
+     ]
+    },
+    {
+     "q": "Who can approach the Magistrate under the Act?",
+     "points": [
+      "The woman facing violence or any person on her behalf."
+     ]
+    },
+    {
+     "q": "What is the role of a Protection Officer?",
+     "points": [
+      "Helps the woman prepare a domestic incident report and get help."
+     ]
+    },
+    {
+     "q": "What is meant by the right to reside?",
+     "points": [
+      "She cannot be thrown out of the shared household, even if she owns no share in it."
+     ]
+    },
+    {
+     "q": "Why is the Act called mainly a civil law, and when does a criminal offence arise?",
+     "points": [
+      "Its aim is quick relief and safety, not only punishment.",
+      "Disobeying a protection order is an offence punishable with jail."
+     ]
+    },
+    {
+     "q": "What is the central idea of the passage?",
+     "points": [
+      "The 2005 Act protects women from all forms of violence at home and gives quick relief such as protection and residence orders.",
+      "Law must be supported by a change in society's attitude so every woman lives with dignity."
+     ]
+    }
+   ]
+  },
+  "essays": [
+   {
+    "topic": "E-courts and virtual hearings: justice at the click of a button",
+    "points": [
+     "What e-courts are: e-filing, online case status, video hearings",
+     "Saves time, travel and money for litigants and witnesses",
+     "Helped courts keep working during the Covid period",
+     "Challenges: poor internet, digital skills, data safety",
+     "Need for training and help desks so no one is left behind"
+    ]
+   },
+   {
+    "topic": "Drug abuse among young people: causes and cures",
+    "points": [
+     "Growing problem in schools and colleges",
+     "Causes: peer pressure, stress, easy availability",
+     "Harm to health, studies, families and society",
+     "Role of parents, teachers, police and the NDPS Act",
+     "Awareness, sports, counselling and rehabilitation"
+    ]
+   },
+   {
+    "topic": "My experience of helping someone in need",
+    "points": [
+     "Describe the situation and the person who needed help",
+     "What you did and how you felt at that moment",
+     "Any difficulty you faced",
+     "The lesson you learned about kindness and duty"
+    ]
+   }
+  ]
+ }
+}
