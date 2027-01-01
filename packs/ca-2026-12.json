@@ -1,0 +1,714 @@
+{
+ "id": "ca-2026-12",
+ "title": "Current Affairs · December 2026",
+ "date": "2027-01-01",
+ "kind": "current",
+ "topics": {
+  "currentaffairs": {
+   "name": "Current Affairs",
+   "icon": "📰"
+  }
+ },
+ "questions": [
+  {
+   "id": "ca2612_01",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In December 2026, the Constitution (107th Amendment) Act raised the maximum number of Lok Sabha seats to how many?",
+   "o": [
+    "550",
+    "650",
+    "815",
+    "850"
+   ],
+   "a": 3,
+   "ex": [
+    "550 was the old maximum under Article 81 before this change.",
+    "650 is the new maximum strength for a state Legislative Assembly, not the Lok Sabha.",
+    "815 is the new cap for seats from the states only; 35 more are for Union Territories.",
+    "Correct! The 107th Amendment, assented on 12 December 2026, raised the Lok Sabha cap to 850 seats."
+   ],
+   "tip": "850 = 815 states + 35 UTs. Think '8-5-0, the House grows by half'.",
+   "img": "Parliament House, New Delhi",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_02",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The laws that got President's assent on 12 December 2026 reserve what share of seats for women in the Lok Sabha and state assemblies?",
+   "o": [
+    "One fourth",
+    "One third",
+    "One half",
+    "Two fifths"
+   ],
+   "a": 1,
+   "ex": [
+    "One fourth (25%) is not the quota. It is close to the 1/4 negative mark in your exam, not the women's quota.",
+    "Correct! One third (33%) of seats are reserved for women, filled by rotation after the first delimitation.",
+    "One half (50%) is the uniform increase in seats each state gets, not the women's quota.",
+    "Two fifths (40%) is the shortlist line in the HC Assistant exam, not this quota."
+   ],
+   "tip": "Women get one THIRD. Three letters in 'her', one third for her.",
+   "img": null,
+   "rep": 0
+  },
+  {
+   "id": "ca2612_03",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under the delimitation laws assented in December 2026, what is the new maximum strength of a state Legislative Assembly?",
+   "o": [
+    "500",
+    "600",
+    "650",
+    "850"
+   ],
+   "a": 2,
+   "ex": [
+    "500 was the old maximum under Article 170.",
+    "600 is not the figure in the new law.",
+    "Correct! The maximum size of a state assembly rises from 500 to 650.",
+    "850 is the new maximum for the Lok Sabha."
+   ],
+   "tip": "Assembly 6-5-0, Lok Sabha 8-5-0. Both end in 50.",
+   "img": null,
+   "rep": 0
+  },
+  {
+   "id": "ca2612_04",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "After two new judges took oath on 22 December 2026, the Supreme Court of India reached its full sanctioned strength of how many judges, including the CJI?",
+   "o": [
+    "31",
+    "34",
+    "36",
+    "38"
+   ],
+   "a": 3,
+   "ex": [
+    "31 was the strength fixed in 2008.",
+    "34 was the strength fixed in 2019.",
+    "36 is not the sanctioned figure.",
+    "Correct! With Justices Ashwani Kumar Mishra and K.M. Nataraj sworn in by CJI Surya Kant, the court reached full strength of 38."
+   ],
+   "tip": "31, 34, then 38. The court keeps adding chairs.",
+   "img": "Supreme Court of India",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_05",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "K.M. Nataraj, who became a Supreme Court judge on 22 December 2026, was holding which post just before his elevation?",
+   "o": [
+    "Attorney General for India",
+    "Solicitor General of India",
+    "Additional Solicitor General of India",
+    "Chief Justice of a High Court"
+   ],
+   "a": 2,
+   "ex": [
+    "The Attorney General is the top law officer of the Union under Article 76.",
+    "The Solicitor General ranks just below the Attorney General.",
+    "Correct! He was a serving Additional Solicitor General, elevated directly from the Bar.",
+    "A High Court Chief Justice is a judge; Nataraj came from the Bar, not from a High Court."
+   ],
+   "tip": "Nataraj came from the Bar, as an ADDITIONAL helper of the Solicitor General.",
+   "img": null,
+   "rep": 0
+  },
+  {
+   "id": "ca2612_06",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The Winter Session of Parliament 2026 was adjourned sine die on which date in December 2026?",
+   "o": [
+    "19 December",
+    "23 December",
+    "30 December",
+    "31 December"
+   ],
+   "a": 2,
+   "ex": [
+    "19 December was when the Winter Session of 2025 ended.",
+    "23 December is when Rajya Sabha passed the Anti-Doping (Amendment) Bill.",
+    "Correct! The session began on 21 December and both Houses were adjourned sine die on 30 December 2026, after 7 bills were passed.",
+    "31 December is not the date. Sine die means adjourned with no date fixed for the next sitting."
+   ],
+   "tip": "Started on 21, ended on 30. Short session, seven bills.",
+   "img": "Sansad Bhavan",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_07",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The National Anti-Doping (Amendment) Bill, passed by Parliament in December 2026, sets up to how many years in jail for trafficking banned substances to an athlete under 18?",
+   "o": [
+    "3 years",
+    "5 years",
+    "7 years",
+    "10 years"
+   ],
+   "a": 3,
+   "ex": [
+    "3 years is not in this Bill.",
+    "5 years is the maximum jail for the offence when the athlete is an adult.",
+    "7 years is not the figure.",
+    "Correct! Supplying doping substances to a minor can bring up to 10 years in jail and a fine of up to Rs 5 lakh."
+   ],
+   "tip": "Adult 5, child double, 10. Children get double protection.",
+   "img": null,
+   "rep": 0
+  },
+  {
+   "id": "ca2612_08",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The Railways (Amendment) Bill, 2026, passed in December 2026, mainly creates a legal framework for what?",
+   "o": [
+    "Privatising all railway stations",
+    "New systems such as high speed railways",
+    "Merging Railway Budget with Union Budget",
+    "Setting up a Railway Claims Tribunal"
+   ],
+   "a": 1,
+   "ex": [
+    "The Bill does not privatise stations.",
+    "Correct! It creates a framework for new transport systems like high speed railways, with a new notified railway category for their construction, safety and financing.",
+    "The Railway Budget was merged with the Union Budget in 2017, by an executive decision.",
+    "The Railway Claims Tribunal already exists, set up under a 1987 Act."
+   ],
+   "tip": "New Bill, new Bullet. High speed trains need new rules.",
+   "img": "High-speed rail",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_09",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In its December 2026 policy, the RBI Monetary Policy Committee changed the repo rate to what level?",
+   "o": [
+    "5.25 percent",
+    "5.50 percent",
+    "6.00 percent",
+    "6.25 percent"
+   ],
+   "a": 2,
+   "ex": [
+    "5.25 percent was the repo rate after the December 2025 cut.",
+    "5.50 percent was the rate just before this hike.",
+    "Correct! On 4 December 2026 the MPC raised the repo rate by 50 basis points to 6 percent.",
+    "6.25 percent is the new MSF rate and Bank Rate, not the repo rate."
+   ],
+   "tip": "Repo 6, SDF a quarter below, MSF a quarter above.",
+   "img": "Reserve Bank of India",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_10",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In the UNDP Human Development Report released on 1 December 2026, India entered the High Human Development group for the first time. What was India's rank?",
+   "o": [
+    "100",
+    "118",
+    "127",
+    "134"
+   ],
+   "a": 2,
+   "ex": [
+    "100 was India's rank in the Global Hunger Index 2026.",
+    "118 is not the figure.",
+    "Correct! India ranked 127 of 193 countries with an HDI value of 0.700.",
+    "134 was not India's rank in this report."
+   ],
+   "tip": "0.700 gets you into the High group. 1 2 7, one step at a time.",
+   "img": null,
+   "rep": 0
+  },
+  {
+   "id": "ca2612_11",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In December 2026, UNESCO added which tradition to its Intangible Cultural Heritage list with India as a co-nominating country?",
+   "o": [
+    "Garba of Gujarat",
+    "Henna, the art of mehendi",
+    "Deepavali",
+    "Kolam"
+   ],
+   "a": 1,
+   "ex": [
+    "Garba was inscribed in 2023.",
+    "Correct! Henna rituals and practices became India's 17th element, at the 21st session held in Xiamen, China. The joint file was led by the UAE.",
+    "Deepavali was inscribed in 2025 as India's 16th element.",
+    "Kolam is not on the UNESCO list."
+   ],
+   "tip": "Henna is number 17, one more after Deepavali at 16.",
+   "img": "Henna",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_12",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "India and the European Union signed their Free Trade Agreement in December 2026 in which city?",
+   "o": [
+    "New Delhi",
+    "Brussels",
+    "Geneva",
+    "Strasbourg"
+   ],
+   "a": 1,
+   "ex": [
+    "New Delhi hosted earlier India EU talks, but not this signing.",
+    "Correct! The FTA was signed in Brussels on 16 December 2026. Talks had begun in 2007.",
+    "Geneva is home to the World Trade Organization.",
+    "Strasbourg is the seat of the European Parliament."
+   ],
+   "tip": "Brussels, the capital of the EU. B for Brussels, B for Big deal.",
+   "img": "Brussels",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_13",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "India and the USA signed an interim trade agreement on 14 December 2026 on the sidelines of which summit?",
+   "o": [
+    "G20 summit near Miami",
+    "BRICS summit in New Delhi",
+    "QUAD summit in Tokyo",
+    "SCO summit in Tianjin"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! It was signed at the G20 Leaders' Summit at Doral, near Miami, USA.",
+    "India chairs BRICS in 2026, but this deal was not signed at a BRICS meet.",
+    "QUAD members are India, USA, Japan and Australia; the deal was not signed there.",
+    "The SCO summit of 2025 was held in Tianjin, China."
+   ],
+   "tip": "USA hosted G20 2026, so the deal was done in Florida.",
+   "img": "Miami",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_14",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The 1996 India Bangladesh Ganga Water Sharing Treaty expired on which date?",
+   "o": [
+    "15 August 2026",
+    "12 December 2026",
+    "16 December 2026",
+    "31 December 2026"
+   ],
+   "a": 1,
+   "ex": [
+    "15 August is India's Independence Day.",
+    "Correct! The 30 year treaty, signed on 12 December 1996, expired on 12 December 2026 without renewal.",
+    "16 December is Vijay Diwas, marking the 1971 war victory.",
+    "31 December is not the expiry date."
+   ],
+   "tip": "Signed 12.12, ended 12.12. Thirty years to the day.",
+   "img": "Farakka Barrage",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_15",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The Ganga Water Sharing Treaty that lapsed in December 2026 is about sharing water at which barrage?",
+   "o": [
+    "Farakka Barrage",
+    "Bhakra Nangal Dam",
+    "Hirakud Dam",
+    "Tehri Dam"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Farakka Barrage is on the Ganga in Murshidabad district, West Bengal. Water sharing is for the dry season, January to May.",
+    "Bhakra Nangal Dam is on the Sutlej river.",
+    "Hirakud Dam is on the Mahanadi in Odisha.",
+    "Tehri Dam is on the Bhagirathi in Uttarakhand."
+   ],
+   "tip": "F for Farakka, F for Flow to Bangladesh.",
+   "img": "Farakka Barrage",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_16",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Which Indian village was named a Best Tourism Village 2026 by UN Tourism in December 2026?",
+   "o": [
+    "Dholavira, Gujarat",
+    "Kumarakom, Kerala",
+    "Mawlynnong, Meghalaya",
+    "Pochampally, Telangana"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Dholavira, a Harappan site in Kutch, was named at the meet held in Buenos Aires, Argentina.",
+    "Kumarakom is a famous backwater destination in Kottayam, Kerala.",
+    "Mawlynnong is known as one of Asia's cleanest villages.",
+    "Pochampally was named a Best Tourism Village in 2021."
+   ],
+   "tip": "Dholavira, old Harappan town, new tourism crown.",
+   "img": "Dholavira",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_17",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "At the UN Tourism Best Tourism Villages 2026 announcement in December 2026, which Indian village was selected for the Upgrade Programme?",
+   "o": [
+    "Ahobilam",
+    "Hampi",
+    "Dhordo",
+    "Kadamakudy"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Ahobilam, a temple village in Andhra Pradesh, joined the Upgrade Programme.",
+    "Hampi is a UNESCO World Heritage Site in Karnataka.",
+    "Dhordo in Kutch was named a Best Tourism Village in 2023.",
+    "Kadamakudy is a group of islands near Kochi, Kerala."
+   ],
+   "tip": "A for Ahobilam, A for Aiming higher through the Upgrade.",
+   "img": "Ahobilam",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_18",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Who won the FIDE World Rapid Chess Championship 2026 (open section) in December 2026?",
+   "o": [
+    "Magnus Carlsen",
+    "R Praggnanandhaa",
+    "Pranav V",
+    "D Gukesh"
+   ],
+   "a": 2,
+   "ex": [
+    "Magnus Carlsen won the rapid title in Doha in 2025.",
+    "R Praggnanandhaa lost to Pranav in the final round.",
+    "Correct! Pranav V, 20, of Chennai won in Istanbul, becoming the second Indian man after Viswanathan Anand to win it.",
+    "D Gukesh is the classical World Champion, crowned in 2024."
+   ],
+   "tip": "Pranav is Rapid. Both have a short vowel sound, quick like a rapid game.",
+   "img": "Istanbul",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_19",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The 8th Khelo India Youth Games, held from 11 to 22 December 2026, took place in which state, and which state topped the medal tally?",
+   "o": [
+    "Bihar, Maharashtra topped",
+    "Telangana, Maharashtra topped",
+    "Telangana, Haryana topped",
+    "Tamil Nadu, Haryana topped"
+   ],
+   "a": 1,
+   "ex": [
+    "Bihar hosted the 7th edition in 2025.",
+    "Correct! Hyderabad, Telangana hosted it, and Maharashtra topped with 58 gold, its fourth title in a row.",
+    "Haryana is strong in these games but did not top in 2026.",
+    "Tamil Nadu hosted the 6th edition in 2024."
+   ],
+   "tip": "Hyderabad hosted, Maharashtra Medalled.",
+   "img": "Hyderabad",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_20",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Siddha Day is now fixed on 21 December every year. What was the theme of the 10th Siddha Day in December 2026?",
+   "o": [
+    "Siddha for Global Health",
+    "Siddha for One Health",
+    "Siddha for Skin Health",
+    "Siddha for Public Health"
+   ],
+   "a": 1,
+   "ex": [
+    "Siddha for Global Health is the name of an older conference, not this theme.",
+    "Correct! The theme was Siddha for One Health, with the main event in Chennai. The day marks the birth of sage Agathiyar.",
+    "Siddha for Skin Health is not the theme.",
+    "Siddha for Public Health is not the theme."
+   ],
+   "tip": "Tenth day, One Health. 1 and 0 make 10.",
+   "img": null,
+   "rep": 0
+  },
+  {
+   "id": "ca2612_21",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In December 2026, CERT-In issued a critical advisory asking organisations to prepare for threats from which technology?",
+   "o": [
+    "5G networks",
+    "Quantum computing",
+    "Blockchain",
+    "Satellite internet"
+   ],
+   "a": 1,
+   "ex": [
+    "5G is not the subject of this advisory.",
+    "Correct! Advisory CIAD 2026 0063 asks firms to move to post quantum cryptography, because quantum computers may break RSA and ECC encryption.",
+    "Blockchain is not the focus.",
+    "Satellite internet is not the focus."
+   ],
+   "tip": "Harvest now, decrypt later. Quantum attackers steal today and read tomorrow.",
+   "img": "Post-quantum cryptography",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_22",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "CERT-In, which issued a cyber advisory in December 2026, works under which ministry?",
+   "o": [
+    "Ministry of Home Affairs",
+    "Ministry of Electronics and Information Technology",
+    "Ministry of Defence",
+    "Ministry of Communications"
+   ],
+   "a": 1,
+   "ex": [
+    "The Home Ministry runs I4C, the Indian Cyber Crime Coordination Centre.",
+    "Correct! CERT-In works under MeitY and is the national agency under Section 70B of the IT Act, 2000.",
+    "The Defence Ministry runs the Defence Cyber Agency.",
+    "The Communications Ministry runs the Department of Telecommunications."
+   ],
+   "tip": "CERT-In sits with IT, under MeitY, Section 70B.",
+   "img": "Indian Computer Emergency Response Team",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_23",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Who took charge as Chairman of DRDO in December 2026?",
+   "o": [
+    "Samir V Kamat",
+    "G Satheesh Reddy",
+    "Jagannath Nayak",
+    "V K Saraswat"
+   ],
+   "a": 2,
+   "ex": [
+    "Samir V Kamat was the previous chairman.",
+    "G Satheesh Reddy led DRDO from 2018 to 2022.",
+    "Correct! Missile scientist Dr Jagannath Nayak was appointed DRDO Chairman, filling a post vacant since May 2026.",
+    "V K Saraswat led DRDO from 2009 to 2013."
+   ],
+   "tip": "Nayak means leader. A new Nayak for DRDO.",
+   "img": null,
+   "rep": 0
+  },
+  {
+   "id": "ca2612_24",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In December 2026, the Supreme Court issued nationwide directions on appointing state police chiefs. This continues which famous case?",
+   "o": [
+    "Vineet Narain case",
+    "Prakash Singh case",
+    "D K Basu case",
+    "Vishaka case"
+   ],
+   "a": 1,
+   "ex": [
+    "Vineet Narain (1997) dealt with CBI independence.",
+    "Correct! The Prakash Singh case (2006) on police reforms is the base, and the new ruling is called Prakash Singh II.",
+    "D K Basu (1997) set rules for arrest and custody.",
+    "Vishaka (1997) set rules against sexual harassment at work."
+   ],
+   "tip": "Police chief? Think Prakash, light on police reform.",
+   "img": null,
+   "rep": 0
+  },
+  {
+   "id": "ca2612_25",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In December 2026, the Supreme Court directed FSSAI to rework which kind of food labels?",
+   "o": [
+    "Organic certification labels",
+    "Front of pack warning labels",
+    "Expiry date labels",
+    "Vegetarian green dot labels"
+   ],
+   "a": 1,
+   "ex": [
+    "Organic labels use the Jaivik Bharat logo, not the subject here.",
+    "Correct! The court asked for front of pack warnings for foods high in sugar, salt and fat, linking healthy food to Article 21.",
+    "Expiry date labels were not the issue.",
+    "The green dot for vegetarian food already exists."
+   ],
+   "tip": "Front of pack, so you read the warning before you snack.",
+   "img": null,
+   "rep": 0
+  },
+  {
+   "id": "ca2612_26",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In December 2026, the Supreme Court upheld a cap of 20 percent toll on an incomplete stretch of which national highway?",
+   "o": [
+    "NH 44",
+    "NH 48",
+    "NH 66",
+    "NH 27"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! The court upheld the 20 percent cap on an unfinished stretch of NH 44 in Jammu, saying full toll is only for complete roads.",
+    "NH 48 runs from Delhi to Chennai through Mumbai.",
+    "NH 66 runs along the west coast, through Kerala.",
+    "NH 27 runs from Porbandar to Silchar."
+   ],
+   "tip": "NH 44, India's longest highway, Srinagar to Kanyakumari.",
+   "img": "National Highway 44 (India)",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_27",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In December 2026, the Kerala High Court held that a bona fide purchaser cannot lose land merely because it was later identified as what?",
+   "o": [
+    "Forest land",
+    "Enemy property",
+    "Temple land",
+    "Wakf property"
+   ],
+   "a": 1,
+   "ex": [
+    "Forest land is dealt with by the Forest (Conservation) Act.",
+    "Correct! The court dismissed the Custodian's appeals, protecting bona fide buyers of land later named enemy property.",
+    "Temple land is managed by Devaswom Boards in Kerala.",
+    "Wakf property is dealt with by the Waqf Act."
+   ],
+   "tip": "Bona fide means in good faith. Good faith buyers are not enemies.",
+   "img": "High Court of Kerala",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_28",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The Union Cabinet approved Sagarmala 2.0 in December 2026 with what outlay?",
+   "o": [
+    "Rs 8,872 crore for 10 years",
+    "Rs 30,000 crore for 5 years",
+    "Rs 10,000 crore for 5 years",
+    "Rs 25,000 crore for 10 years"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct! Sagarmala 2.0 got about Rs 8,872 crore for 10 years for port led development.",
+    "Rs 30,000 crore is the outlay of PM DevINE 2.0 for the North East.",
+    "Rs 10,000 crore is for the Container Manufacturing Promotion Scheme.",
+    "Rs 25,000 crore is not the figure."
+   ],
+   "tip": "Sagar means sea. 8872, the waves go up and down.",
+   "img": "Sagar Mala",
+   "rep": 0
+  },
+  {
+   "id": "ca2612_29",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "On 12 December 1996, who signed the Ganga Water Sharing Treaty for India, the treaty that expired in December 2026?",
+   "o": [
+    "P V Narasimha Rao",
+    "H D Deve Gowda",
+    "I K Gujral",
+    "A B Vajpayee"
+   ],
+   "a": 1,
+   "ex": [
+    "P V Narasimha Rao was PM until May 1996.",
+    "Correct! PM H D Deve Gowda signed it with Bangladesh PM Sheikh Hasina.",
+    "I K Gujral was then External Affairs Minister and gave the Gujral Doctrine.",
+    "A B Vajpayee became PM in 1998."
+   ],
+   "tip": "Deve Gowda, a farmer PM, signed a water treaty.",
+   "img": null,
+   "rep": 0
+  },
+  {
+   "id": "ca2612_30",
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In December 2026, the UNESCO committee that inscribed Henna met for its 21st session in which city?",
+   "o": [
+    "New Delhi",
+    "Xiamen",
+    "Paris",
+    "Kasane"
+   ],
+   "a": 1,
+   "ex": [
+    "New Delhi, at the Red Fort, hosted the 20th session in 2025.",
+    "Correct! The 21st session was held in Xiamen, China.",
+    "Paris is UNESCO's headquarters.",
+    "Kasane, Botswana, hosted the 2023 session."
+   ],
+   "tip": "Twentieth in Delhi, twenty first in Xiamen, China.",
+   "img": "Xiamen",
+   "rep": 0
+  }
+ ],
+ "lines": [
+  "In December 2026, the 107th Amendment raised the Lok Sabha cap to 850 seats.",
+  "One third of seats in the Lok Sabha and assemblies are reserved for women.",
+  "The Supreme Court reached its full strength of 38 judges on 22 December 2026.",
+  "The RBI raised the repo rate to 6 percent on 4 December 2026.",
+  "India and the European Union signed a free trade deal in Brussels.",
+  "Henna became India's 17th element on the UNESCO heritage list.",
+  "Pranav V of Chennai won the World Rapid Chess title in Istanbul.",
+  "The Ganga water treaty of 1996 expired on 12 December 2026."
+ ]
+}
