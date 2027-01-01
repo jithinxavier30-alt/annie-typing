@@ -1,0 +1,2675 @@
+{
+ "id": "daily-2027-01-02",
+ "title": "High Court daily · 2 Jan 2027",
+ "date": "2027-01-02",
+ "kind": "daily",
+ "questions": [
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Choose the passive form of: 'The court must hear both sides.'",
+   "o": [
+    "Both sides must hear by the court.",
+    "Both sides must be heard by the court.",
+    "Both sides must been heard by the court.",
+    "Both sides must have heard the court."
+   ],
+   "a": 1,
+   "ex": [
+    "Be is missing, so it stays active in form.",
+    "Correct. Modal plus be plus V3: must be heard.",
+    "Must been is wrong; a modal takes the base form be.",
+    "This changes the meaning completely."
+   ],
+   "tip": "Modal plus be plus V3.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_001"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Change into indirect speech: The witness said, 'I saw the accused last night.'",
+   "o": [
+    "The witness said that she saw the accused last night.",
+    "The witness said that she had seen the accused the previous night.",
+    "The witness said that she has seen the accused last night.",
+    "The witness said that I had seen the accused the night before."
+   ],
+   "a": 1,
+   "ex": [
+    "Tense and the time word both need to change.",
+    "Correct. Saw becomes had seen, and last night becomes the previous night.",
+    "Has seen is wrong after a past reporting verb.",
+    "I must change to she."
+   ],
+   "tip": "Last night becomes the previous night.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_002"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Choose the correct tag: Let us begin the hearing now, ___?",
+   "o": [
+    "shall we",
+    "will you",
+    "don't we",
+    "won't we"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Let us, for a suggestion, always takes shall we.",
+    "Will you goes with let me or an order.",
+    "Let us is not followed by a do tag.",
+    "Won't we is not the fixed tag here."
+   ],
+   "tip": "Let us, shall we.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_003"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Choose the correct verb: The cattle ___ grazing in the field.",
+   "o": [
+    "is",
+    "are",
+    "was",
+    "has been"
+   ],
+   "a": 1,
+   "ex": [
+    "Cattle is always plural, so is is wrong.",
+    "Correct. Cattle, police, people and poultry take plural verbs.",
+    "Was is singular.",
+    "Has been is singular."
+   ],
+   "tip": "Cattle are, police are.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_004"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The sentence 'Kindly place the case file on my table.' is",
+   "o": [
+    "Assertive",
+    "Imperative",
+    "Exclamatory",
+    "Interrogative"
+   ],
+   "a": 1,
+   "ex": [
+    "It does not just state a fact.",
+    "Correct. It is a polite request, a kind of imperative sentence.",
+    "It shows no strong feeling.",
+    "It does not ask a question."
+   ],
+   "tip": "Requests and orders are imperative.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_005"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Spot the error: 'The furnitures in the court hall (A) / were bought (B) / last year. (C) / No error (D)'",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Furniture is uncountable and has no plural; so the furniture was bought.",
+    "The verb is wrong only because of A; fixing A fixes it.",
+    "Last year is fine.",
+    "There is an error in A."
+   ],
+   "tip": "Furniture, luggage, advice: never add s.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_006"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Fill in the blank: I wish I ___ the answer in yesterday's test.",
+   "o": [
+    "knew",
+    "had known",
+    "know",
+    "would know"
+   ],
+   "a": 1,
+   "ex": [
+    "Knew is for a wish about the present.",
+    "Correct. A wish about the past takes the past perfect.",
+    "Know is plain present.",
+    "Would know is not used after I wish for the past."
+   ],
+   "tip": "Wish about yesterday takes had plus V3.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_007"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Change into passive voice: 'Shut the gate.'",
+   "o": [
+    "The gate be shut.",
+    "Let the gate be shut.",
+    "The gate is shut.",
+    "Let shut the gate."
+   ],
+   "a": 1,
+   "ex": [
+    "An imperative passive needs let at the start.",
+    "Correct. Imperative passive is let plus object plus be plus V3.",
+    "This is a statement, not an order.",
+    "Word order is wrong and be is missing."
+   ],
+   "tip": "Orders in passive start with Let.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_008"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Which sentence uses commas correctly?",
+   "o": [
+    "My brother who lives in Kochi, is a lawyer.",
+    "My brother, who lives in Kochi, is a lawyer.",
+    "My brother, who lives in Kochi is a lawyer.",
+    "My, brother who lives in Kochi is a lawyer."
+   ],
+   "a": 1,
+   "ex": [
+    "A clause giving extra information needs a comma on both sides.",
+    "Correct. The extra information clause is set off by a pair of commas.",
+    "The closing comma is missing.",
+    "The comma after my is wrong."
+   ],
+   "tip": "Extra information goes inside a pair of commas.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_009"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Fill in the blank: The guard stopped the boys ___ entering the hall.",
+   "o": [
+    "to",
+    "from",
+    "for",
+    "of"
+   ],
+   "a": 1,
+   "ex": [
+    "Stop to would mean pause in order to enter.",
+    "Correct. Stop, prevent, prohibit someone from doing something.",
+    "For is not used here.",
+    "Of is not used here."
+   ],
+   "tip": "Stop from, prevent from.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_010"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Change into indirect speech: Grandfather said, 'Water boils at 100 degrees Celsius.'",
+   "o": [
+    "Grandfather said that water boiled at 100 degrees Celsius.",
+    "Grandfather said that water boils at 100 degrees Celsius.",
+    "Grandfather said that water had boiled at 100 degrees Celsius.",
+    "Grandfather told that water boils at 100 degrees Celsius."
+   ],
+   "a": 1,
+   "ex": [
+    "A universal truth does not change tense.",
+    "Correct. Universal truths stay in the present tense.",
+    "Had moved is wrong for a lasting fact.",
+    "Told needs an object, like told me."
+   ],
+   "tip": "Truths never grow old, so no tense change.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_011"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Fill in the blank: Hardly had the lawyer started arguing ___ the power went off.",
+   "o": [
+    "than",
+    "when",
+    "then",
+    "that"
+   ],
+   "a": 1,
+   "ex": [
+    "Than goes with no sooner.",
+    "Correct. Hardly and scarcely pair with when.",
+    "Then is an adverb of time, not the pair.",
+    "That is not the correct pair."
+   ],
+   "tip": "No sooner than, hardly when.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_012"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Choose the correct sentence with 'only' placed right: The lawyer wanted to meet the judge, and no one else.",
+   "o": [
+    "Only the lawyer wanted to meet the judge.",
+    "The lawyer only wanted to meet the judge.",
+    "The lawyer wanted to meet only the judge.",
+    "The lawyer wanted only to meet the judge."
+   ],
+   "a": 2,
+   "ex": [
+    "This means no one but the lawyer wanted it.",
+    "This suggests he only wanted, not did.",
+    "Correct. Only goes just before the word it limits, the judge.",
+    "This limits the action to meeting."
+   ],
+   "tip": "Put only next to what it limits.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_013"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The police showed enough material for the charge to look valid at first sight. This is a",
+   "o": [
+    "Res judicata",
+    "Prima facie case",
+    "Mala fide act",
+    "Sub judice case"
+   ],
+   "a": 1,
+   "ex": [
+    "Res judicata is a matter already decided.",
+    "Correct. Prima facie means at first sight or on first view.",
+    "Mala fide means in bad faith.",
+    "Sub judice means still under the court's consideration."
+   ],
+   "tip": "Prima facie: first face, first look.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_014"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A clause that frees a party from a contract because of floods, war or pandemic is called",
+   "o": [
+    "Force majeure",
+    "Caveat emptor",
+    "Quid pro quo",
+    "Bona fide"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Force majeure means superior force, events beyond control.",
+    "Caveat emptor means let the buyer beware.",
+    "Quid pro quo means something for something.",
+    "Bona fide means in good faith."
+   ],
+   "tip": "Force majeure: a major force you cannot stop.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_015"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "When the State acts as guardian of children and persons unable to protect themselves, it uses the doctrine of",
+   "o": [
+    "Laissez faire",
+    "Parens patriae",
+    "Eminent domain",
+    "Stare decisis"
+   ],
+   "a": 1,
+   "ex": [
+    "Laissez faire means the State does not interfere.",
+    "Correct. Parens patriae means parent of the nation.",
+    "Eminent domain is the State's power to take private land.",
+    "Stare decisis means following earlier decisions."
+   ],
+   "tip": "Parens: parent.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_016"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The police noticed that a burglar always cut the back window grill. This fixed method is his",
+   "o": [
+    "Modus operandi",
+    "Alibi",
+    "Corpus delicti",
+    "Actus reus"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Modus operandi means method of working.",
+    "Alibi is being elsewhere.",
+    "Corpus delicti is the body or facts of the crime.",
+    "Actus reus is the guilty act itself."
+   ],
+   "tip": "Modus: mode, operandi: operating.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_017"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Statements made on the spot as part of the same incident are admitted as evidence under the rule of",
+   "o": [
+    "Res gestae",
+    "Res judicata",
+    "Res nullius",
+    "Res ipsa loquitur"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Res gestae means things done as part of the same transaction.",
+    "Res judicata bars a second trial of a decided matter.",
+    "Res nullius means property owned by nobody.",
+    "Res ipsa loquitur means the thing speaks for itself, used in negligence."
+   ],
+   "tip": "Gestae: gestures made at the moment.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_018"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The maxim 'Ignorantia juris non excusat' is used when an accused says",
+   "o": [
+    "I was elsewhere",
+    "I did not know this was against the law",
+    "I acted in self defence",
+    "I was a child"
+   ],
+   "a": 1,
+   "ex": [
+    "Being elsewhere is an alibi.",
+    "Correct. It means ignorance of law is no excuse.",
+    "Self defence is a separate general exception.",
+    "A child's defence is about age, not this maxim."
+   ],
+   "tip": "Not knowing the law is no shield.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_019"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In the sentence 'The court considered, inter alia, the medical report', inter alia means",
+   "o": [
+    "Against",
+    "Among other things",
+    "Without delay",
+    "In the meantime"
+   ],
+   "a": 1,
+   "ex": [
+    "Against is contra.",
+    "Correct. Inter alia means among other things.",
+    "Without delay is forthwith.",
+    "In the meantime is interim."
+   ],
+   "tip": "Inter: among, alia: others.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_020"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "A person who actually controls a company but holds no legal post is its ___ head.",
+   "o": [
+    "de jure",
+    "de facto",
+    "ad hoc",
+    "ex officio"
+   ],
+   "a": 1,
+   "ex": [
+    "De jure means by law, the opposite.",
+    "Correct. De facto means in fact, in reality.",
+    "Ad hoc means for a special purpose.",
+    "Ex officio means by virtue of an office held."
+   ],
+   "tip": "Facto: fact. Jure: law.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_021"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A spectator hit by a ball at a cricket ground usually cannot claim damages because of the principle",
+   "o": [
+    "Ubi jus ibi remedium",
+    "Volenti non fit injuria",
+    "Audi alteram partem",
+    "Damnum sine injuria"
+   ],
+   "a": 1,
+   "ex": [
+    "That means where there is a right there is a remedy.",
+    "Correct. One who consents to a known risk suffers no legal wrong.",
+    "That means hear the other side.",
+    "That means loss without legal injury, a different idea."
+   ],
+   "tip": "Volenti: willing, so no injury.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_022"
+  },
+  {
+   "t": "en_rare",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A child who shows adult skills very early is called",
+   "o": [
+    "Precocious",
+    "Naive",
+    "Obstinate",
+    "Lethargic"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Precocious means developed earlier than usual.",
+    "Naive means innocent and lacking experience.",
+    "Obstinate means stubborn.",
+    "Lethargic means sluggish and without energy."
+   ],
+   "tip": "Pre: before its time.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_023"
+  },
+  {
+   "t": "en_rare",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Choose the meaning of 'cacophony'.",
+   "o": [
+    "A sweet tune",
+    "A harsh mixture of loud sounds",
+    "A long silence",
+    "A sad poem"
+   ],
+   "a": 1,
+   "ex": [
+    "A sweet tune is a melody or euphony.",
+    "Correct. Cacophony is harsh, jarring noise.",
+    "A long silence is a lull.",
+    "A sad poem is an elegy."
+   ],
+   "tip": "Caco: bad, phony: sound.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_024"
+  },
+  {
+   "t": "en_rare",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Choose the meaning of 'magnanimous'.",
+   "o": [
+    "Mean and selfish",
+    "Generous and forgiving",
+    "Very large in size",
+    "Full of anger"
+   ],
+   "a": 1,
+   "ex": [
+    "Mean and selfish is petty, the opposite.",
+    "Correct. A magnanimous person forgives easily and is generous.",
+    "Large size is massive, not magnanimous.",
+    "Full of anger is irate."
+   ],
+   "tip": "Magna anima: great soul.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_025"
+  },
+  {
+   "t": "en_rare",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A person who studies reptiles and amphibians is a",
+   "o": [
+    "Herpetologist",
+    "Ornithologist",
+    "Entomologist",
+    "Ichthyologist"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Herpeton means creeping animal.",
+    "An ornithologist studies birds.",
+    "An entomologist studies insects.",
+    "An ichthyologist studies fish."
+   ],
+   "tip": "Herpes creep, herpetologist studies creepers.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_026"
+  },
+  {
+   "t": "en_rare",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "A person who loves fine food and drink is an",
+   "o": [
+    "Ascetic",
+    "Epicure",
+    "Glutton",
+    "Insomniac"
+   ],
+   "a": 1,
+   "ex": [
+    "An ascetic gives up pleasures.",
+    "Correct. An epicure enjoys refined food and drink.",
+    "A glutton eats too much, without refinement.",
+    "An insomniac cannot sleep."
+   ],
+   "tip": "Epicure enjoys a fine cure of hunger.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_027"
+  },
+  {
+   "t": "en_idiom",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "The clerk felt something was wrong with the papers. He ___.",
+   "o": [
+    "smelt a rat",
+    "let the cat out",
+    "beat about the bush",
+    "hit the nail"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. To smell a rat means to suspect something is wrong.",
+    "Letting the cat out means revealing a secret.",
+    "Beating about the bush means avoiding the main point.",
+    "Hitting the nail means saying exactly the right thing."
+   ],
+   "tip": "Bad smell, something fishy.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_028"
+  },
+  {
+   "t": "en_idiom",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The day Kerala became a State was a ___ day for its people.",
+   "o": [
+    "red letter",
+    "black sheep",
+    "rainy",
+    "cold feet"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. A red letter day is a very important, happy day.",
+    "A black sheep is a disgraced member.",
+    "A rainy day means a time of need.",
+    "Cold feet means nervousness."
+   ],
+   "tip": "Red letter days were marked red on calendars.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_029"
+  },
+  {
+   "t": "en_idiom",
+   "lv": 2,
+   "src": "HC style",
+   "q": "He will be in hot water if he misses the court date. 'In hot water' means",
+   "o": [
+    "Enjoying a bath",
+    "In trouble",
+    "Very angry",
+    "Very busy"
+   ],
+   "a": 1,
+   "ex": [
+    "It is not literal.",
+    "Correct. It means in trouble or difficulty.",
+    "Very angry is hot under the collar.",
+    "Very busy is up to one's ears."
+   ],
+   "tip": "Hot water burns, trouble hurts.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_030"
+  },
+  {
+   "t": "en_idiom",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "'It is no use crying over spilt milk' advises us to",
+   "o": [
+    "Save milk",
+    "Not regret what cannot be undone",
+    "Cry when sad",
+    "Clean up quickly"
+   ],
+   "a": 1,
+   "ex": [
+    "It is not about saving milk.",
+    "Correct. Do not waste time grieving a past mistake.",
+    "It says the opposite.",
+    "It is not about cleaning."
+   ],
+   "tip": "Spilt is spilt, move on.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_031"
+  },
+  {
+   "t": "en_idiom",
+   "lv": 2,
+   "src": "HC style",
+   "q": "At the start of the meeting the chairman told a joke to ___.",
+   "o": [
+    "break the ice",
+    "break the bank",
+    "break a leg",
+    "break even"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Break the ice means to ease tension at the start.",
+    "Break the bank means spend too much.",
+    "Break a leg means good luck to a performer.",
+    "Break even means neither profit nor loss."
+   ],
+   "tip": "Ice melts, people relax.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_032"
+  },
+  {
+   "t": "en_oneword",
+   "lv": 2,
+   "src": "HC style",
+   "q": "One word for 'a person who studies birds'.",
+   "o": [
+    "Ornithologist",
+    "Anthropologist",
+    "Seismologist",
+    "Herpetologist"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Ornis means bird.",
+    "Anthropologist studies human societies.",
+    "Seismologist studies earthquakes.",
+    "Herpetologist studies reptiles."
+   ],
+   "tip": "Ornith: bird.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_033"
+  },
+  {
+   "t": "en_oneword",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "One word for 'a person who is indifferent to pleasure or pain'.",
+   "o": [
+    "Stoic",
+    "Sadist",
+    "Hedonist",
+    "Cynic"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. A stoic bears pain or joy calmly.",
+    "A sadist enjoys causing pain.",
+    "A hedonist lives for pleasure.",
+    "A cynic doubts people's good motives."
+   ],
+   "tip": "Stoic stays still.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_034"
+  },
+  {
+   "t": "en_spell",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Find the wrongly spelt word.",
+   "o": [
+    "Committee",
+    "Necessary",
+    "Seperate",
+    "Definitely"
+   ],
+   "a": 2,
+   "ex": [
+    "Committee is correct: double m, double t, double e.",
+    "Necessary is correct: one c, double s.",
+    "Correct answer. The right spelling is separate, with a par in the middle.",
+    "Definitely is correct."
+   ],
+   "tip": "There is a rat in sepARATe.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_035"
+  },
+  {
+   "t": "en_spell",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Find the wrongly spelt word.",
+   "o": [
+    "Privilege",
+    "Liaison",
+    "Embarass",
+    "Judgment"
+   ],
+   "a": 2,
+   "ex": [
+    "Privilege is correct, with no d.",
+    "Liaison is correct: i, a, i.",
+    "Correct answer. The right spelling is embarrass, with double r and double s.",
+    "Judgment is an accepted legal spelling."
+   ],
+   "tip": "Embarrass: two red cheeks, two sorry faces.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_036"
+  },
+  {
+   "t": "en_usage",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Choose the right word: The ___ witness did not turn up, so the case was adjourned.",
+   "o": [
+    "principle",
+    "principal",
+    "principel",
+    "principally"
+   ],
+   "a": 1,
+   "ex": [
+    "Principle means a rule or belief.",
+    "Correct. Principal means main or chief.",
+    "Principel is a spelling error.",
+    "Principally is an adverb."
+   ],
+   "tip": "PrincipAL is your pAL, the main one.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_037"
+  },
+  {
+   "t": "en_vocab",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Choose the synonym of 'candour'.",
+   "o": [
+    "Frankness",
+    "Secrecy",
+    "Cunning",
+    "Fear"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Candour means openness and honesty.",
+    "Secrecy is the opposite.",
+    "Cunning means clever deceit.",
+    "Fear is unrelated."
+   ],
+   "tip": "Candid people speak with candour.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_038"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The writ power of a High Court under Article 226 is wider than that of the Supreme Court under Article 32 because it can be used",
+   "o": [
+    "Only for fundamental rights",
+    "For fundamental rights and for any other purpose",
+    "Only against private persons",
+    "Only in criminal cases"
+   ],
+   "a": 1,
+   "ex": [
+    "That limit applies to Article 32.",
+    "Correct. Article 226 says for any other purpose, so legal rights too.",
+    "Writs mainly go against the State and public bodies.",
+    "Writs are not limited to criminal cases."
+   ],
+   "tip": "226 is wider: any other purpose.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_039"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "When the office of Chief Justice of a High Court is vacant, the acting Chief Justice is appointed by the",
+   "o": [
+    "Governor",
+    "Chief Justice of India",
+    "President",
+    "Chief Minister"
+   ],
+   "a": 2,
+   "ex": [
+    "The Governor has no power here.",
+    "The CJI is consulted, but does not appoint.",
+    "Correct. Article 223 gives this power to the President.",
+    "The Chief Minister has no role."
+   ],
+   "tip": "President appoints, under 223.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_040"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The Kerala State Legal Services Authority is headed, as Patron in Chief, by the",
+   "o": [
+    "Governor of Kerala",
+    "Chief Justice of the Kerala High Court",
+    "Chief Minister",
+    "Law Minister of Kerala"
+   ],
+   "a": 1,
+   "ex": [
+    "The Governor has no role in KeLSA.",
+    "Correct. The Chief Justice of the High Court is Patron in Chief of the State Authority.",
+    "The Chief Minister is not part of it.",
+    "The Law Minister is not the head."
+   ],
+   "tip": "State authority, State Chief Justice.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_041"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A High Court quashes the order of a land tribunal that acted without jurisdiction. Which writ is this?",
+   "o": [
+    "Mandamus",
+    "Certiorari",
+    "Habeas corpus",
+    "Quo warranto"
+   ],
+   "a": 1,
+   "ex": [
+    "Mandamus orders a public duty to be done.",
+    "Correct. Certiorari quashes an order already passed by a lower body.",
+    "Habeas corpus frees a person held illegally.",
+    "Quo warranto questions a person holding public office."
+   ],
+   "tip": "Certiorari after, prohibition before.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_042"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under Article 145(3), a case with a substantial question on interpreting the Constitution must be heard by at least",
+   "o": [
+    "3 judges",
+    "5 judges",
+    "7 judges",
+    "9 judges"
+   ],
+   "a": 1,
+   "ex": [
+    "Three is a normal division bench of the Supreme Court.",
+    "Correct. A Constitution Bench has at least five judges.",
+    "Seven is a larger bench, not the minimum.",
+    "Nine heard special cases like privacy."
+   ],
+   "tip": "Constitution Bench: five minimum.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_043"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Which Article lets Parliament extend a High Court's jurisdiction to a Union Territory?",
+   "o": [
+    "Article 230",
+    "Article 231",
+    "Article 241",
+    "Article 226"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Article 230 allows this; Lakshadweep comes under Kerala HC this way.",
+    "Article 231 is a common High Court for States.",
+    "Article 241 is about High Courts for Union Territories.",
+    "Article 226 is the writ power."
+   ],
+   "tip": "230: reach out to a UT.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_044"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Before the Kerala High Court, the Travancore Cochin High Court functioned from which year?",
+   "o": [
+    "1947",
+    "1949",
+    "1952",
+    "1956"
+   ],
+   "a": 1,
+   "ex": [
+    "1947 was before Travancore and Cochin merged.",
+    "Correct. Travancore and Cochin merged on 1 July 1949 and the High Court came soon after.",
+    "1952 is not right.",
+    "1956 is when the Kerala High Court began."
+   ],
+   "tip": "Merger 1949, Kerala 1956.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_045"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The power of a High Court to supervise all courts and tribunals in its territory comes from",
+   "o": [
+    "Article 226",
+    "Article 227",
+    "Article 228",
+    "Article 229"
+   ],
+   "a": 1,
+   "ex": [
+    "Article 226 is the writ power.",
+    "Correct. Article 227 gives superintendence.",
+    "Article 228 is transfer of cases involving constitutional questions.",
+    "Article 229 is about officers and servants of the High Court."
+   ],
+   "tip": "227: keep watch.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_046"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under the BNSS, how soon must a person arrested be produced before a magistrate, leaving out travel time?",
+   "o": [
+    "12 hours",
+    "24 hours",
+    "48 hours",
+    "72 hours"
+   ],
+   "a": 1,
+   "ex": [
+    "12 hours is not the rule.",
+    "Correct. Within 24 hours, as also said in Article 22.",
+    "48 hours is too long.",
+    "72 hours is too long."
+   ],
+   "tip": "One day to the magistrate.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_047"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Which section of the BNSS allows use of handcuffs during arrest of certain habitual or serious offenders?",
+   "o": [
+    "Section 35",
+    "Section 43",
+    "Section 173",
+    "Section 356"
+   ],
+   "a": 1,
+   "ex": [
+    "Section 35 is about when police may arrest without warrant.",
+    "Correct. Section 43(3) allows handcuffs for such offenders.",
+    "Section 173 is about information in cognizable cases, including Zero FIR.",
+    "Section 356 is trial in absentia."
+   ],
+   "tip": "43: handcuffs.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_048"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Which new offence under the BNS covers sexual intercourse by deceitful means such as a false promise of marriage?",
+   "o": [
+    "Section 69",
+    "Section 64",
+    "Section 74",
+    "Section 85"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Section 69 is a new provision for deceitful means.",
+    "Section 64 is punishment for rape.",
+    "Section 74 is assault to outrage modesty.",
+    "Section 85 is cruelty by husband or relatives."
+   ],
+   "tip": "69: deceit is a crime now.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_049"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In the BNS, a person who snatches a chain from a woman on the road commits the new offence under",
+   "o": [
+    "Section 303",
+    "Section 304",
+    "Section 309",
+    "Section 310"
+   ],
+   "a": 1,
+   "ex": [
+    "Section 303 is theft.",
+    "Correct. Section 304 makes snatching a separate offence.",
+    "Section 309 is robbery.",
+    "Section 310 is dacoity."
+   ],
+   "tip": "303 theft, 304 snatch.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_050"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A man files an FIR at a police station far from where the crime happened. Under which BNSS section must it be registered?",
+   "o": [
+    "Section 154",
+    "Section 173",
+    "Section 180",
+    "Section 190"
+   ],
+   "a": 1,
+   "ex": [
+    "Section 154 was the FIR section in the old CrPC.",
+    "Correct. Section 173 BNSS allows FIR irrespective of area, the Zero FIR.",
+    "Section 180 is examination of witnesses by police.",
+    "Section 190 is about release of accused when evidence is lacking."
+   ],
+   "tip": "173: report anywhere.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_051"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under the BNSS, a trial in absentia is held against a",
+   "o": [
+    "Juvenile",
+    "Proclaimed offender who has fled",
+    "Woman witness",
+    "Government servant"
+   ],
+   "a": 1,
+   "ex": [
+    "Juveniles are dealt with under the Juvenile Justice Act.",
+    "Correct. Section 356 allows trial when a proclaimed offender absconds.",
+    "Witnesses are not tried.",
+    "Government servants get no special trial in absentia."
+   ],
+   "tip": "Absent runaway, still tried.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_052"
+  },
+  {
+   "t": "newlaws",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Under the BNSS, a police officer making a search must record it by",
+   "o": [
+    "A letter to the Collector",
+    "Audio video electronic means, preferably on a mobile phone",
+    "A newspaper notice",
+    "Only a handwritten diary"
+   ],
+   "a": 1,
+   "ex": [
+    "The Collector is not told.",
+    "Correct. Section 105 BNSS requires audio video recording of search and seizure.",
+    "No newspaper notice is needed.",
+    "A diary alone is not enough now."
+   ],
+   "tip": "Search on video.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_053"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The Nair Service Society was founded in 1914 under the leadership of",
+   "o": [
+    "Mannathu Padmanabhan",
+    "Chattampi Swamikal",
+    "K Kelappan",
+    "C V Kunhiraman"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. He founded NSS at Perunna, Changanassery.",
+    "Chattampi Swamikal was a spiritual reformer.",
+    "Kelappan was the first president of NSS, but the founder leader was Mannathu.",
+    "C V Kunhiraman founded Kerala Kaumudi."
+   ],
+   "tip": "NSS, Mannathu, Changanassery.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_054"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Who rode a bullock cart on a public road in 1893 to assert Dalit rights?",
+   "o": [
+    "Ayyankali",
+    "Poykayil Appachan",
+    "Pandit Karuppan",
+    "Vagbhatananda"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. This was the Villuvandi Samaram of Ayyankali.",
+    "Poykayil Appachan founded Prathyaksha Raksha Daiva Sabha.",
+    "Pandit Karuppan wrote Jathikkummi.",
+    "Vagbhatananda founded Atmavidya Sangham."
+   ],
+   "tip": "Ayyankali's cart, Villuvandi.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_055"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Kuttanad in Alappuzha is famous for",
+   "o": [
+    "Tea gardens",
+    "Farming below sea level",
+    "Coffee plantations",
+    "Iron ore mines"
+   ],
+   "a": 1,
+   "ex": [
+    "Tea grows in Munnar.",
+    "Correct. Kuttanad grows rice below sea level; FAO named it a heritage system.",
+    "Coffee grows in Wayanad.",
+    "Kerala has no major iron mines."
+   ],
+   "tip": "Kuttanad: rice bowl below the sea.",
+   "img": "Kuttanad",
+   "rep": 0,
+   "id": "d270102_056"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Pazhassi Raja fought the British mainly from the forests of",
+   "o": [
+    "Idukki",
+    "Wayanad",
+    "Pathanamthitta",
+    "Kollam"
+   ],
+   "a": 1,
+   "ex": [
+    "Idukki was in Travancore, not his area.",
+    "Correct. He led guerrilla war from Wayanad.",
+    "Pathanamthitta was part of Travancore.",
+    "Kollam was in Travancore."
+   ],
+   "tip": "Pazhassi, Wayanad hills.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_057"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The Kerala Kalamandalam was founded by the poet",
+   "o": [
+    "Vallathol Narayana Menon",
+    "Kumaran Asan",
+    "Ulloor",
+    "Changampuzha"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Vallathol started it in 1930; it is at Cheruthuruthy.",
+    "Kumaran Asan wrote Veena Poovu.",
+    "Ulloor wrote Umakeralam.",
+    "Changampuzha wrote Ramanan."
+   ],
+   "tip": "Vallathol, Kalamandalam, Kathakali.",
+   "img": "Kerala Kalamandalam",
+   "rep": 0,
+   "id": "d270102_058"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Kerala's first three Ramsar sites, named in 2002, were Vembanad Kol, Sasthamkotta and",
+   "o": [
+    "Ashtamudi",
+    "Pookode",
+    "Veli",
+    "Kayamkulam"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Ashtamudi was named along with the other two in 2002.",
+    "Pookode is not a Ramsar site.",
+    "Veli is not a Ramsar site.",
+    "Kayamkulam is not a Ramsar site."
+   ],
+   "tip": "Three in 2002: V, S, A.",
+   "img": "Ashtamudi Lake",
+   "rep": 0,
+   "id": "d270102_059"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Who gives the oath of office to a State Governor?",
+   "o": [
+    "President",
+    "Chief Justice of the High Court",
+    "Chief Minister",
+    "Speaker of the Assembly"
+   ],
+   "a": 1,
+   "ex": [
+    "The President appoints the Governor, but does not give the oath.",
+    "Correct. Under Article 159, the Chief Justice of the High Court gives the oath.",
+    "The Chief Minister takes oath from the Governor.",
+    "The Speaker has no role."
+   ],
+   "tip": "Governor's oath from the HC Chief Justice.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_060"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The Attorney General of India can speak in Parliament but cannot",
+   "o": [
+    "Attend sessions",
+    "Vote",
+    "Join committees",
+    "Speak in Lok Sabha"
+   ],
+   "a": 1,
+   "ex": [
+    "He can attend under Article 88.",
+    "Correct. He has no right to vote.",
+    "He can be a member of committees.",
+    "He can speak in either House."
+   ],
+   "tip": "AG: speak yes, vote no.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_061"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "A member of a State Public Service Commission is appointed by the Governor but removed by the",
+   "o": [
+    "Governor",
+    "President",
+    "Chief Minister",
+    "High Court"
+   ],
+   "a": 1,
+   "ex": [
+    "The Governor can only suspend, not remove.",
+    "Correct. Under Article 317, only the President removes.",
+    "The Chief Minister has no such power.",
+    "The Supreme Court inquires in misbehaviour cases, not the High Court."
+   ],
+   "tip": "Appointed by Governor, removed by President.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_062"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "If a question arises whether a Bill is a Money Bill, the final decision is made by the",
+   "o": [
+    "President",
+    "Speaker of the Lok Sabha",
+    "Chairman of the Rajya Sabha",
+    "Finance Minister"
+   ],
+   "a": 1,
+   "ex": [
+    "The President does not decide this.",
+    "Correct. Under Article 110, the Speaker's decision is final.",
+    "The Chairman has no say.",
+    "The Finance Minister only introduces it."
+   ],
+   "tip": "Speaker stamps a Money Bill.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_063"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The law on disqualification for defection is in which Schedule?",
+   "o": [
+    "Eighth",
+    "Ninth",
+    "Tenth",
+    "Eleventh"
+   ],
+   "a": 2,
+   "ex": [
+    "Eighth lists languages.",
+    "Ninth protects certain land laws.",
+    "Correct. The Tenth Schedule, added in 1985.",
+    "Eleventh lists Panchayat subjects."
+   ],
+   "tip": "Tenth: turn coats.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_064"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Which Article provides for elections on the basis of adult suffrage?",
+   "o": [
+    "Article 324",
+    "Article 326",
+    "Article 329",
+    "Article 325"
+   ],
+   "a": 1,
+   "ex": [
+    "324 sets up the Election Commission.",
+    "Correct. Article 326: every citizen of 18 or above can vote.",
+    "329 bars courts from interfering in elections.",
+    "325 says no one is left off the roll for religion, race, caste or sex."
+   ],
+   "tip": "326: adult vote.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_065"
+  },
+  {
+   "t": "cyber",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A caller pretends to be a bank officer and takes a customer's OTP to steal money. Under the IT Act, this is mainly",
+   "o": [
+    "Section 66C",
+    "Section 66D",
+    "Section 43",
+    "Section 72"
+   ],
+   "a": 1,
+   "ex": [
+    "66C is misuse of passwords or identity features.",
+    "Correct. 66D is cheating by personation using a computer or phone.",
+    "Section 43 is damage to a computer system, a civil wrong.",
+    "Section 72 is breach of confidentiality by officials."
+   ],
+   "tip": "66D: D for disguise.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_066"
+  },
+  {
+   "t": "cyber",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A fake website that looks exactly like a bank's site and collects passwords uses a trick called",
+   "o": [
+    "Pharming",
+    "Firewall",
+    "Encryption",
+    "Patching"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Pharming redirects users to a fake site.",
+    "A firewall is a defence that blocks bad traffic.",
+    "Encryption protects data.",
+    "Patching fixes software weaknesses."
+   ],
+   "tip": "Pharming: a fake farm of sites.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_067"
+  },
+  {
+   "t": "cyber",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Publishing sexually explicit material in electronic form is punished under which section of the IT Act?",
+   "o": [
+    "Section 67",
+    "Section 67A",
+    "Section 66F",
+    "Section 69"
+   ],
+   "a": 1,
+   "ex": [
+    "Section 67 is for obscene material in general.",
+    "Correct. 67A is for sexually explicit act material.",
+    "66F is cyber terrorism.",
+    "69 is the power to intercept or monitor."
+   ],
+   "tip": "67A adds the explicit part.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_068"
+  },
+  {
+   "t": "cyber",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Fraud done through fake voice calls is called",
+   "o": [
+    "Smishing",
+    "Vishing",
+    "Pharming",
+    "Spamming"
+   ],
+   "a": 1,
+   "ex": [
+    "Smishing is through SMS.",
+    "Correct. Vishing means voice phishing.",
+    "Pharming sends you to a fake website.",
+    "Spamming is bulk unwanted messages."
+   ],
+   "tip": "V for voice.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_069"
+  },
+  {
+   "t": "science",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Which instrument measures relative humidity?",
+   "o": [
+    "Hygrometer",
+    "Barometer",
+    "Altimeter",
+    "Lactometer"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Hygro means wet.",
+    "A barometer measures air pressure.",
+    "An altimeter measures height.",
+    "A lactometer checks the purity of milk."
+   ],
+   "tip": "Hygro: moisture.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_070"
+  },
+  {
+   "t": "science",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Haematite is an ore of",
+   "o": [
+    "Aluminium",
+    "Iron",
+    "Copper",
+    "Lead"
+   ],
+   "a": 1,
+   "ex": [
+    "Aluminium comes from bauxite.",
+    "Correct. Haematite is iron oxide.",
+    "Copper comes from chalcopyrite.",
+    "Lead comes from galena."
+   ],
+   "tip": "Haem means blood, red like iron rust.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_071"
+  },
+  {
+   "t": "science",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The Rh factor in blood was first found in which animal?",
+   "o": [
+    "Rabbit",
+    "Rhesus monkey",
+    "Rat",
+    "Horse"
+   ],
+   "a": 1,
+   "ex": [
+    "Rabbit blood was used in the test but the factor was named from the monkey.",
+    "Correct. Rh comes from the Rhesus monkey.",
+    "Rats are not the source of the name.",
+    "Horse is not linked."
+   ],
+   "tip": "Rh: Rhesus.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_072"
+  },
+  {
+   "t": "geography",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Minicoy island is separated from the rest of Lakshadweep by the",
+   "o": [
+    "Eight Degree Channel",
+    "Nine Degree Channel",
+    "Ten Degree Channel",
+    "Palk Strait"
+   ],
+   "a": 1,
+   "ex": [
+    "The Eight Degree Channel lies between Minicoy and the Maldives.",
+    "Correct. The Nine Degree Channel separates Minicoy from Kavaratti and others.",
+    "The Ten Degree Channel is in the Andaman and Nicobar group.",
+    "Palk Strait is between India and Sri Lanka."
+   ],
+   "tip": "Nine near, eight below.",
+   "img": "Minicoy",
+   "rep": 0,
+   "id": "d270102_073"
+  },
+  {
+   "t": "geography",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The Shenkottai Pass connects Kerala with Tamil Nadu through which Kerala district?",
+   "o": [
+    "Palakkad",
+    "Kollam",
+    "Idukki",
+    "Wayanad"
+   ],
+   "a": 1,
+   "ex": [
+    "Palakkad has the Palghat Gap.",
+    "Correct. Shenkottai or Aryankavu Pass links Kollam with Tirunelveli side.",
+    "Idukki has the Bodinayakkanur route.",
+    "Wayanad connects to Karnataka and the Nilgiris."
+   ],
+   "tip": "Aryankavu in Kollam, Shenkottai pass.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_074"
+  },
+  {
+   "t": "history",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Which Governor General started the Doctrine of Lapse, under which Satara was taken first?",
+   "o": [
+    "Lord Dalhousie",
+    "Lord Wellesley",
+    "Lord Hastings",
+    "Lord Bentinck"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Dalhousie annexed Satara in 1848 under it.",
+    "Wellesley used Subsidiary Alliance.",
+    "Hastings fought the Marathas and Nepal.",
+    "Bentinck banned Sati."
+   ],
+   "tip": "Dalhousie: Satara first.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_075"
+  },
+  {
+   "t": "history",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The Vernacular Press Act of 1878 was passed during the time of",
+   "o": [
+    "Lord Lytton",
+    "Lord Ripon",
+    "Lord Curzon",
+    "Lord Canning"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Lytton passed it; Ripon repealed it in 1882.",
+    "Ripon repealed it.",
+    "Curzon is linked to the Partition of Bengal.",
+    "Canning was Viceroy during 1857."
+   ],
+   "tip": "Lytton limited, Ripon released.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_076"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The average of 4 consecutive even numbers is 27. The largest number is",
+   "o": [
+    "28",
+    "30",
+    "32",
+    "26"
+   ],
+   "a": 1,
+   "ex": [
+    "28 is the third number.",
+    "Correct. The numbers are 24, 26, 28, 30.",
+    "32 is too big.",
+    "26 is the second number."
+   ],
+   "tip": "Middle is 27, so plus and minus 1 and 3.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_077"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "By selling a pen for 90 rupees, a man loses 10 percent. To gain 20 percent, he should sell it for",
+   "o": [
+    "108",
+    "110",
+    "120",
+    "115"
+   ],
+   "a": 2,
+   "ex": [
+    "108 is a 20 percent gain on 90, not on cost.",
+    "110 is only a 10 percent gain.",
+    "Correct. Cost is 100, so 20 percent gain gives 120.",
+    "115 is a 15 percent gain."
+   ],
+   "tip": "Find cost first: 90 is 90 percent of 100.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_078"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "At what rate of simple interest will 2400 rupees earn 576 rupees in 4 years?",
+   "o": [
+    "5 percent",
+    "6 percent",
+    "8 percent",
+    "4 percent"
+   ],
+   "a": 1,
+   "ex": [
+    "5 percent gives 480.",
+    "Correct. 576 times 100 by 2400 times 4 is 6.",
+    "8 percent gives 768.",
+    "4 percent gives 384."
+   ],
+   "tip": "R equals 100 SI by P T.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_079"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "8000 rupees is lent at 5 percent compound interest a year. The amount after 2 years is",
+   "o": [
+    "8800",
+    "8820",
+    "8840",
+    "9000"
+   ],
+   "a": 1,
+   "ex": [
+    "8800 is simple interest amount.",
+    "Correct. 8000 times 1.05 times 1.05 is 8820.",
+    "8840 is too much.",
+    "9000 is too much."
+   ],
+   "tip": "Multiply by 1.05 twice.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_080"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A can do a piece of work in 20 days. He works for 5 days and then B finishes the rest in 9 days. B alone would take",
+   "o": [
+    "10 days",
+    "12 days",
+    "15 days",
+    "18 days"
+   ],
+   "a": 1,
+   "ex": [
+    "10 days is too fast.",
+    "Correct. A did one fourth, so three fourths took B 9 days; whole work 12 days.",
+    "15 is too slow.",
+    "18 is double."
+   ],
+   "tip": "Work left by time taken.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_081"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A tank has a leak that empties it in 12 hours. A tap fills it in 4 hours. With both on, the empty tank fills in",
+   "o": [
+    "6 hours",
+    "8 hours",
+    "3 hours",
+    "16 hours"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. One fourth minus one twelfth is one sixth.",
+    "8 hours is wrong.",
+    "3 hours is faster than the tap alone.",
+    "16 is the sum."
+   ],
+   "tip": "Fill minus leak.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_082"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Divide 1200 rupees between A and B in the ratio 7 to 5. A gets",
+   "o": [
+    "500",
+    "600",
+    "700",
+    "720"
+   ],
+   "a": 2,
+   "ex": [
+    "500 is B's share.",
+    "600 is half.",
+    "Correct. 1200 by 12 times 7 is 700.",
+    "720 would be a 3 to 2 ratio."
+   ],
+   "tip": "Total parts 12, each part 100.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_083"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "What is the remainder when 17 to the power 23 is divided by 16?",
+   "o": [
+    "0",
+    "1",
+    "7",
+    "15"
+   ],
+   "a": 1,
+   "ex": [
+    "17 is not a multiple of 16.",
+    "Correct. 17 leaves 1, and 1 to any power is 1.",
+    "7 is a guess.",
+    "15 would be for minus 1."
+   ],
+   "tip": "17 is 16 plus 1.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_084"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In an election of two candidates, the winner got 60 percent of votes and won by 1200 votes. Total votes were",
+   "o": [
+    "5000",
+    "6000",
+    "4800",
+    "7200"
+   ],
+   "a": 1,
+   "ex": [
+    "5000 gives a margin of 1000.",
+    "Correct. The margin is 20 percent, and 1200 is 20 percent of 6000.",
+    "4800 gives 960.",
+    "7200 gives 1440."
+   ],
+   "tip": "Margin equals 60 minus 40 percent.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_085"
+  },
+  {
+   "t": "ma_arith",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A man covers 60 km at 30 km per hour and returns at 20 km per hour. His average speed is",
+   "o": [
+    "25 km per hour",
+    "24 km per hour",
+    "22 km per hour",
+    "26 km per hour"
+   ],
+   "a": 1,
+   "ex": [
+    "25 is the simple average, which is wrong.",
+    "Correct. 2 times 30 times 20 by 50 is 24.",
+    "22 is too low.",
+    "26 is too high."
+   ],
+   "tip": "Equal distance: 2xy by x plus y.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_086"
+  },
+  {
+   "t": "ma_reason",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Find the next number: 1, 4, 27, 256, ?",
+   "o": [
+    "625",
+    "3125",
+    "1024",
+    "3025"
+   ],
+   "a": 1,
+   "ex": [
+    "625 is 5 to the power 4.",
+    "Correct. 1 power 1, 2 power 2, 3 power 3, 4 power 4, so 5 power 5 is 3125.",
+    "1024 is 2 power 10.",
+    "3025 is 55 squared."
+   ],
+   "tip": "n to the power n.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_087"
+  },
+  {
+   "t": "ma_reason",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In a code, COURT is written as TRUOC. How is JUDGE written?",
+   "o": [
+    "EGDUJ",
+    "EDGUJ",
+    "JEDGU",
+    "EGUDJ"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. The word is written in reverse: E, G, D, U, J.",
+    "The middle letters are in the wrong order.",
+    "The first letter is not moved to the end.",
+    "U and D are swapped."
+   ],
+   "tip": "Read it backwards.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_088"
+  },
+  {
+   "t": "ma_reason",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Pointing to a photo, Meena says, 'His mother is the only daughter of my mother.' How is Meena related to the boy?",
+   "o": [
+    "Sister",
+    "Mother",
+    "Aunt",
+    "Grandmother"
+   ],
+   "a": 1,
+   "ex": [
+    "A sister would have the same mother as the boy, not the boy's mother being the daughter.",
+    "Correct. The only daughter of Meena's mother is Meena herself, so she is the mother.",
+    "Aunt would need another daughter.",
+    "Grandmother is one step up."
+   ],
+   "tip": "Only daughter of my mother is me.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_089"
+  },
+  {
+   "t": "ma_reason",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A clock shows 3 o'clock. If the minute hand points north east, which way does the hour hand point?",
+   "o": [
+    "South east",
+    "North west",
+    "South west",
+    "East"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. At 3 the hour hand is 90 degrees clockwise from the minute hand; north east plus 90 is south east.",
+    "North west is opposite the hour hand.",
+    "South west is 180 degrees from north east.",
+    "East is only 45 degrees away."
+   ],
+   "tip": "Turn 90 degrees clockwise.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_090"
+  },
+  {
+   "t": "ma_reason",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Six people sit in a row. P is to the left of Q but right of R. S is right of Q. If R is at the left end, who is certainly in between R and Q?",
+   "o": [
+    "S",
+    "P",
+    "No one",
+    "T"
+   ],
+   "a": 1,
+   "ex": [
+    "S is to the right of Q.",
+    "Correct. The order is R, then P, then Q, so P is between them.",
+    "P is clearly between them.",
+    "T is not placed by the clues."
+   ],
+   "tip": "Build the row step by step.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_091"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Fill in the blank: Unless you ___ hard, you will fail.",
+   "o": [
+    "work",
+    "will work",
+    "do not work",
+    "worked"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Unless already means if not, so the clause takes a simple present verb.",
+    "Will is not used in the unless clause of a first conditional.",
+    "Unless plus not makes a double negative and reverses the meaning.",
+    "Worked is past and does not match will fail."
+   ],
+   "tip": "Unless means if not, so never add not.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_092"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Fill in the blank: He insisted ___ paying the bill.",
+   "o": [
+    "to",
+    "on",
+    "for",
+    "at"
+   ],
+   "a": 1,
+   "ex": [
+    "Insist is never followed by to plus verb in this sense.",
+    "Correct. The fixed preposition is insist on, followed by a gerund.",
+    "Insist for is a common Indian English error.",
+    "Insist at is not used in English."
+   ],
+   "tip": "Insist ON, rely ON, depend ON.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_093"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Choose the correct article: He is ___ honest man and ___ European by birth.",
+   "o": [
+    "a, an",
+    "an, a",
+    "an, an",
+    "a, a"
+   ],
+   "a": 1,
+   "ex": [
+    "Honest starts with a silent h, so it needs an.",
+    "Correct. Honest has a vowel sound, European starts with a yoo sound, so a.",
+    "European starts with a consonant sound y, so an is wrong.",
+    "Honest begins with a vowel sound, so a is wrong."
+   ],
+   "tip": "Go by sound, not spelling.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_094"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Identify the underlined clause: 'I know the place where he lives.' The clause 'where he lives' is a",
+   "o": [
+    "Noun clause",
+    "Adjective clause",
+    "Adverb clause of place",
+    "Principal clause"
+   ],
+   "a": 1,
+   "ex": [
+    "A noun clause would act as subject or object, not describe a noun.",
+    "Correct. It describes the noun place, so it is an adjective clause.",
+    "It does not tell where the action know happens; it describes place.",
+    "It cannot stand alone, so it is not the principal clause."
+   ],
+   "tip": "Clause after a noun that describes it is adjective.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_095"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Choose the correct form: She is one of those women who ___ always on time.",
+   "o": [
+    "is",
+    "are",
+    "was",
+    "has"
+   ],
+   "a": 1,
+   "ex": [
+    "Who refers to women, which is plural, so is is wrong.",
+    "Correct. Who refers to those women, so the verb is plural.",
+    "Was is singular and also past.",
+    "Has is singular and does not fit before always on time."
+   ],
+   "tip": "One of those who: verb agrees with the plural.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_096"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Fill in the blank: The train ___ before we reached the station.",
+   "o": [
+    "left",
+    "had left",
+    "has left",
+    "leaves"
+   ],
+   "a": 1,
+   "ex": [
+    "Simple past does not show which of two past actions came first.",
+    "Correct. The earlier of two past actions takes the past perfect.",
+    "Has left is present perfect and cannot go with reached.",
+    "Leaves is present tense."
+   ],
+   "tip": "Earlier past action gets had.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_097"
+  },
+  {
+   "t": "en_grammar",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Choose the correct conditional: Had he come earlier, he ___ the bus.",
+   "o": [
+    "would catch",
+    "will catch",
+    "would have caught",
+    "had caught"
+   ],
+   "a": 2,
+   "ex": [
+    "Would catch belongs to the second conditional.",
+    "Will catch belongs to the first conditional.",
+    "Correct. Had he come is an inverted third conditional, so would have caught.",
+    "Had caught alone does not finish the conditional."
+   ],
+   "tip": "Had he come equals If he had come.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_098"
+  },
+  {
+   "t": "en_legal",
+   "lv": 2,
+   "src": "HC style",
+   "q": "'Ex parte' decision means a decision made",
+   "o": [
+    "With both parties present",
+    "In the absence of one party",
+    "By agreement of both parties",
+    "After an appeal"
+   ],
+   "a": 1,
+   "ex": [
+    "With both sides heard it is an inter partes hearing.",
+    "Correct. Ex parte means on behalf of one side only, the other being absent.",
+    "An agreed decision is a compromise or consent decree.",
+    "An appeal decision is an appellate order."
+   ],
+   "tip": "Ex parte: from one party.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_099"
+  },
+  {
+   "t": "en_rare",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "'Kleptomania' is",
+   "o": [
+    "An urge to set fire",
+    "An urge to steal",
+    "An urge to drink",
+    "A love of books"
+   ],
+   "a": 1,
+   "ex": [
+    "An urge to set fire is pyromania.",
+    "Correct. Klepto means to steal.",
+    "An urge to drink is dipsomania.",
+    "A love of books is bibliomania."
+   ],
+   "tip": "Klepto sounds like clipped away.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_100"
+  },
+  {
+   "t": "en_oneword",
+   "lv": 2,
+   "src": "HC style",
+   "q": "One word for 'a person who is present everywhere'.",
+   "o": [
+    "Omnipotent",
+    "Omniscient",
+    "Omnipresent",
+    "Omnivorous"
+   ],
+   "a": 2,
+   "ex": [
+    "Omnipotent means all powerful.",
+    "Omniscient means all knowing.",
+    "Correct. Omnipresent means present everywhere.",
+    "Omnivorous means eating both plants and meat."
+   ],
+   "tip": "Omni: all. Present: everywhere.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_101"
+  },
+  {
+   "t": "en_usage",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Choose the right word: The judge's decision will ___ many people.",
+   "o": [
+    "effect",
+    "affect",
+    "afect",
+    "effects"
+   ],
+   "a": 1,
+   "ex": [
+    "Effect is usually a noun, the result.",
+    "Correct. Affect is the verb meaning to influence.",
+    "Afect is a spelling error.",
+    "Effects is a plural noun."
+   ],
+   "tip": "Affect is the Action, Effect is the End.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_102"
+  },
+  {
+   "t": "en_sentence",
+   "lv": 2,
+   "src": "SSC style",
+   "q": "Arrange: P the court / Q the case / R adjourned / S till Monday. The correct order is",
+   "o": [
+    "PRQS",
+    "QPRS",
+    "PQRS",
+    "RPQS"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. The court adjourned the case till Monday.",
+    "The case the court adjourned is not natural.",
+    "The court the case adjourned breaks word order.",
+    "Adjourned cannot come first here."
+   ],
+   "tip": "Subject, verb, object, time.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_103"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In the Kesavananda Bharati case, 1973, the Supreme Court bench had how many judges?",
+   "o": [
+    "7",
+    "9",
+    "11",
+    "13"
+   ],
+   "a": 3,
+   "ex": [
+    "Seven judges sat in other major cases, not this one.",
+    "Nine judges heard the Puttaswamy privacy case, 2017.",
+    "Eleven judges heard Golaknath, 1967.",
+    "Correct. A 13 judge bench gave the basic structure doctrine."
+   ],
+   "tip": "Kesavananda: 13, the biggest bench.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_104"
+  },
+  {
+   "t": "courts",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The High Court of Kerala also has jurisdiction over",
+   "o": [
+    "Puducherry",
+    "Lakshadweep",
+    "Andaman and Nicobar Islands",
+    "Mahe only"
+   ],
+   "a": 1,
+   "ex": [
+    "Puducherry comes under the Madras High Court.",
+    "Correct. Lakshadweep is under the Kerala High Court.",
+    "Andaman and Nicobar comes under the Calcutta High Court.",
+    "Mahe is part of Puducherry, under Madras High Court."
+   ],
+   "tip": "Kerala and Lakshadweep share the sea and the court.",
+   "img": "Lakshadweep",
+   "rep": 0,
+   "id": "d270102_105"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "How many members are elected to the Kerala Legislative Assembly?",
+   "o": [
+    "120",
+    "140",
+    "141",
+    "160"
+   ],
+   "a": 1,
+   "ex": [
+    "120 is too few.",
+    "Correct. Kerala has 140 elected seats.",
+    "141 included the nominated Anglo Indian member, which ended in 2020.",
+    "160 is not Kerala's number."
+   ],
+   "tip": "Kerala 140, Lok Sabha 20, Rajya Sabha 9.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_106"
+  },
+  {
+   "t": "kerala",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The Sree Narayana Dharma Paripalana Yogam was founded in",
+   "o": [
+    "1888",
+    "1903",
+    "1914",
+    "1924"
+   ],
+   "a": 1,
+   "ex": [
+    "1888 is the year of the Aruvippuram consecration.",
+    "Correct. SNDP Yogam was founded in 1903.",
+    "1914 is the year Nair Service Society was founded.",
+    "1924 is the Vaikom Satyagraha."
+   ],
+   "tip": "SNDP in 1903.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_107"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "Financial Emergency is under which Article?",
+   "o": [
+    "Article 352",
+    "Article 356",
+    "Article 360",
+    "Article 365"
+   ],
+   "a": 2,
+   "ex": [
+    "Article 352 is National Emergency.",
+    "Article 356 is President's Rule in a State.",
+    "Correct. Article 360 is Financial Emergency, never declared so far.",
+    "Article 365 is about failure to follow Union directions."
+   ],
+   "tip": "360: money, never used.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_108"
+  },
+  {
+   "t": "polity",
+   "lv": 2,
+   "src": "PSC style",
+   "q": "The Panchayati Raj system got constitutional status by the",
+   "o": [
+    "72nd Amendment",
+    "73rd Amendment",
+    "74th Amendment",
+    "61st Amendment"
+   ],
+   "a": 1,
+   "ex": [
+    "The 72nd was about Tripura seats.",
+    "Correct. The 73rd Amendment, 1992, added Part IX.",
+    "The 74th is about urban bodies, Part IXA.",
+    "The 61st lowered the voting age to 18."
+   ],
+   "tip": "73 villages, 74 towns.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_109"
+  },
+  {
+   "t": "cyber",
+   "lv": 2,
+   "src": "HC style",
+   "q": "A fake message that tricks you into giving bank details by pretending to be a bank is",
+   "o": [
+    "Phishing",
+    "Spoofing the IP",
+    "Hacking the server",
+    "Cookies"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Phishing is fishing for your secrets with bait messages.",
+    "IP spoofing fakes a network address.",
+    "Server hacking breaks into a system directly.",
+    "Cookies are small files websites store."
+   ],
+   "tip": "Phishing: they fish, you bite.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_110"
+  },
+  {
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "Who took charge as India's Foreign Secretary on 30 December 2026?",
+   "o": [
+    "Vikram Misri",
+    "Pavan Kapoor",
+    "Ajit Doval",
+    "Vinay Kwatra"
+   ],
+   "a": 1,
+   "ex": [
+    "Vikram Misri was the outgoing Foreign Secretary, in office from July 2024.",
+    "Correct. Pavan Kapoor, a 1990 batch IFS officer and former Deputy NSA, took charge.",
+    "Ajit Doval is the National Security Adviser.",
+    "Vinay Kwatra was an earlier Foreign Secretary, before Misri."
+   ],
+   "tip": "Kapoor came after Misri.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_111"
+  },
+  {
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In December 2026, which Indian won the FIDE World Rapid Chess Championship in Istanbul?",
+   "o": [
+    "R Praggnanandhaa",
+    "V Pranav",
+    "D Gukesh",
+    "Arjun Erigaisi"
+   ],
+   "a": 1,
+   "ex": [
+    "Praggnanandhaa played but did not win.",
+    "Correct. Pranav became the second Indian after Viswanathan Anand to win the World Rapid title.",
+    "Gukesh is a classical world champion, not this winner.",
+    "Arjun Erigaisi did not win this title."
+   ],
+   "tip": "Pranav follows Anand.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_112"
+  },
+  {
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "In December 2026, who won a record 10th World Blitz Chess title in Istanbul?",
+   "o": [
+    "Magnus Carlsen",
+    "Hikaru Nakamura",
+    "V Pranav",
+    "Ediz Gurel"
+   ],
+   "a": 0,
+   "ex": [
+    "Correct. Carlsen beat Ediz Gurel in the final for his 10th blitz title.",
+    "Nakamura did not win this edition.",
+    "Pranav won the Rapid title, not Blitz.",
+    "Gurel was the runner up."
+   ],
+   "tip": "Carlsen: ten blitz crowns.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_113"
+  },
+  {
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The Geographical Indications Amendment Bill, 2026, passed by the Rajya Sabha in December 2026, mainly",
+   "o": [
+    "Bans GI tags for farm goods",
+    "Removes the 10 year renewal so GI registration stays valid without end",
+    "Moves GI registry to Delhi",
+    "Makes GI tags valid for only five years"
+   ],
+   "a": 1,
+   "ex": [
+    "It does not ban any GI tags.",
+    "Correct. It removes the 10 year renewal for registered GIs, making protection indefinite.",
+    "It is not about moving the registry, which is at Chennai.",
+    "It lengthens protection, it does not shorten it."
+   ],
+   "tip": "GI now for ever.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_114"
+  },
+  {
+   "t": "currentaffairs",
+   "lv": 2,
+   "src": "HC style",
+   "q": "The Indian mirror dory, a new deep sea fish described in late 2026, was found off which coast?",
+   "o": [
+    "Odisha",
+    "South west coast of India, in the Arabian Sea",
+    "Gujarat's Gulf of Kutch",
+    "Andaman Sea"
+   ],
+   "a": 1,
+   "ex": [
+    "Odisha is on the Bay of Bengal.",
+    "Correct. It was found in deep Arabian Sea catches off Kerala by ZSI and ICAR CMFRI.",
+    "Not reported from the Gulf of Kutch.",
+    "Not from the Andaman Sea."
+   ],
+   "tip": "Mirror dory, Kerala's deep sea.",
+   "img": null,
+   "rep": 0,
+   "id": "d270102_115"
+  }
+ ],
+ "lines": [
+  "The Kerala High Court is a court of record under Article 215.",
+  "Res gestae means words spoken as part of the same incident.",
+  "Under the BNSS, an arrested person must see a magistrate within 24 hours.",
+  "Ayyankali rode a bullock cart on a public road in 1893.",
+  "Kuttanad farmers grow rice below sea level.",
+  "Force majeure covers floods, war and other events beyond control.",
+  "Call 1930 quickly if you lose money to a cyber fraud.",
+  "The Speaker decides whether a Bill is a Money Bill."
+ ],
+ "words": [
+  "jurisdiction",
+  "superintendence",
+  "precocious",
+  "cacophony",
+  "magnanimous",
+  "herpetologist",
+  "ornithologist",
+  "embarrass",
+  "separate",
+  "handcuffs"
+ ]
+}
